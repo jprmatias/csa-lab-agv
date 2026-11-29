@@ -1,0 +1,22 @@
+description: NAV20 wp03 agv_01/02 isolated (goals unchanged)
+clearance_radius_m: 0.44
+min_target_separation_m: 1.3
+robots:
+  agv_01:
+    a:
+      x: 2.0
+      y: -5.5
+      yaw: -0.591971
+    b:
+      x: 0.0
+      y: -2.5
+      yaw: 2.158799
+  agv_02:
+    a:
+      x: -1.0
+      y: -5.5
+      yaw: -1.595483
+    b:
+      x: 2.0
+      y: -3.5
+      yaw: 0.588003

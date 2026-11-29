@@ -1,0 +1,18 @@
+
+stations:
+  # Warehouse: docking separado para cada robô
+  Warehouse:        {x:  1.5, y: -5.1, yaw: -1.57}
+  Warehouse_agv_02: {x:  2.5, y: -5.1, yaw: -1.57}
+
+  # Assembly
+  Assembly_01: {x:  2.0, y: -1.2, yaw: 0.0}
+  Assembly_02: {x:  2.0, y:  0.0, yaw: 0.0}
+  Assembly_03: {x:  2.0, y:  1.2, yaw: 0.0}
+
+  # Quality
+  Quality_01: {x: -1.8, y: -0.8, yaw: 3.14}
+  Quality_02: {x: -1.8, y:  0.8, yaw: 3.14}
+
+  # Dispatch: docking separado para cada robô
+  Dispatch:        {x: -4.0, y: -5.1, yaw: -1.57}
+  Dispatch_agv_02: {x: -3.0, y: -5.1, yaw: -1.57}

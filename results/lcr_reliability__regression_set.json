@@ -1,0 +1,42 @@
+[
+ {
+  "mechanism": "A_free_into_held",
+  "run": "SAT_n10_s2_rh_aco2b"
+ },
+ {
+  "mechanism": "A_free_into_held_goalless",
+  "run": "SAT_n25_s1_fifo_dca"
+ },
+ {
+  "mechanism": "B_docking_entry_exit",
+  "run": "SAT_n10_s3_rh_aco2b"
+ },
+ {
+  "mechanism": "C_escape_into_lock",
+  "run": "DYN_n10_s1_fifo_dca"
+ },
+ {
+  "mechanism": "D_both_free_converging",
+  "run": "DYN_n25_s4_fifo_dca"
+ },
+ {
+  "mechanism": "E_joint_hold_too_close",
+  "run": "SAT_n15_s4_fifo_aco2b"
+ },
+ {
+  "mechanism": "F1_stream",
+  "run": "SAT_n10_s3_rh_dca"
+ },
+ {
+  "mechanism": "F2_chain_stalled_blocker",
+  "run": "SAT_n05_s3_fifo_dca"
+ },
+ {
+  "mechanism": "U_unclassified",
+  "run": "DYN_n15_s1_rh_aco2b"
+ },
+ {
+  "mechanism": "Z_no_unresolved_robot",
+  "run": "SAT_n10_s1_fifo_aco2b"
+ }
+]

@@ -1,0 +1,12976 @@
+[
+ {
+  "run": "DYN_n10_s2_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_09",
+  "t_fail": 1721.1,
+  "leg": "PICKUP",
+  "target": "Quality_09",
+  "agv": "agv_03",
+  "t_freeze": 1327.0,
+  "frozen_s": 394.1,
+  "partner": "agv_10",
+  "d_freeze": 1.13,
+  "x_pose": [
+   -1.94,
+   -5.49,
+   0.51
+  ],
+  "p_pose": [
+   -2.55,
+   -6.44,
+   -1.57
+  ],
+  "d_fail": 8.45,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_08",
+   "cm": 0,
+   "goal": true,
+   "v": 0.08
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "RESUMING",
+   "peer": "agv_08",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 1.2,
+  "p_moved_close": 0.0,
+  "t_close": 1324.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_08",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    1287.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": null
+    }
+   ],
+   [
+    1287.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_03",
+     "peer": "agv_06"
+    }
+   ],
+   [
+    1287.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_03"
+    }
+   ],
+   [
+    1292.4,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1294.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_04",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1297.0,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1298.0,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1299.0,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1302.7,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1303.7,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1304.7,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1306.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_10",
+     "priority": "agv_08",
+     "pair": [
+      "agv_10",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    1307.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_10",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    1307.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "maneuver_agv_08"
+    }
+   ],
+   [
+    1309.3,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1310.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    1313.6,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_10",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    1315.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1316.3,
+    "route_changed",
+    "ca_coordination",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1322.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1322.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_03",
+     "pair": [
+      "agv_01",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1322.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1324.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1324.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1326.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_08",
+     "pair": [
+      "agv_03",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    1326.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": null
+    }
+   ],
+   [
+    1327.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1327.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_10",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    1327.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_10"
+    }
+   ],
+   [
+    1328.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    1328.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_10",
+     "priority": "agv_01",
+     "pair": [
+      "agv_01",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1328.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1330.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_10",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1330.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1338.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1340.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    1341.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_09"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "DYN",
+  "agvs": 10,
+  "seed": 2,
+  "config": "fifo_dca",
+  "blocker": "agv_08",
+  "blocker_moved240": 56.8,
+  "blocker_state": "DELIVERY/ROUTE/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "DYN_n10_s4_fifo_aco2b",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_05",
+  "t_fail": 2061.9,
+  "leg": "DELIVERY",
+  "target": "Quality_07",
+  "agv": "agv_01",
+  "t_freeze": 1513.5,
+  "frozen_s": 548.4,
+  "partner": "agv_05",
+  "d_freeze": 1.41,
+  "x_pose": [
+   0.51,
+   -2.01,
+   1.57
+  ],
+  "p_pose": [
+   1.81,
+   -2.55,
+   -0.0
+  ],
+  "d_fail": 0.62,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.328
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 0,
+  "p_moved_close": 0,
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_10",
+    1.5,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    1475.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1475.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1475.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1476.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1477.3,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    1479.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_07",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1481.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1483.0,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    1484.0,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    1485.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": null
+    }
+   ],
+   [
+    1485.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_04"
+    }
+   ],
+   [
+    1486.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_05"
+    }
+   ],
+   [
+    1486.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1486.8,
+    "lcr_event",
+    "abs_timeout",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1487.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1487.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1488.2,
+    "lcr_event",
+    "terminated",
+    {
+     "robot": "agv_10",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1489.7,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    1491.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1495.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1498.0,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    1501.8,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    1505.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1507.5,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    1508.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    1512.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1514.1,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    1514.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_03",
+     "pair": [
+      "agv_01",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1515.1,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    1515.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1516.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1516.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1524.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1524.6,
+    "route_changed",
+    "costmap_blocked_by_agv_01",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    1527.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_03"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "DYN",
+  "agvs": 10,
+  "seed": 4,
+  "config": "fifo_aco2b",
+  "blocker": "agv_03",
+  "blocker_moved240": 34.1,
+  "blocker_state": "PICKUP/SETTLE/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "DYN_n10_s5_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_10",
+  "t_fail": 1231.3,
+  "leg": "PICKUP",
+  "target": "Assembly_01",
+  "agv": "agv_08",
+  "t_freeze": 844.0,
+  "frozen_s": 387.3,
+  "partner": "agv_03",
+  "d_freeze": 1.93,
+  "x_pose": [
+   3.37,
+   -4.89,
+   3.14
+  ],
+  "p_pose": [
+   4.53,
+   -6.44,
+   -1.56
+  ],
+  "d_fail": 14.38,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_10",
+   "cm": 0,
+   "goal": true,
+   "v": 0.162
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "SETTLE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": 0.0
+  },
+  "x_moved_close": 0.0,
+  "p_moved_close": 1.9,
+  "t_close": 820.0,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_03",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": true,
+   "v": 0.5
+  },
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    806.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_08",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    808.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    808.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    823.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    830.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    831.4,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    836.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": null
+    }
+   ],
+   [
+    836.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    836.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    837.0,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    838.0,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    843.7,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    844.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_08",
+     "priority": "agv_10",
+     "pair": [
+      "agv_08",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    845.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_10",
+     "pair": [
+      "agv_03",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    845.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    845.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "maneuver_agv_10"
+    }
+   ],
+   [
+    846.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    846.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "maneuver_agv_10"
+    }
+   ],
+   [
+    850.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    850.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    850.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    853.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_08",
+     "peer": "agv_10"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "DYN",
+  "agvs": 10,
+  "seed": 5,
+  "config": "fifo_dca",
+  "blocker": "agv_10",
+  "blocker_moved240": 6.3,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F2_chain_stalled_blocker"
+ },
+ {
+  "run": "DYN_n15_s1_fifo_aco2b",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_14",
+  "t_fail": 1512.9,
+  "leg": "PICKUP",
+  "target": "Assembly_02",
+  "agv": "agv_06",
+  "t_freeze": 1151.5,
+  "frozen_s": 361.4,
+  "partner": "agv_14",
+  "d_freeze": 0.61,
+  "x_pose": [
+   -2.55,
+   -5.51,
+   -1.57
+  ],
+  "p_pose": [
+   -1.94,
+   -5.54,
+   0.68
+  ],
+  "d_fail": 0.62,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.288
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_06",
+   "cm": 2,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 1.0,
+  "p_moved_close": 0.0,
+  "t_close": 1150.0,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_06",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    1111.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    1115.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    1118.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_02",
+     "priority": "agv_06",
+     "pair": [
+      "agv_02",
+      "agv_06"
+     ]
+    }
+   ],
+   [
+    1118.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    1120.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_02",
+     "peer": "agv_06"
+    }
+   ],
+   [
+    1120.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    1122.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_06",
+     "pair": [
+      "agv_06",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    1122.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "held_obstacle_agv_14"
+    }
+   ],
+   [
+    1124.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_06"
+    }
+   ],
+   [
+    1124.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    1127.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_02",
+     "peer": "agv_06"
+    }
+   ],
+   [
+    1132.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_06",
+     "priority": "agv_08",
+     "pair": [
+      "agv_06",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    1132.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    1133.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_06",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    1134.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    1144.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": null
+    }
+   ],
+   [
+    1144.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_06",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    1144.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_06"
+    }
+   ],
+   [
+    1144.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    1144.6,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_14",
+     "peer": "agv_06"
+    }
+   ],
+   [
+    1145.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1154.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "A_free_into_held",
+  "mode": "DYN",
+  "agvs": 15,
+  "seed": 1,
+  "config": "fifo_aco2b",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": false,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "A_free_into_held"
+ },
+ {
+  "run": "DYN_n15_s1_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_07",
+  "t_fail": 884.35,
+  "leg": "DELIVERY",
+  "target": "Dispatch_03",
+  "agv": "agv_07",
+  "t_freeze": 584.0,
+  "frozen_s": 300.4,
+  "partner": "agv_12",
+  "d_freeze": 0.64,
+  "x_pose": [
+   -2.16,
+   1.53,
+   -3.14
+  ],
+  "p_pose": [
+   -1.55,
+   1.32,
+   -1.74
+  ],
+  "d_fail": 0.63,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.305
+  },
+  "x_moved_close": 0.29,
+  "p_moved_close": 0.71,
+  "t_close": 582.5,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "p_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.498
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_03",
+    1.09,
+    "EXIT",
+    "FREE"
+   ]
+  ],
+  "events": [
+   [
+    545.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    545.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    546.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    546.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_06",
+     "priority": "agv_07",
+     "pair": [
+      "agv_06",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    546.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    547.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_06",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    547.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    558.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    559.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    561.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_06",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    561.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_13",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    564.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_06",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    567.5,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    570.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_13",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    571.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    573.1,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    574.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "maneuver_agv_03"
+    }
+   ],
+   [
+    575.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": null
+    }
+   ],
+   [
+    575.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    576.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_12"
+    }
+   ],
+   [
+    576.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    579.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    580.0,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    580.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    580.4,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    580.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    581.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    582.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    586.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "DYN",
+  "agvs": 15,
+  "seed": 1,
+  "config": "fifo_dca",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "DYN_n15_s2_fifo_aco2b",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_03",
+  "t_fail": 2251.9,
+  "leg": "DELIVERY",
+  "target": "Dispatch_03",
+  "agv": "agv_03",
+  "t_freeze": 1870.5,
+  "frozen_s": 381.4,
+  "partner": "agv_12",
+  "d_freeze": 0.81,
+  "x_pose": [
+   -6.02,
+   -4.74,
+   1.56
+  ],
+  "p_pose": [
+   -5.9,
+   -5.54,
+   -0.07
+  ],
+  "d_fail": 0.75,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_11",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 2.45,
+  "p_moved_close": 0.0,
+  "t_close": 1844.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": true,
+   "v": 0.432
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_11",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   2,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    1831.7,
+    "route_changed",
+    "retry",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1831.8,
+    "lcr_event",
+    "goal_changed",
+    {
+     "robot": "agv_12"
+    }
+   ],
+   [
+    1835.5,
+    "route_changed",
+    "retry",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1835.6,
+    "lcr_event",
+    "goal_changed",
+    {
+     "robot": "agv_03"
+    }
+   ],
+   [
+    1835.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_12",
+     "pair": [
+      "agv_03",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1837.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1837.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1837.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_11",
+     "pair": [
+      "agv_12",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    1837.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": null
+    }
+   ],
+   [
+    1838.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_03",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1838.1,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1838.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_03"
+    }
+   ],
+   [
+    1839.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    1839.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1841.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1844.0,
+    "route_changed",
+    "costmap_blocked_by_agv_12",
+    {
+     "agv": "agv_11"
+    }
+   ],
+   [
+    1846.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1848.0,
+    "route_changed",
+    "costmap_blocked_by_agv_12",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    1848.4,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_12",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    1857.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    1858.2,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1864.3,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1865.3,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1867.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "maneuver_agv_03"
+    }
+   ],
+   [
+    1870.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "peer_within_W_agv_03"
+    }
+   ],
+   [
+    1871.5,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1871.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "bypass_pending_agv_03"
+    }
+   ],
+   [
+    1872.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "maneuver_agv_03"
+    }
+   ],
+   [
+    1872.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1872.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1872.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1872.8,
+    "lcr_event",
+    "held_obstacle_yield",
+    {
+     "robot": "agv_03",
+     "d": 0.75
+    }
+   ],
+   [
+    1873.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1874.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1874.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1884.2,
+    "lcr_event",
+    "abs_deferred",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_10"
+    }
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "DYN",
+  "agvs": 15,
+  "seed": 2,
+  "config": "fifo_aco2b",
+  "blocker": "agv_12",
+  "blocker_moved240": 0.0,
+  "blocker_state": "PARKING/ROUTE/YIELDING/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "DYN_n15_s3_rh_dca",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_05",
+  "t_fail": 1812.7,
+  "leg": "DELIVERY",
+  "target": "Dispatch_04",
+  "agv": "agv_01",
+  "t_freeze": 1452.0,
+  "frozen_s": 360.7,
+  "partner": "agv_12",
+  "d_freeze": 1.15,
+  "x_pose": [
+   -3.94,
+   -6.29,
+   3.04
+  ],
+  "p_pose": [
+   -3.58,
+   -7.38,
+   -1.58
+  ],
+  "d_fail": 0.61,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.338
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 0.58,
+  "p_moved_close": 0.7,
+  "t_close": 1453.0,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    1420.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": null
+    }
+   ],
+   [
+    1421.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_12",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1421.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_12"
+    }
+   ],
+   [
+    1425.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_15",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1427.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_12",
+     "pair": [
+      "agv_01",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1429.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1429.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1431.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_11",
+     "priority": "agv_12",
+     "pair": [
+      "agv_11",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1431.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_15",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1432.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1432.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1433.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1436.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1437.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    1437.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1437.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1438.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": null
+    }
+   ],
+   [
+    1438.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1439.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    1439.4,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1440.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_11",
+     "priority": "agv_12",
+     "pair": [
+      "agv_11",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1442.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1442.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1445.0,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1451.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1451.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_12",
+     "pair": [
+      "agv_01",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1451.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "maneuver_agv_12"
+    }
+   ],
+   [
+    1453.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1453.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_12"
+    }
+   ],
+   [
+    1453.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_12"
+    }
+   ],
+   [
+    1457.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "cm_stop"
+    }
+   ],
+   [
+    1460.4,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "DYN",
+  "agvs": 15,
+  "seed": 3,
+  "config": "rh_dca",
+  "blocker": "agv_12",
+  "blocker_moved240": 0.7,
+  "blocker_state": "PARKING/EXIT/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 2,
+  "x_futile_yields": 1,
+  "sub": "F2_chain_stalled_blocker"
+ },
+ {
+  "run": "DYN_n15_s4_fifo_aco2b",
+  "outcome": "parking_timeout",
+  "first_unresolved_agv": "agv_01",
+  "t_fail": 2466.55,
+  "leg": "PICKUP",
+  "target": "Warehouse_04",
+  "agv": "agv_01",
+  "t_freeze": 768.0,
+  "frozen_s": 1698.6,
+  "partner": "agv_09",
+  "d_freeze": 0.89,
+  "x_pose": [
+   -2.31,
+   -6.0,
+   0.64
+  ],
+  "p_pose": [
+   -2.55,
+   -6.86,
+   -1.57
+  ],
+  "d_fail": 0.61,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.13
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 0.59,
+  "p_moved_close": 0.72,
+  "t_close": 766.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.343
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_05",
+    1.0,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    730.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_13",
+     "priority": "agv_09",
+     "pair": [
+      "agv_09",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    731.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_13",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    732.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    738.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    740.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    741.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    747.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    749.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_09",
+     "pair": [
+      "agv_01",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    750.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    751.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    752.5,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    752.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_09"
+    }
+   ],
+   [
+    756.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": null
+    }
+   ],
+   [
+    756.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    757.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    757.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    758.1,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    764.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    764.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    764.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_09",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    764.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_09",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    765.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_09",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    767.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_12",
+     "pair": [
+      "agv_01",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    768.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "maneuver_agv_09"
+    }
+   ],
+   [
+    769.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    769.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "plan_through_held_agv_13"
+    }
+   ],
+   [
+    771.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_09"
+    }
+   ],
+   [
+    771.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "cm_stop"
+    }
+   ],
+   [
+    774.8,
+    "route_changed",
+    "costmap_blocked_by_agv_01",
+    {
+     "agv": "agv_15"
+    }
+   ],
+   [
+    776.6,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    778.2,
+    "lcr_event",
+    "terminated",
+    {
+     "robot": "agv_13",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    779.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_15"
+    }
+   ],
+   [
+    780.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    781.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    781.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_15"
+    }
+   ],
+   [
+    783.0,
+    "route_changed",
+    "costmap_blocked_by_agv_01",
+    {
+     "agv": "agv_11"
+    }
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "DYN",
+  "agvs": 15,
+  "seed": 4,
+  "config": "fifo_aco2b",
+  "blocker": "agv_12",
+  "blocker_moved240": 29.3,
+  "blocker_state": "PICKUP/ENTER/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "DYN_n15_s5_fifo_dca",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_10",
+  "t_fail": 1329.65,
+  "leg": "DELIVERY",
+  "target": "Assembly_09",
+  "agv": "agv_10",
+  "t_freeze": 1032.0,
+  "frozen_s": 297.7,
+  "partner": "agv_01",
+  "d_freeze": 0.57,
+  "x_pose": [
+   1.47,
+   -6.55,
+   -1.58
+  ],
+  "p_pose": [
+   1.66,
+   -6.01,
+   -0.64
+  ],
+  "d_fail": 0.51,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_05",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 4.14,
+  "p_moved_close": 0.94,
+  "t_close": 1003.5,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": true,
+   "v": 0.458
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_05",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_03",
+    1.07,
+    "EXIT",
+    "FREE"
+   ]
+  ],
+  "events": [
+   [
+    996.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    996.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_05",
+     "pair": [
+      "agv_01",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    996.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    998.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1002.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1004.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1006.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1014.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1018.6,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1021.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_10"
+    }
+   ],
+   [
+    1022.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_03"
+    }
+   ],
+   [
+    1023.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": null
+    }
+   ],
+   [
+    1023.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1023.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    1024.3,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1025.3,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1025.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_10",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1025.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_10",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1026.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_10",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1026.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_05",
+     "pair": [
+      "agv_01",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    1028.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1028.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1030.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_06",
+     "priority": "agv_10",
+     "pair": [
+      "agv_06",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1032.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_06",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1032.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "held_obstacle_agv_01"
+    }
+   ],
+   [
+    1033.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_10"
+    }
+   ],
+   [
+    1035.8,
+    "lcr_event",
+    "lock_escape",
+    {
+     "robot": "agv_01",
+     "partner": "agv_10",
+     "d": -0.6
+    }
+   ],
+   [
+    1035.8,
+    "lcr_event",
+    "goal_ended",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    1035.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "maneuver_agv_01"
+    }
+   ],
+   [
+    1036.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_01",
+     "pair": [
+      "agv_03",
+      "agv_01"
+     ]
+    }
+   ],
+   [
+    1037.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1041.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "maneuver_agv_01"
+    }
+   ],
+   [
+    1043.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_03",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1045.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "maneuver_agv_01"
+    }
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "DYN",
+  "agvs": 15,
+  "seed": 5,
+  "config": "fifo_dca",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "DYN_n20_s2_fifo_dca",
+  "outcome": "deadlock",
+  "class": "Z_no_unresolved_robot",
+  "mode": "DYN",
+  "agvs": 20,
+  "seed": 2,
+  "config": "fifo_dca",
+  "sub": null
+ },
+ {
+  "run": "DYN_n20_s4_fifo_dca",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_03",
+  "t_fail": 1199.5,
+  "leg": "DELIVERY",
+  "target": "Assembly_02",
+  "agv": "agv_03",
+  "t_freeze": 747.0,
+  "frozen_s": 452.5,
+  "partner": "agv_11",
+  "d_freeze": 1.1,
+  "x_pose": [
+   3.12,
+   -6.25,
+   2.33
+  ],
+  "p_pose": [
+   3.97,
+   -5.54,
+   -1.57
+  ],
+  "d_fail": 8.06,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_09",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 2.66,
+  "p_moved_close": 0.01,
+  "t_close": 736.5,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.103
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_09",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    707.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_03",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    707.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    707.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_03"
+    }
+   ],
+   [
+    707.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_05",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    708.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    708.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    708.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    709.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    709.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    712.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    713.0,
+    "route_changed",
+    "costmap_blocked_by_agv_11",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    713.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_09",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    713.6,
+    "route_changed",
+    "costmap_blocked_by_agv_11",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    714.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_09",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    715.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_09",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    716.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_11",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    717.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    718.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    718.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    718.6,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    719.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_05",
+     "priority": "agv_03",
+     "pair": [
+      "agv_05",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    719.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    720.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    720.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "maneuver_agv_03"
+    }
+   ],
+   [
+    722.8,
+    "route_changed",
+    "costmap_blocked_by_agv_13",
+    {
+     "agv": "agv_11"
+    }
+   ],
+   [
+    723.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    724.3,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    725.3,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    727.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_05",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    731.0,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    732.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    732.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    732.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    740.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_06",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_06"
+     ]
+    }
+   ],
+   [
+    741.0,
+    "route_changed",
+    "costmap_blocked_by_agv_13",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    742.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_06",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    743.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    744.0,
+    "route_changed",
+    "costmap_blocked_by_agv_07",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    744.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    746.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_12",
+     "pair": [
+      "agv_03",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    746.8,
+    "route_changed",
+    "costmap_blocked_by_agv_03",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    747.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": null
+    }
+   ],
+   [
+    747.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    747.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_11",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    747.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_11"
+    }
+   ],
+   [
+    748.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    748.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    748.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    748.8,
+    "route_changed",
+    "ca_coordination",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    749.0,
+    "route_changed",
+    "costmap_blocked_by_agv_07",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    749.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    749.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    749.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    751.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    752.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_04",
+     "priority": "agv_11",
+     "pair": [
+      "agv_04",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    752.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    752.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    753.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_06",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    753.4,
+    "lcr_event",
+    "no_safe_stop",
+    {
+     "why_pref": "sigma_near_third",
+     "why_other": "no_room_to_pass",
+     "pair": [
+      "agv_11",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    753.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "peer_within_W_agv_11"
+    }
+   ],
+   [
+    754.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_04",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    754.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    755.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    755.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    758.2,
+    "lcr_event",
+    "joint_retreat_diag",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    758.2,
+    "lcr_event",
+    "joint_retreat_diag",
+    {
+     "robot": "agv_12",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    758.2,
+    "lcr_event",
+    "joint_release_diag",
+    {
+     "robot": "agv_12",
+     "peer": "agv_11",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    758.2,
+    "lcr_event",
+    "joint_release_diag",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    758.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_09"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "DYN",
+  "agvs": 20,
+  "seed": 4,
+  "config": "fifo_dca",
+  "blocker": "agv_12",
+  "blocker_moved240": 25.8,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 2,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "DYN_n25_s2_fifo_dca",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_07",
+  "t_fail": 1904.3,
+  "leg": "DELIVERY",
+  "target": "Rework_01",
+  "agv": "agv_12",
+  "t_freeze": 1560.5,
+  "frozen_s": 343.8,
+  "partner": "agv_07",
+  "d_freeze": 0.85,
+  "x_pose": [
+   -3.53,
+   -4.62,
+   2.47
+  ],
+  "p_pose": [
+   -3.99,
+   -3.91,
+   1.58
+  ],
+  "d_fail": 0.72,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": true,
+   "v": 0.14
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 1.14,
+  "p_moved_close": 3.52,
+  "t_close": 1530.5,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_03",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.445
+  },
+  "cm_fail": [
+   0,
+   2
+  ],
+  "third": [
+   [
+    "agv_14",
+    1.35,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    1521.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_07",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1522.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1522.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1522.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1522.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": null
+    }
+   ],
+   [
+    1523.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_07",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1523.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_07"
+    }
+   ],
+   [
+    1524.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1524.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1524.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1529.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1531.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_12",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1535.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1535.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1539.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1541.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1543.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1548.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": null
+    }
+   ],
+   [
+    1548.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "plan_through_held_agv_12"
+    }
+   ],
+   [
+    1548.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_12",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1548.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_12"
+    }
+   ],
+   [
+    1549.0,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1549.0,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_14",
+     "why": "no_room_to_pass",
+     "pair": [
+      "agv_12",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    1549.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_12",
+     "pair": [
+      "agv_12",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    1549.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_07",
+     "pair": [
+      "agv_12",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    1550.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1551.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1551.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "plan_through_held_agv_12"
+    }
+   ],
+   [
+    1551.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    1554.7,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1554.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": null
+    }
+   ],
+   [
+    1555.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1555.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_14",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1555.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_12"
+    }
+   ],
+   [
+    1555.8,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_14",
+     "why": "no_room_to_pass",
+     "pair": [
+      "agv_12",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    1555.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_12",
+     "pair": [
+      "agv_12",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    1557.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1557.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1559.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1559.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    1560.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    1563.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1566.0,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_14",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1570.9,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1572.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1572.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1572.0,
+    "lcr_event",
+    "escape_rejected",
+    {
+     "robot": "agv_07",
+     "partner": "agv_12",
+     "d": -0.4,
+     "why": "enters_path_of_agv_14"
+    }
+   ],
+   [
+    1572.0,
+    "lcr_event",
+    "escape_rejected",
+    {
+     "robot": "agv_07",
+     "partner": "agv_12",
+     "d": -0.25,
+     "why": "enters_path_of_agv_14"
+    }
+   ],
+   [
+    1572.2,
+    "lcr_event",
+    "no_safe_stop",
+    {
+     "why_pref": "sigma_near_other",
+     "why_other": "sigma_near_other",
+     "pair": [
+      "agv_07",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1573.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_07",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1573.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1573.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "DYN",
+  "agvs": 25,
+  "seed": 2,
+  "config": "fifo_dca",
+  "blocker": "agv_07",
+  "blocker_moved240": 1.3,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "DYN_n25_s4_rh_aco2b",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_19",
+  "t_fail": 2050.3,
+  "leg": "DELIVERY",
+  "target": "Dispatch_02",
+  "agv": "agv_05",
+  "t_freeze": 1605.0,
+  "frozen_s": 445.3,
+  "partner": "agv_07",
+  "d_freeze": 0.87,
+  "x_pose": [
+   0.85,
+   -1.42,
+   -1.7
+  ],
+  "p_pose": [
+   0.51,
+   -0.61,
+   1.57
+  ],
+  "d_fail": 8.36,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_06",
+   "cm": 2,
+   "goal": true,
+   "v": 0.07
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_03",
+   "cm": 2,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 1.84,
+  "p_moved_close": 0.0,
+  "t_close": 1599.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.42
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_03",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   0,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    1565.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_07",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    1566.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_19",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1567.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_07",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1567.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1572.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_20"
+    }
+   ],
+   [
+    1573.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    1573.4,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_05",
+     "peer": "agv_18"
+    }
+   ],
+   [
+    1574.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_19"
+    }
+   ],
+   [
+    1574.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    1578.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1578.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    1579.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": null
+    }
+   ],
+   [
+    1580.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_18"
+    }
+   ],
+   [
+    1580.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_05"
+    }
+   ],
+   [
+    1581.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_18",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1586.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_15",
+     "priority": "agv_05",
+     "pair": [
+      "agv_05",
+      "agv_15"
+     ]
+    }
+   ],
+   [
+    1587.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1588.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_15",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1588.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_15",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1597.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_24",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1604.4,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_05",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_05",
+      "agv_06"
+     ]
+    }
+   ],
+   [
+    1604.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_05",
+     "priority": "agv_06",
+     "pair": [
+      "agv_05",
+      "agv_06"
+     ]
+    }
+   ],
+   [
+    1604.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "peer_within_W_agv_05"
+    }
+   ],
+   [
+    1605.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    1606.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_06"
+    }
+   ],
+   [
+    1606.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "held_obstacle_agv_05"
+    }
+   ],
+   [
+    1606.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1606.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    1607.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_15",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    1612.4,
+    "lcr_event",
+    "abs_deferred",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    1613.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "peer_within_W_agv_05"
+    }
+   ],
+   [
+    1613.0,
+    "lcr_event",
+    "abs_timeout",
+    {
+     "robot": "agv_07",
+     "why": "peer_within_W_agv_05"
+    }
+   ],
+   [
+    1613.2,
+    "lcr_event",
+    "terminate_cancel_pending",
+    {
+     "robot": "agv_07"
+    }
+   ],
+   [
+    1613.3,
+    "retry",
+    "lcr_cancel_goal",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1614.4,
+    "lcr_event",
+    "terminated",
+    {
+     "robot": "agv_07",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1617.3,
+    "route_changed",
+    "retry",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1617.4,
+    "lcr_event",
+    "goal_changed",
+    {
+     "robot": "agv_07"
+    }
+   ],
+   [
+    1617.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1617.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1617.6,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_07",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_07",
+      "agv_24"
+     ]
+    }
+   ],
+   [
+    1617.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_07",
+     "priority": "agv_24",
+     "pair": [
+      "agv_07",
+      "agv_24"
+     ]
+    }
+   ],
+   [
+    1617.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    1618.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_07",
+     "peer": "agv_24"
+    }
+   ],
+   [
+    1619.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    1619.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_24"
+    }
+   ],
+   [
+    1619.3,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1620.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_18"
+    }
+   ]
+  ],
+  "class": "A_free_into_held",
+  "mode": "DYN",
+  "agvs": 25,
+  "seed": 4,
+  "config": "rh_aco2b",
+  "blocker": "agv_06",
+  "blocker_moved240": 0.5,
+  "blocker_state": "PICKUP/ROUTE/PAUSING/cm2",
+  "x_became_unresolved": false,
+  "x_yields": 9,
+  "x_futile_yields": 0,
+  "sub": "A_free_into_held"
+ },
+ {
+  "run": "DYN_n25_s5_fifo_aco2b",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_04",
+  "t_fail": 1559.85,
+  "leg": "PICKUP",
+  "target": "Warehouse_03",
+  "agv": "agv_11",
+  "t_freeze": 1259.5,
+  "frozen_s": 300.3,
+  "partner": "agv_04",
+  "d_freeze": 0.73,
+  "x_pose": [
+   -4.65,
+   -6.03,
+   -0.96
+  ],
+  "p_pose": [
+   -4.59,
+   -6.76,
+   -1.58
+  ],
+  "d_fail": 0.47,
+  "x_at_freeze": {
+   "stage": "RETRY",
+   "phase": "ESCAPE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": 0.025
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "x_moved_close": 0.6,
+  "p_moved_close": 2.62,
+  "t_close": 1235.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": true,
+   "v": 0.5
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_06",
+    1.08,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    1220.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    1220.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_04",
+     "pair": [
+      "agv_12",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    1220.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "maneuver_agv_04"
+    }
+   ],
+   [
+    1222.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_04"
+    }
+   ],
+   [
+    1222.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "maneuver_agv_04"
+    }
+   ],
+   [
+    1225.9,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    1227.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    1227.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    1227.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1230.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_12",
+     "peer": "agv_04"
+    }
+   ],
+   [
+    1233.0,
+    "route_changed",
+    "costmap_blocked_by_agv_11",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1234.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1238.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1244.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    1244.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_12",
+     "peer": "agv_04"
+    }
+   ],
+   [
+    1245.5,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    1248.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1249.8,
+    "route_changed",
+    "costmap_blocked_by_agv_11",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    1251.2,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    1251.5,
+    "lcr_event",
+    "lock_escape",
+    {
+     "robot": "agv_11",
+     "partner": "agv_06",
+     "d": 0.6
+    }
+   ],
+   [
+    1251.6,
+    "lcr_event",
+    "goal_ended",
+    {
+     "robot": "agv_11"
+    }
+   ],
+   [
+    1251.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_06",
+     "priority": "agv_11",
+     "pair": [
+      "agv_06",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    1253.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_06",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    1253.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "peer_within_W_agv_11"
+    }
+   ],
+   [
+    1255.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    1256.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "maneuver_agv_04"
+    }
+   ],
+   [
+    1259.5,
+    "docking_finished",
+    "ESCAPE",
+    {
+     "agv": "agv_11",
+     "failed": null
+    }
+   ],
+   [
+    1261.4,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_06",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    1262.0,
+    "route_changed",
+    "retry",
+    {
+     "agv": "agv_11"
+    }
+   ],
+   [
+    1262.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    1262.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_11",
+     "peer": "agv_04",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_11",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    1262.4,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_11",
+     "peer": "agv_04",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_11",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    1262.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_11",
+     "peer": "agv_04",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_11",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    1265.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_11",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1265.4,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_11",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1265.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_11",
+     "peer": "agv_12",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_11",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1266.4,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_07",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_07",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    1266.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_07",
+     "priority": "agv_11",
+     "pair": [
+      "agv_07",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    1268.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_07",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    1268.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    1272.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_04",
+     "pair": [
+      "agv_12",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    1273.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_04"
+    }
+   ],
+   [
+    1273.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_11"
+    }
+   ]
+  ],
+  "class": "C_escape_into_lock",
+  "mode": "DYN",
+  "agvs": 25,
+  "seed": 5,
+  "config": "fifo_aco2b",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": false,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "C_escape_into_lock"
+ },
+ {
+  "run": "DYN_n25_s5_rh_aco2b",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_05",
+  "t_fail": 808.5,
+  "leg": "DELIVERY",
+  "target": "Quality_02",
+  "agv": "agv_13",
+  "t_freeze": 505.0,
+  "frozen_s": 303.5,
+  "partner": "agv_05",
+  "d_freeze": 1.38,
+  "x_pose": [
+   1.28,
+   -2.38,
+   0.65
+  ],
+  "p_pose": [
+   2.65,
+   -2.56,
+   -0.01
+  ],
+  "d_fail": 0.52,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_09",
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 1.07,
+  "p_moved_close": 3.6,
+  "t_close": 490.0,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_09",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.496
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    465.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": null
+    }
+   ],
+   [
+    465.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_13",
+     "peer": "agv_19"
+    }
+   ],
+   [
+    466.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_13"
+    }
+   ],
+   [
+    470.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    471.0,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_13",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_09",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    471.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_13",
+     "priority": "agv_09",
+     "pair": [
+      "agv_09",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    472.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_13",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    472.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    477.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": null
+    }
+   ],
+   [
+    477.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_23"
+    }
+   ],
+   [
+    477.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_05"
+    }
+   ],
+   [
+    477.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_19",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    480.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    496.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_25"
+    }
+   ],
+   [
+    497.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": null
+    }
+   ],
+   [
+    497.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_13",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    497.5,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    497.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_13"
+    }
+   ],
+   [
+    497.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_19",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    497.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    497.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_13",
+     "priority": "agv_05",
+     "pair": [
+      "agv_13",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    499.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_13",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    499.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_19"
+    }
+   ],
+   [
+    502.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": null
+    }
+   ],
+   [
+    502.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_13",
+     "peer": "agv_05"
+    }
+   ],
+   [
+    502.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_13"
+    }
+   ],
+   [
+    503.1,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    504.1,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_05"
+    }
+   ],
+   [
+    504.4,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_13",
+     "peer": "agv_05",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_13",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    504.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_13",
+     "peer": "agv_05",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_13",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    504.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_13",
+     "priority": "agv_09",
+     "pair": [
+      "agv_13",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    506.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_13",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    506.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "maneuver_agv_05"
+    }
+   ],
+   [
+    507.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "peer_within_W_agv_05"
+    }
+   ],
+   [
+    511.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    514.2,
+    "lcr_event",
+    "lock_escape",
+    {
+     "robot": "agv_13",
+     "partner": "agv_05",
+     "d": -0.6
+    }
+   ],
+   [
+    514.4,
+    "lcr_event",
+    "goal_ended",
+    {
+     "robot": "agv_13"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "DYN",
+  "agvs": 25,
+  "seed": 5,
+  "config": "rh_aco2b",
+  "blocker": "agv_09",
+  "blocker_moved240": 37.5,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "DYN_n30_s3_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_07",
+  "t_fail": 1024.6,
+  "leg": "DELIVERY",
+  "target": "Dispatch_02",
+  "agv": "agv_09",
+  "t_freeze": 724.5,
+  "frozen_s": 300.1,
+  "partner": "agv_07",
+  "d_freeze": 0.61,
+  "x_pose": [
+   -4.0,
+   -5.1,
+   0.86
+  ],
+  "p_pose": [
+   -3.98,
+   -4.48,
+   1.57
+  ],
+  "d_fail": 0.47,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": true,
+   "v": 0.2
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "x_moved_close": 0.25,
+  "p_moved_close": 0.25,
+  "t_close": 723.5,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_10",
+    0.86,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    685.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_02",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    685.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    686.6,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_07",
+     "why": "sigma_near_other",
+     "pair": [
+      "agv_07",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    686.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_07",
+     "priority": "agv_10",
+     "pair": [
+      "agv_07",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    688.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_07",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    688.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    688.9,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    692.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    692.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_02",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    694.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_10",
+     "priority": "agv_09",
+     "pair": [
+      "agv_10",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    695.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "held_obstacle_agv_10"
+    }
+   ],
+   [
+    695.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "maneuver_agv_09"
+    }
+   ],
+   [
+    695.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": null
+    }
+   ],
+   [
+    695.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "maneuver_agv_09"
+    }
+   ],
+   [
+    695.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_07",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    696.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_07"
+    }
+   ],
+   [
+    696.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    696.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_10",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    696.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    696.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    697.9,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    701.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_09",
+     "priority": "agv_07",
+     "pair": [
+      "agv_07",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    702.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    703.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    706.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    706.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    706.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    707.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": null
+    }
+   ],
+   [
+    707.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_02",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    707.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    707.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_10",
+     "peer": "agv_09"
+    }
+   ],
+   [
+    707.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_09"
+    }
+   ],
+   [
+    707.8,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    707.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_09",
+     "priority": "agv_02",
+     "pair": [
+      "agv_02",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    708.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_10",
+     "priority": "agv_07",
+     "pair": [
+      "agv_10",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    709.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_09",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    709.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    709.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_10",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    710.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_10",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    711.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    711.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    712.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    712.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    712.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": null
+    }
+   ],
+   [
+    712.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_09",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    713.2,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_09"
+    }
+   ],
+   [
+    713.5,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    713.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    713.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    714.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    719.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    720.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    720.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_09",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    720.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_09",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    721.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_09",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    726.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "DYN",
+  "agvs": 30,
+  "seed": 3,
+  "config": "fifo_dca",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "SAT_n10_s3_rh_aco2b",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_10",
+  "t_fail": 1625.6,
+  "leg": "PICKUP",
+  "target": "Quality_08",
+  "agv": "agv_01",
+  "t_freeze": 1319.0,
+  "frozen_s": 306.6,
+  "partner": "agv_08",
+  "d_freeze": 1.1,
+  "x_pose": [
+   -5.63,
+   -5.87,
+   -0.68
+  ],
+  "p_pose": [
+   -4.58,
+   -5.54,
+   1.57
+  ],
+  "d_fail": 7.12,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_03",
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_03",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 0.14,
+  "p_moved_close": 0.0,
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    1281.8,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    1282.8,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    1288.5,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    1289.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_08",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    1291.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1291.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1291.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "maneuver_agv_03"
+    }
+   ],
+   [
+    1292.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": null
+    }
+   ],
+   [
+    1292.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1292.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    1293.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_08",
+     "priority": "agv_03",
+     "pair": [
+      "agv_08",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1294.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1295.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1296.2,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    1300.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_08",
+     "priority": "agv_03",
+     "pair": [
+      "agv_08",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1301.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_10",
+     "pair": [
+      "agv_01",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1301.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1302.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1303.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1303.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1303.2,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    1306.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1307.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1308.0,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1309.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": null
+    }
+   ],
+   [
+    1309.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1310.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    1311.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1312.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1312.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    1318.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_03",
+     "pair": [
+      "agv_01",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1319.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1320.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1320.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1322.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_10"
+    }
+   ],
+   [
+    1322.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": null
+    }
+   ],
+   [
+    1322.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1323.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    1323.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    1329.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "cm_stop"
+    }
+   ],
+   [
+    1333.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_02"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 10,
+  "seed": 3,
+  "config": "rh_aco2b",
+  "blocker": "agv_03",
+  "blocker_moved240": 45.0,
+  "blocker_state": "DELIVERY/ROUTE/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 1,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "SAT_n15_s2_rh_dca",
+  "outcome": "deadlock",
+  "class": "Z_no_unresolved_robot",
+  "mode": "SAT",
+  "agvs": 15,
+  "seed": 2,
+  "config": "rh_dca",
+  "sub": null
+ },
+ {
+  "run": "SAT_n15_s3_rh_aco2b",
+  "outcome": "resource_stall",
+  "first_unresolved_agv": "agv_10",
+  "t_fail": 883.85,
+  "leg": "PICKUP",
+  "target": "Warehouse_07",
+  "agv": "agv_10",
+  "t_freeze": 585.0,
+  "frozen_s": 298.9,
+  "partner": "agv_03",
+  "d_freeze": 0.68,
+  "x_pose": [
+   3.98,
+   -4.55,
+   1.57
+  ],
+  "p_pose": [
+   4.04,
+   -5.23,
+   -0.67
+  ],
+  "d_fail": 0.57,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_10",
+   "cm": 2,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 0.55,
+  "p_moved_close": 0.0,
+  "t_close": 582.5,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": false,
+   "v": -0.2
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_10",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_14",
+    1.18,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    545.8,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    546.6,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    546.8,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    546.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    547.0,
+    "lcr_event",
+    "abs_deferred",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    547.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_10",
+     "pair": [
+      "agv_14",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    548.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    549.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "maneuver_agv_10"
+    }
+   ],
+   [
+    551.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    552.5,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    553.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    553.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    555.4,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_14",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    557.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_13",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    557.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    559.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    561.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    561.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    563.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_10",
+     "pair": [
+      "agv_03",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    564.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    565.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    565.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    567.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": null
+    }
+   ],
+   [
+    568.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    568.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_14",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    568.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_03"
+    }
+   ],
+   [
+    568.7,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    569.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_10",
+     "pair": [
+      "agv_14",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    570.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    571.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    574.4,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    576.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    576.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    578.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_14",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    579.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    579.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_03",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    580.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_03",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    580.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_10",
+     "pair": [
+      "agv_03",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    582.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    582.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "peer_within_W_agv_14"
+    }
+   ],
+   [
+    582.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "peer_within_W_agv_10"
+    }
+   ],
+   [
+    584.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_09"
+    }
+   ],
+   [
+    588.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_03",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    598.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "SAT",
+  "agvs": 15,
+  "seed": 3,
+  "config": "rh_aco2b",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "SAT_n15_s4_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_01",
+  "t_fail": 1454.85,
+  "leg": "PICKUP",
+  "target": "Warehouse_04",
+  "agv": "agv_12",
+  "t_freeze": 1150.5,
+  "frozen_s": 304.3,
+  "partner": "agv_08",
+  "d_freeze": 0.92,
+  "x_pose": [
+   4.31,
+   -4.9,
+   2.46
+  ],
+  "p_pose": [
+   3.65,
+   -5.54,
+   3.14
+  ],
+  "d_fail": 7.8,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.233
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 0.5,
+  "p_moved_close": 0.0,
+  "t_close": 1150.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [
+   [
+    "agv_01",
+    1.2,
+    "EXIT",
+    "FREE"
+   ]
+  ],
+  "events": [
+   [
+    1118.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1124.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_15",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1131.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1137.7,
+    "route_changed",
+    "ca_coordination",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1138.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1145.4,
+    "lcr_event",
+    "abs_timeout",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1145.6,
+    "lcr_event",
+    "terminate_cancel_pending",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    1145.7,
+    "retry",
+    "lcr_cancel_goal",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    1146.8,
+    "lcr_event",
+    "terminated",
+    {
+     "robot": "agv_08",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    1149.7,
+    "route_changed",
+    "retry",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    1149.8,
+    "lcr_event",
+    "goal_changed",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    1150.0,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_08",
+     "why": "sigma_near_other",
+     "pair": [
+      "agv_08",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1150.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_08",
+     "priority": "agv_12",
+     "pair": [
+      "agv_08",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1150.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_01",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_01"
+     ]
+    }
+   ],
+   [
+    1151.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_01",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_01"
+     ]
+    }
+   ],
+   [
+    1151.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1151.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_12",
+     "peer": "agv_01",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_12",
+      "agv_01"
+     ]
+    }
+   ],
+   [
+    1151.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1151.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "maneuver_agv_01"
+    }
+   ],
+   [
+    1151.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "peer_within_W_agv_12"
+    }
+   ],
+   [
+    1152.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1153.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "plan_through_held_agv_08"
+    }
+   ],
+   [
+    1153.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1153.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "peer_within_W_agv_01"
+    }
+   ],
+   [
+    1155.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1155.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1158.6,
+    "route_changed",
+    "costmap_blocked_by_agv_01",
+    {
+     "agv": "agv_12"
+    }
+   ],
+   [
+    1159.5,
+    "lcr_event",
+    "lock_escape",
+    {
+     "robot": "agv_12",
+     "partner": "agv_01",
+     "d": -0.6
+    }
+   ],
+   [
+    1159.6,
+    "lcr_event",
+    "goal_ended",
+    {
+     "robot": "agv_12"
+    }
+   ],
+   [
+    1159.6,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_08",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    1161.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "maneuver_agv_01"
+    }
+   ],
+   [
+    1162.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1162.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "maneuver_agv_01"
+    }
+   ],
+   [
+    1162.6,
+    "route_changed",
+    "costmap_blocked_by_agv_08",
+    {
+     "agv": "agv_06"
+    }
+   ],
+   [
+    1164.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "plan_through_held_agv_08"
+    }
+   ],
+   [
+    1165.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    1165.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "A_free_into_held",
+  "mode": "SAT",
+  "agvs": 15,
+  "seed": 4,
+  "config": "fifo_dca",
+  "blocker": "agv_03",
+  "blocker_moved240": 28.3,
+  "blocker_state": "DELIVERY/SETTLE/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 1,
+  "sub": "A_free_into_held"
+ },
+ {
+  "run": "SAT_n15_s5_fifo_aco2b",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_13",
+  "t_fail": 710.85,
+  "leg": "DELIVERY",
+  "target": "Dispatch_03",
+  "agv": "agv_02",
+  "t_freeze": 411.5,
+  "frozen_s": 299.4,
+  "partner": "agv_13",
+  "d_freeze": 0.58,
+  "x_pose": [
+   -1.39,
+   -1.24,
+   -1.84
+  ],
+  "p_pose": [
+   -1.9,
+   -1.53,
+   3.14
+  ],
+  "d_fail": 0.49,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 1,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "x_moved_close": 0.43,
+  "p_moved_close": 0.34,
+  "t_close": 410.5,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_14",
+    0.94,
+    "ROUTE",
+    "YIELDING"
+   ],
+   [
+    "agv_11",
+    1.15,
+    "ROUTE",
+    "TERMINATING"
+   ]
+  ],
+  "events": [
+   [
+    375.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    375.1,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_13"
+    }
+   ],
+   [
+    375.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_12"
+    }
+   ],
+   [
+    382.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    386.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": null
+    }
+   ],
+   [
+    387.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_02",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    387.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_02"
+    }
+   ],
+   [
+    387.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_04",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    387.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    387.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    387.6,
+    "lcr_event",
+    "abs_timeout",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    389.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_06",
+     "priority": "agv_13",
+     "pair": [
+      "agv_06",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    391.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_13",
+     "pair": [
+      "agv_13",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    391.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_06",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    391.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    392.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    393.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    393.9,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_13"
+    }
+   ],
+   [
+    396.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_02",
+     "pair": [
+      "agv_01",
+      "agv_02"
+     ]
+    }
+   ],
+   [
+    396.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_04",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    396.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    396.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    396.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    396.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_14",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    398.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    398.6,
+    "lcr_event",
+    "abs_deferred",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    399.6,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_13"
+    }
+   ],
+   [
+    402.8,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_14",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_02",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    402.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_14",
+     "priority": "agv_02",
+     "pair": [
+      "agv_02",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    404.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_14",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    404.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    406.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_13"
+    }
+   ],
+   [
+    406.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_02",
+     "peer": "agv_13",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_02",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    407.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_02",
+     "peer": "agv_13",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_02",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    407.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_02",
+     "peer": "agv_13",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_02",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    409.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_06",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    410.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    413.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    413.4,
+    "route_changed",
+    "costmap_blocked_by_agv_02",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    415.0,
+    "route_changed",
+    "costmap_blocked_by_agv_13",
+    {
+     "agv": "agv_02"
+    }
+   ],
+   [
+    415.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    415.2,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_11",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_02",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    415.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_11",
+     "priority": "agv_02",
+     "pair": [
+      "agv_02",
+      "agv_11"
+     ]
+    }
+   ],
+   [
+    415.4,
+    "lcr_event",
+    "held_obstacle_yield",
+    {
+     "robot": "agv_02",
+     "d": 1.15
+    }
+   ],
+   [
+    416.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "plan_through_held_agv_02"
+    }
+   ],
+   [
+    416.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    416.4,
+    "route_changed",
+    "costmap_blocked_by_agv_02",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    416.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_02",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    417.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_06"
+    }
+   ],
+   [
+    418.2,
+    "route_changed",
+    "costmap_blocked_by_agv_11",
+    {
+     "agv": "agv_02"
+    }
+   ],
+   [
+    422.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "held_obstacle_agv_14"
+    }
+   ],
+   [
+    426.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_01"
+    }
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "SAT",
+  "agvs": 15,
+  "seed": 5,
+  "config": "fifo_aco2b",
+  "blocker": "agv_11",
+  "blocker_moved240": 44.6,
+  "blocker_state": "RETRY/ROUTE/TERMINATING/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "SAT_n15_s5_rh_aco2b",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_08",
+  "t_fail": 794.85,
+  "leg": "DELIVERY",
+  "target": "Dispatch_04",
+  "agv": "agv_01",
+  "t_freeze": 491.5,
+  "frozen_s": 303.4,
+  "partner": "agv_08",
+  "d_freeze": 1.29,
+  "x_pose": [
+   -1.34,
+   -1.34,
+   2.19
+  ],
+  "p_pose": [
+   -2.62,
+   -1.52,
+   3.13
+  ],
+  "d_fail": 0.51,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_08",
+   "cm": 0,
+   "goal": true,
+   "v": 0.42
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 0.0,
+  "p_moved_close": 0.56,
+  "t_close": 493.0,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_08",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    451.9,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    453.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    457.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    458.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": null
+    }
+   ],
+   [
+    458.6,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_08",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    458.9,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    459.0,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_08"
+    }
+   ],
+   [
+    459.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    459.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    461.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    466.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    467.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    472.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    472.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_08",
+     "pair": [
+      "agv_01",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    474.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    474.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    476.6,
+    "route_changed",
+    "costmap_blocked_by_agv_01",
+    {
+     "agv": "agv_02"
+    }
+   ],
+   [
+    477.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": null
+    }
+   ],
+   [
+    477.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    477.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    477.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    477.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    477.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    477.9,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    482.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    483.6,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    490.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    490.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_08",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    491.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_08",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    491.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_01",
+     "priority": "agv_08",
+     "pair": [
+      "agv_01",
+      "agv_08"
+     ]
+    }
+   ],
+   [
+    493.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_01",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    493.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_08"
+    }
+   ],
+   [
+    493.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_08"
+    }
+   ],
+   [
+    496.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "maneuver_agv_08"
+    }
+   ],
+   [
+    496.8,
+    "lcr_event",
+    "abs_deferred",
+    {
+     "robot": "agv_05",
+     "why": "maneuver_agv_08"
+    }
+   ],
+   [
+    499.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_01",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    500.5,
+    "lcr_event",
+    "escape_rejected",
+    {
+     "robot": "agv_01",
+     "partner": "agv_08",
+     "d": -0.6,
+     "why": "enters_path_of_agv_12"
+    }
+   ],
+   [
+    500.5,
+    "lcr_event",
+    "lock_escape",
+    {
+     "robot": "agv_01",
+     "partner": "agv_08",
+     "d": -0.4
+    }
+   ],
+   [
+    500.6,
+    "lcr_event",
+    "goal_ended",
+    {
+     "robot": "agv_01"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 15,
+  "seed": 5,
+  "config": "rh_aco2b",
+  "blocker": "agv_08",
+  "blocker_moved240": 0.8,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F2_chain_stalled_blocker"
+ },
+ {
+  "run": "SAT_n15_s5_rh_dca",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_09",
+  "t_fail": 1112.3,
+  "leg": "DELIVERY",
+  "target": "Dispatch_02",
+  "agv": "agv_09",
+  "t_freeze": 1010.5,
+  "frozen_s": 101.8,
+  "partner": "agv_07",
+  "d_freeze": 0.87,
+  "x_pose": [
+   -6.71,
+   -5.54,
+   -0.0
+  ],
+  "p_pose": [
+   -6.13,
+   -6.18,
+   -3.05
+  ],
+  "d_fail": 0.8,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.415
+  },
+  "p_at_freeze": {
+   "stage": "RETRY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 1,
+   "goal": false,
+   "v": 0.0
+  },
+  "x_moved_close": 0.33,
+  "p_moved_close": 0.0,
+  "t_close": 1010.5,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.415
+  },
+  "p_at_close": {
+   "stage": "RETRY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 1,
+   "goal": false,
+   "v": 0.0
+  },
+  "cm_fail": [
+   0,
+   1
+  ],
+  "third": [
+   [
+    "agv_15",
+    1.43,
+    "NONE",
+    "TERMINATED"
+   ]
+  ],
+  "events": [
+   [
+    977.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    981.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    982.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "held_obstacle_agv_07"
+    }
+   ],
+   [
+    982.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    988.4,
+    "lcr_event",
+    "terminated",
+    {
+     "robot": "agv_15",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    990.5,
+    "retry",
+    "goal_timeout",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    990.6,
+    "lcr_event",
+    "stalled_peer_cleared",
+    {
+     "robot": "agv_07"
+    }
+   ],
+   [
+    1000.0,
+    "lcr_event",
+    "abs_deferred",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1003.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": null
+    }
+   ],
+   [
+    1003.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1003.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_09"
+    }
+   ],
+   [
+    1010.5,
+    "route_changed",
+    "retry",
+    {
+     "agv": "agv_07"
+    }
+   ],
+   [
+    1010.6,
+    "lcr_event",
+    "stalled_peer",
+    {
+     "robot": "agv_07"
+    }
+   ],
+   [
+    1010.8,
+    "lcr_event",
+    "held_obstacle_yield",
+    {
+     "robot": "agv_09",
+     "d": 0.81
+    }
+   ],
+   [
+    1011.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_07",
+     "peer": "agv_03",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_07",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1011.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_07",
+     "peer": "agv_03",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_07",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1011.4,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_07",
+     "peer": "agv_03",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_07",
+      "agv_03"
+     ]
+    }
+   ],
+   [
+    1012.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1012.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1012.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "held_obstacle_agv_07"
+    }
+   ],
+   [
+    1017.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1017.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1018.2,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_09",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    1022.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ]
+  ],
+  "class": "A_free_into_held_goalless",
+  "mode": "SAT",
+  "agvs": 15,
+  "seed": 5,
+  "config": "rh_dca",
+  "blocker": "agv_07",
+  "blocker_moved240": 0.0,
+  "blocker_state": "RETRY/ROUTE/FREE/cm1",
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "A_free_into_held_goalless"
+ },
+ {
+  "run": "SAT_n20_s1_fifo_aco2b",
+  "outcome": "parking_timeout",
+  "class": "Z_no_unresolved_robot",
+  "mode": "SAT",
+  "agvs": 20,
+  "seed": 1,
+  "config": "fifo_aco2b",
+  "sub": null
+ },
+ {
+  "run": "SAT_n20_s3_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_02",
+  "t_fail": 2252.6,
+  "leg": "DELIVERY",
+  "target": "Quality_01",
+  "agv": "agv_03",
+  "t_freeze": 1949.0,
+  "frozen_s": 303.6,
+  "partner": "agv_02",
+  "d_freeze": 1.32,
+  "x_pose": [
+   4.0,
+   -5.18,
+   -2.49
+  ],
+  "p_pose": [
+   3.98,
+   -3.86,
+   1.57
+  ],
+  "d_fail": 0.57,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_02",
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 2.06,
+  "p_moved_close": 2.44,
+  "t_close": 1951.5,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_02",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [
+   [
+    "agv_09",
+    1.41,
+    "ROUTE",
+    "YIELDING"
+   ]
+  ],
+  "events": [
+   [
+    1911.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "peer_within_W_agv_03"
+    }
+   ],
+   [
+    1911.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1912.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": null
+    }
+   ],
+   [
+    1913.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_02",
+     "peer": "agv_17"
+    }
+   ],
+   [
+    1913.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_02"
+    }
+   ],
+   [
+    1913.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    1917.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    1930.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "peer_within_W_agv_09"
+    }
+   ],
+   [
+    1930.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "peer_within_W_agv_03"
+    }
+   ],
+   [
+    1930.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1931.7,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_02"
+    }
+   ],
+   [
+    1934.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "bypass_pending_agv_09"
+    }
+   ],
+   [
+    1935.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "maneuver_agv_02"
+    }
+   ],
+   [
+    1936.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": null
+    }
+   ],
+   [
+    1936.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_03",
+     "peer": "agv_17"
+    }
+   ],
+   [
+    1937.2,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_03"
+    }
+   ],
+   [
+    1937.3,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_02"
+    }
+   ],
+   [
+    1938.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_09",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_09"
+     ]
+    }
+   ],
+   [
+    1940.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_09",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1940.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1941.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1942.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_03",
+     "pair": [
+      "agv_03",
+      "agv_12"
+     ]
+    }
+   ],
+   [
+    1944.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_12",
+     "peer": "agv_03"
+    }
+   ],
+   [
+    1944.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    1945.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1948.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_02"
+    }
+   ],
+   [
+    1948.6,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_03",
+     "peer": "agv_02",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_03",
+      "agv_02"
+     ]
+    }
+   ],
+   [
+    1948.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_02",
+     "pair": [
+      "agv_03",
+      "agv_02"
+     ]
+    }
+   ],
+   [
+    1949.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "maneuver_agv_02"
+    }
+   ],
+   [
+    1949.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "held_obstacle_agv_03"
+    }
+   ],
+   [
+    1949.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "maneuver_agv_02"
+    }
+   ],
+   [
+    1950.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    1950.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "maneuver_agv_02"
+    }
+   ],
+   [
+    1951.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "peer_within_W_agv_02"
+    }
+   ],
+   [
+    1955.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "cm_stop"
+    }
+   ],
+   [
+    1957.6,
+    "route_changed",
+    "costmap_blocked_by_agv_02",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    1957.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_03",
+     "peer": "agv_02"
+    }
+   ],
+   [
+    1957.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "held_obstacle_agv_03"
+    }
+   ],
+   [
+    1960.8,
+    "route_changed",
+    "costmap_blocked_by_agv_03",
+    {
+     "agv": "agv_09"
+    }
+   ],
+   [
+    1961.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_09",
+     "peer": "agv_03"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 20,
+  "seed": 3,
+  "config": "fifo_dca",
+  "blocker": "agv_02",
+  "blocker_moved240": 0.8,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F2_chain_stalled_blocker"
+ },
+ {
+  "run": "SAT_n20_s4_rh_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_18",
+  "t_fail": 449.85,
+  "leg": "DELIVERY",
+  "target": "Assembly_07",
+  "agv": "agv_17",
+  "t_freeze": 146.5,
+  "frozen_s": 303.4,
+  "partner": "agv_18",
+  "d_freeze": 1.42,
+  "x_pose": [
+   3.47,
+   -5.91,
+   -2.47
+  ],
+  "p_pose": [
+   3.51,
+   -7.33,
+   -1.57
+  ],
+  "d_fail": 0.5,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_19",
+   "cm": 0,
+   "goal": true,
+   "v": 0.42
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": -0.2
+  },
+  "x_moved_close": 0.0,
+  "p_moved_close": 0.54,
+  "t_close": 148.5,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_19",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": false,
+   "v": -0.2
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    106.8,
+    "route_changed",
+    "ca_coordination",
+    {
+     "agv": "agv_18"
+    }
+   ],
+   [
+    108.6,
+    "route_changed",
+    "costmap_blocked_by_agv_16",
+    {
+     "agv": "agv_18"
+    }
+   ],
+   [
+    113.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_17",
+     "priority": "agv_11",
+     "pair": [
+      "agv_11",
+      "agv_17"
+     ]
+    }
+   ],
+   [
+    114.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_17",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    114.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    117.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_18",
+     "priority": "agv_19",
+     "pair": [
+      "agv_18",
+      "agv_19"
+     ]
+    }
+   ],
+   [
+    119.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_18",
+     "peer": "agv_19"
+    }
+   ],
+   [
+    120.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_18",
+     "peer": "agv_19"
+    }
+   ],
+   [
+    120.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_18"
+    }
+   ],
+   [
+    124.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": null
+    }
+   ],
+   [
+    124.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_17",
+     "peer": "agv_11"
+    }
+   ],
+   [
+    125.2,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_17"
+    }
+   ],
+   [
+    128.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_19",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    129.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    130.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_17",
+     "priority": "agv_18",
+     "pair": [
+      "agv_17",
+      "agv_18"
+     ]
+    }
+   ],
+   [
+    132.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_17",
+     "peer": "agv_18"
+    }
+   ],
+   [
+    132.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    133.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_19",
+     "why": "conflict_with_agv_18"
+    }
+   ],
+   [
+    138.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": null
+    }
+   ],
+   [
+    138.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_17",
+     "peer": "agv_18"
+    }
+   ],
+   [
+    138.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_17"
+    }
+   ],
+   [
+    138.8,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_18"
+    }
+   ],
+   [
+    144.5,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_18"
+    }
+   ],
+   [
+    145.5,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_18"
+    }
+   ],
+   [
+    145.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_17",
+     "peer": "agv_18",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_17",
+      "agv_18"
+     ]
+    }
+   ],
+   [
+    146.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_17",
+     "peer": "agv_18",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_17",
+      "agv_18"
+     ]
+    }
+   ],
+   [
+    146.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_17",
+     "peer": "agv_18",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_17",
+      "agv_18"
+     ]
+    }
+   ],
+   [
+    146.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_17",
+     "priority": "agv_19",
+     "pair": [
+      "agv_17",
+      "agv_19"
+     ]
+    }
+   ],
+   [
+    148.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_17",
+     "peer": "agv_19"
+    }
+   ],
+   [
+    148.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_19"
+    }
+   ],
+   [
+    155.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "cm_stop"
+    }
+   ],
+   [
+    159.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_11"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 20,
+  "seed": 4,
+  "config": "rh_dca",
+  "blocker": "agv_19",
+  "blocker_moved240": 35.2,
+  "blocker_state": "DELIVERY/ROUTE/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "SAT_n20_s5_rh_aco2b",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_04",
+  "t_fail": 867.35,
+  "leg": "DELIVERY",
+  "target": "Assembly_04",
+  "agv": "agv_04",
+  "t_freeze": 567.5,
+  "frozen_s": 299.9,
+  "partner": "agv_01",
+  "d_freeze": 0.52,
+  "x_pose": [
+   5.54,
+   -6.92,
+   -1.58
+  ],
+  "p_pose": [
+   5.25,
+   -6.49,
+   -0.57
+  ],
+  "d_fail": 0.47,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "EXIT",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 2,
+   "goal": false,
+   "v": -0.08
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 1,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 1.82,
+  "p_moved_close": 0.51,
+  "t_close": 549.5,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_12",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    531.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_13"
+    }
+   ],
+   [
+    531.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "peer_within_W_agv_01"
+    }
+   ],
+   [
+    531.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    531.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "peer_within_W_agv_01"
+    }
+   ],
+   [
+    531.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    535.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    536.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    538.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    552.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    554.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "peer_within_W_agv_01"
+    }
+   ],
+   [
+    554.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    555.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "parked_no_bypass_agv_04"
+    }
+   ],
+   [
+    556.4,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    556.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_04"
+    }
+   ],
+   [
+    557.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    558.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "peer_within_W_agv_13"
+    }
+   ],
+   [
+    558.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    560.8,
+    "lcr_event",
+    "abs_timeout",
+    {
+     "robot": "agv_13",
+     "why": "peer_within_W_agv_01"
+    }
+   ],
+   [
+    561.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "bypass_pending_agv_13"
+    }
+   ],
+   [
+    561.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": "maneuver_agv_04"
+    }
+   ],
+   [
+    562.0,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    562.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_01",
+     "why": null
+    }
+   ],
+   [
+    562.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_01",
+     "peer": "agv_12"
+    }
+   ],
+   [
+    562.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_01"
+    }
+   ],
+   [
+    562.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    562.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    563.0,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_04"
+    }
+   ],
+   [
+    563.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_04",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    563.4,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_01",
+     "peer": "agv_04",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_01",
+      "agv_04"
+     ]
+    }
+   ],
+   [
+    567.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    577.6,
+    "lcr_event",
+    "abs_timeout",
+    {
+     "robot": "agv_12",
+     "why": "conflict_with_agv_01"
+    }
+   ],
+   [
+    582.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_12",
+     "priority": "agv_01",
+     "pair": [
+      "agv_01",
+      "agv_12"
+     ]
+    }
+   ]
+  ],
+  "class": "B_docking_entry_exit",
+  "mode": "SAT",
+  "agvs": 20,
+  "seed": 5,
+  "config": "rh_aco2b",
+  "blocker": null,
+  "blocker_moved240": null,
+  "blocker_state": null,
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "B_docking_entry_exit"
+ },
+ {
+  "run": "SAT_n25_s1_rh_aco2b",
+  "outcome": "deadlock",
+  "class": "Z_no_unresolved_robot",
+  "mode": "SAT",
+  "agvs": 25,
+  "seed": 1,
+  "config": "rh_aco2b",
+  "sub": null
+ },
+ {
+  "run": "SAT_n25_s4_rh_dca",
+  "outcome": "deadlock",
+  "class": "Z_no_unresolved_robot",
+  "mode": "SAT",
+  "agvs": 25,
+  "seed": 4,
+  "config": "rh_dca",
+  "sub": null
+ },
+ {
+  "run": "SAT_n25_s5_fifo_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_15",
+  "t_fail": 1352.1,
+  "leg": "DELIVERY",
+  "target": "Quality_01",
+  "agv": "agv_05",
+  "t_freeze": 1048.5,
+  "frozen_s": 303.6,
+  "partner": "agv_11",
+  "d_freeze": 0.98,
+  "x_pose": [
+   5.71,
+   -5.05,
+   -2.51
+  ],
+  "p_pose": [
+   6.56,
+   -5.54,
+   2.59
+  ],
+  "d_fail": 12.38,
+  "x_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_15",
+   "cm": 0,
+   "goal": true,
+   "v": 0.482
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_13",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 2.51,
+  "p_moved_close": 0.0,
+  "t_close": 1042.5,
+  "x_at_close": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.5
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_13",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [
+   [
+    "agv_15",
+    1.23,
+    "EXIT",
+    "FREE"
+   ]
+  ],
+  "events": [
+   [
+    1012.7,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_11"
+    }
+   ],
+   [
+    1014.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_11",
+     "priority": "agv_15",
+     "pair": [
+      "agv_11",
+      "agv_15"
+     ]
+    }
+   ],
+   [
+    1015.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1015.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_15"
+    }
+   ],
+   [
+    1017.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    1020.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_15"
+    }
+   ],
+   [
+    1020.8,
+    "lcr_event",
+    "held_obstacle_yield",
+    {
+     "robot": "agv_05",
+     "d": 2.71
+    }
+   ],
+   [
+    1021.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "maneuver_agv_15"
+    }
+   ],
+   [
+    1021.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": null
+    }
+   ],
+   [
+    1021.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_11",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1021.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_11"
+    }
+   ],
+   [
+    1021.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    1022.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_11",
+     "priority": "agv_15",
+     "pair": [
+      "agv_11",
+      "agv_15"
+     ]
+    }
+   ],
+   [
+    1022.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    1022.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "held_obstacle_agv_13"
+    }
+   ],
+   [
+    1024.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1024.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": null
+    }
+   ],
+   [
+    1024.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    1024.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    1024.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_05"
+    }
+   ],
+   [
+    1028.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1033.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_05",
+     "priority": "agv_13",
+     "pair": [
+      "agv_05",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    1033.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    1033.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": null
+    }
+   ],
+   [
+    1034.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_11",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1034.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_11"
+    }
+   ],
+   [
+    1035.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    1035.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_11"
+    }
+   ],
+   [
+    1039.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_11",
+     "priority": "agv_13",
+     "pair": [
+      "agv_11",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    1039.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": null
+    }
+   ],
+   [
+    1039.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    1040.2,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_05"
+    }
+   ],
+   [
+    1041.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_11",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    1041.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1041.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1048.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_05",
+     "peer": "agv_15",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_05",
+      "agv_15"
+     ]
+    }
+   ],
+   [
+    1048.2,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_05",
+     "peer": "agv_15",
+     "why": "sigma_in_sweep",
+     "pair": [
+      "agv_05",
+      "agv_15"
+     ]
+    }
+   ],
+   [
+    1048.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_05",
+     "priority": "agv_15",
+     "pair": [
+      "agv_05",
+      "agv_15"
+     ]
+    }
+   ],
+   [
+    1048.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "held_obstacle_agv_05"
+    }
+   ],
+   [
+    1049.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "maneuver_agv_15"
+    }
+   ],
+   [
+    1049.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "maneuver_agv_13"
+    }
+   ],
+   [
+    1050.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1050.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "maneuver_agv_15"
+    }
+   ],
+   [
+    1051.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "peer_within_W_agv_15"
+    }
+   ],
+   [
+    1055.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    1058.0,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_05",
+     "peer": "agv_15"
+    }
+   ],
+   [
+    1058.8,
+    "lcr_event",
+    "escape_rejected",
+    {
+     "robot": "agv_05",
+     "partner": "agv_15",
+     "d": 0.6,
+     "why": "enters_path_of_agv_11"
+    }
+   ],
+   [
+    1058.8,
+    "lcr_event",
+    "escape_rejected",
+    {
+     "robot": "agv_05",
+     "partner": "agv_15",
+     "d": 0.4,
+     "why": "enters_path_of_agv_11"
+    }
+   ],
+   [
+    1058.8,
+    "lcr_event",
+    "escape_rejected",
+    {
+     "robot": "agv_05",
+     "partner": "agv_15",
+     "d": 0.25,
+     "why": "enters_path_of_agv_11"
+    }
+   ],
+   [
+    1061.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_11",
+     "why": "maneuver_agv_15"
+    }
+   ]
+  ],
+  "class": "A_free_into_held",
+  "mode": "SAT",
+  "agvs": 25,
+  "seed": 5,
+  "config": "fifo_dca",
+  "blocker": "agv_15",
+  "blocker_moved240": 0.9,
+  "blocker_state": "DELIVERY/EXIT/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "A_free_into_held"
+ },
+ {
+  "run": "SAT_n30_s1_fifo_dca",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_03",
+  "t_fail": 496.5,
+  "leg": "DELIVERY",
+  "target": "Assembly_03",
+  "agv": "agv_03",
+  "t_freeze": 89.5,
+  "frozen_s": 407.0,
+  "partner": "agv_01",
+  "d_freeze": 2.04,
+  "x_pose": [
+   4.53,
+   -5.66,
+   1.57
+  ],
+  "p_pose": [
+   6.57,
+   -5.55,
+   -2.75
+  ],
+  "d_fail": 0.51,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.483
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 0,
+  "p_moved_close": 0,
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    63.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_07",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    70.7,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    76.3,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    77.3,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    83.0,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_03"
+    }
+   ],
+   [
+    84.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_06",
+     "why": "conflict_with_agv_03"
+    }
+   ],
+   [
+    91.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_03",
+     "priority": "agv_07",
+     "pair": [
+      "agv_03",
+      "agv_07"
+     ]
+    }
+   ],
+   [
+    92.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_03",
+     "peer": "agv_07"
+    }
+   ],
+   [
+    93.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "maneuver_agv_07"
+    }
+   ],
+   [
+    93.5,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    97.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_07"
+    }
+   ],
+   [
+    99.2,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    100.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_03",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    100.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_01"
+    }
+   ],
+   [
+    100.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_09",
+     "priority": "agv_01",
+     "pair": [
+      "agv_09",
+      "agv_01"
+     ]
+    }
+   ],
+   [
+    102.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_09",
+     "peer": "agv_01"
+    }
+   ],
+   [
+    102.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_09",
+     "why": "maneuver_agv_01"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 30,
+  "seed": 1,
+  "config": "fifo_dca",
+  "blocker": "agv_07",
+  "blocker_moved240": 25.9,
+  "blocker_state": "PICKUP/ENTER/FREE/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "SAT_n30_s1_rh_aco2b",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_27",
+  "t_fail": 849.7,
+  "leg": "DELIVERY",
+  "target": "Dispatch_05",
+  "agv": "agv_08",
+  "t_freeze": 399.5,
+  "frozen_s": 450.2,
+  "partner": "agv_27",
+  "d_freeze": 1.43,
+  "x_pose": [
+   -0.52,
+   0.09,
+   2.15
+  ],
+  "p_pose": [
+   -0.51,
+   1.52,
+   0.0
+  ],
+  "d_fail": 0.62,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_27",
+   "cm": 0,
+   "goal": true,
+   "v": 0.06
+  },
+  "p_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_24",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 0.0,
+  "p_moved_close": 0.48,
+  "t_close": 403.0,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_27",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 3,
+   "goal": true,
+   "v": 0.5
+  },
+  "cm_fail": [
+   1,
+   1
+  ],
+  "third": [],
+  "events": [
+   [
+    360.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_27"
+    }
+   ],
+   [
+    365.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    365.9,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_27"
+    }
+   ],
+   [
+    367.0,
+    "route_changed",
+    "costmap_blocked_by_agv_16",
+    {
+     "agv": "agv_27"
+    }
+   ],
+   [
+    367.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_27",
+     "priority": "agv_25",
+     "pair": [
+      "agv_25",
+      "agv_27"
+     ]
+    }
+   ],
+   [
+    368.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_27",
+     "peer": "agv_25"
+    }
+   ],
+   [
+    368.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_27",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    372.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_27",
+     "why": "conflict_with_agv_25"
+    }
+   ],
+   [
+    375.5,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    375.8,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_27"
+    }
+   ],
+   [
+    375.8,
+    "route_changed",
+    "costmap_blocked_by_agv_16",
+    {
+     "agv": "agv_27"
+    }
+   ],
+   [
+    378.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_27",
+     "why": null
+    }
+   ],
+   [
+    378.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_27",
+     "peer": "agv_25"
+    }
+   ],
+   [
+    378.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_27"
+    }
+   ],
+   [
+    380.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    381.1,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    382.1,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    384.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_27",
+     "priority": "agv_24",
+     "pair": [
+      "agv_24",
+      "agv_27"
+     ]
+    }
+   ],
+   [
+    385.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_27",
+     "peer": "agv_24"
+    }
+   ],
+   [
+    385.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_27",
+     "why": "conflict_with_agv_24"
+    }
+   ],
+   [
+    387.8,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    387.9,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_27"
+    }
+   ],
+   [
+    388.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    388.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_27",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    389.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_24",
+     "priority": "agv_08",
+     "pair": [
+      "agv_08",
+      "agv_24"
+     ]
+    }
+   ],
+   [
+    390.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_24",
+     "peer": "agv_08"
+    }
+   ],
+   [
+    390.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_24",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    399.1,
+    "route_changed",
+    "aco2b_coordination",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    399.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_24",
+     "why": "conflict_with_agv_08"
+    }
+   ],
+   [
+    399.2,
+    "route_changed",
+    "costmap_blocked_by_agv_16",
+    {
+     "agv": "agv_08"
+    }
+   ],
+   [
+    399.4,
+    "lcr_event",
+    "held_obstacle_yield",
+    {
+     "robot": "agv_08",
+     "d": 1.44
+    }
+   ],
+   [
+    399.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_27",
+     "why": null
+    }
+   ],
+   [
+    399.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_27",
+     "peer": "agv_24"
+    }
+   ],
+   [
+    400.2,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_27"
+    }
+   ],
+   [
+    400.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_16",
+     "priority": "agv_27",
+     "pair": [
+      "agv_16",
+      "agv_27"
+     ]
+    }
+   ],
+   [
+    400.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_24",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    400.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_08",
+     "peer": "agv_27"
+    }
+   ],
+   [
+    400.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    401.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    402.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_16",
+     "peer": "agv_27"
+    }
+   ],
+   [
+    402.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    406.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    410.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_25"
+    }
+   ],
+   [
+    410.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_25",
+     "priority": "agv_27",
+     "pair": [
+      "agv_25",
+      "agv_27"
+     ]
+    }
+   ],
+   [
+    410.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_08",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    410.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    410.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_24",
+     "why": "conflict_with_agv_27"
+    }
+   ],
+   [
+    411.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_25",
+     "peer": "agv_27"
+    }
+   ],
+   [
+    411.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_25",
+     "why": "conflict_with_agv_27"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 30,
+  "seed": 1,
+  "config": "rh_aco2b",
+  "blocker": "agv_27",
+  "blocker_moved240": 3.9,
+  "blocker_state": "DELIVERY/ROUTE/YIELDING/cm0",
+  "x_became_unresolved": true,
+  "x_yields": 0,
+  "x_futile_yields": 0,
+  "sub": "F2_chain_stalled_blocker"
+ },
+ {
+  "run": "SAT_n30_s3_fifo_aco2b",
+  "outcome": "unrecoverable",
+  "first_unresolved_agv": "agv_03",
+  "t_fail": 1194.7,
+  "leg": "DELIVERY",
+  "target": "Assembly_03",
+  "agv": "agv_13",
+  "t_freeze": 419.0,
+  "frozen_s": 775.7,
+  "partner": "agv_14",
+  "d_freeze": 2.08,
+  "x_pose": [
+   -0.04,
+   -5.91,
+   0.67
+  ],
+  "p_pose": [
+   1.47,
+   -7.34,
+   -1.57
+  ],
+  "d_fail": 6.57,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_04",
+   "cm": 0,
+   "goal": true,
+   "v": 0.34
+  },
+  "p_at_freeze": {
+   "stage": "PICKUP",
+   "phase": "ENTER",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": false,
+   "v": 0.2
+  },
+  "x_moved_close": 0,
+  "p_moved_close": 0,
+  "cm_fail": [
+   2,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    384.2,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_13"
+    }
+   ],
+   [
+    387.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_02",
+     "priority": "agv_13",
+     "pair": [
+      "agv_02",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    387.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    388.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_02",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    388.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_14",
+     "why": null
+    }
+   ],
+   [
+    389.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "maneuver_agv_13"
+    }
+   ],
+   [
+    389.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_14",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    389.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_14"
+    }
+   ],
+   [
+    389.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    389.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    389.9,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_13"
+    }
+   ],
+   [
+    391.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_13"
+    }
+   ],
+   [
+    394.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_04",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    402.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_13",
+     "priority": "agv_14",
+     "pair": [
+      "agv_13",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    402.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_02",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    402.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    403.8,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_02",
+     "peer": "agv_13"
+    }
+   ],
+   [
+    404.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_13",
+     "peer": "agv_14"
+    }
+   ],
+   [
+    404.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_02"
+    }
+   ],
+   [
+    404.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    410.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": null
+    }
+   ],
+   [
+    411.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_13",
+     "peer": "agv_14"
+    }
+   ],
+   [
+    411.4,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_13"
+    }
+   ],
+   [
+    412.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    414.4,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_14"
+    }
+   ],
+   [
+    418.6,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_13",
+     "priority": "agv_04",
+     "pair": [
+      "agv_04",
+      "agv_13"
+     ]
+    }
+   ],
+   [
+    420.0,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_14"
+    }
+   ],
+   [
+    420.4,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_13",
+     "peer": "agv_04"
+    }
+   ],
+   [
+    420.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_04"
+    }
+   ],
+   [
+    421.0,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_14"
+    }
+   ],
+   [
+    425.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_17",
+     "priority": "agv_14",
+     "pair": [
+      "agv_17",
+      "agv_14"
+     ]
+    }
+   ],
+   [
+    426.6,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_14"
+    }
+   ],
+   [
+    427.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_17",
+     "peer": "agv_14"
+    }
+   ],
+   [
+    427.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    427.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_14"
+    }
+   ],
+   [
+    432.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    433.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_07"
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 30,
+  "seed": 3,
+  "config": "fifo_aco2b",
+  "blocker": "agv_04",
+  "blocker_moved240": 45.6,
+  "blocker_state": "DELIVERY/ROUTE/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 15,
+  "x_futile_yields": 2,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "SAT_n30_s4_rh_dca",
+  "outcome": "deadlock",
+  "first_unresolved_agv": "agv_11",
+  "t_fail": 1654.6,
+  "leg": "DELIVERY",
+  "target": "Quality_02",
+  "agv": "agv_10",
+  "t_freeze": 1313.5,
+  "frozen_s": 341.1,
+  "partner": "agv_16",
+  "d_freeze": 1.06,
+  "x_pose": [
+   3.9,
+   -5.26,
+   -2.48
+  ],
+  "p_pose": [
+   4.33,
+   -6.22,
+   -0.58
+  ],
+  "d_fail": 6.87,
+  "x_at_freeze": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_29",
+   "cm": 0,
+   "goal": true,
+   "v": 0.03
+  },
+  "p_at_freeze": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "PAUSING",
+   "peer": "agv_28",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "x_moved_close": 0.11,
+  "p_moved_close": 1.56,
+  "t_close": 1309.0,
+  "x_at_close": {
+   "stage": "DELIVERY",
+   "phase": "ROUTE",
+   "lcr": "YIELDING",
+   "peer": "agv_21",
+   "cm": 0,
+   "goal": true,
+   "v": 0.0
+  },
+  "p_at_close": {
+   "stage": "PARKING",
+   "phase": "ROUTE",
+   "lcr": "FREE",
+   "peer": null,
+   "cm": 0,
+   "goal": true,
+   "v": 0.498
+  },
+  "cm_fail": [
+   1,
+   0
+  ],
+  "third": [],
+  "events": [
+   [
+    1273.8,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_16",
+     "peer": "agv_05",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_16",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    1274.0,
+    "lcr_event",
+    "maneuver_pass",
+    {
+     "robot": "agv_16",
+     "peer": "agv_05",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_16",
+      "agv_05"
+     ]
+    }
+   ],
+   [
+    1276.0,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1277.4,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_05",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_05",
+      "agv_16"
+     ]
+    }
+   ],
+   [
+    1277.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_05",
+     "priority": "agv_16",
+     "pair": [
+      "agv_05",
+      "agv_16"
+     ]
+    }
+   ],
+   [
+    1277.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_13",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1277.6,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1278.0,
+    "docking_started",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1278.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_05",
+     "peer": "agv_16"
+    }
+   ],
+   [
+    1278.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_05",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1281.8,
+    "route_changed",
+    "ca_coordination",
+    {
+     "agv": "agv_16"
+    }
+   ],
+   [
+    1283.7,
+    "docking_finished",
+    "ENTER",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1284.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_05",
+     "peer": "agv_16"
+    }
+   ],
+   [
+    1284.7,
+    "docking_started",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1285.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_17",
+     "priority": "agv_10",
+     "pair": [
+      "agv_17",
+      "agv_10"
+     ]
+    }
+   ],
+   [
+    1285.4,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_29",
+     "priority": "agv_16",
+     "pair": [
+      "agv_16",
+      "agv_29"
+     ]
+    }
+   ],
+   [
+    1286.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_17",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1287.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "maneuver_agv_10"
+    }
+   ],
+   [
+    1287.2,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_29",
+     "peer": "agv_16"
+    }
+   ],
+   [
+    1287.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_29",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1289.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "peer_within_W_agv_10"
+    }
+   ],
+   [
+    1290.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1290.8,
+    "docking_finished",
+    "EXIT",
+    {
+     "agv": "agv_10"
+    }
+   ],
+   [
+    1291.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_17",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1291.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_29",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1291.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1292.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_29",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1292.0,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_16",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_10",
+      "agv_16"
+     ]
+    }
+   ],
+   [
+    1292.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_16",
+     "priority": "agv_10",
+     "pair": [
+      "agv_10",
+      "agv_16"
+     ]
+    }
+   ],
+   [
+    1292.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_29",
+     "peer": "agv_16"
+    }
+   ],
+   [
+    1293.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_16",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1293.8,
+    "lcr_event",
+    "retreat_infeasible",
+    {
+     "robot": "agv_17",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1294.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1296.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1297.8,
+    "lcr_event",
+    "role_swap_stop_clearance",
+    {
+     "yielder": "agv_29",
+     "why": "sigma_near_third",
+     "pair": [
+      "agv_10",
+      "agv_29"
+     ]
+    }
+   ],
+   [
+    1297.8,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_29",
+     "priority": "agv_10",
+     "pair": [
+      "agv_10",
+      "agv_29"
+     ]
+    }
+   ],
+   [
+    1299.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_29",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1299.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_29",
+     "why": "conflict_with_agv_10"
+    }
+   ],
+   [
+    1301.4,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1302.8,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1305.2,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_10",
+     "priority": "agv_21",
+     "pair": [
+      "agv_10",
+      "agv_21"
+     ]
+    }
+   ],
+   [
+    1305.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "held_obstacle_agv_10"
+    }
+   ],
+   [
+    1306.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": null
+    }
+   ],
+   [
+    1306.2,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_16",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1306.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_17",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1306.6,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_16"
+    }
+   ],
+   [
+    1306.6,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_29",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1307.0,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_10",
+     "peer": "agv_21"
+    }
+   ],
+   [
+    1307.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_16"
+    }
+   ],
+   [
+    1307.2,
+    "lcr_event",
+    "cycle_detected",
+    {}
+   ],
+   [
+    1312.0,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_29",
+     "peer": "agv_10"
+    }
+   ],
+   [
+    1312.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_16",
+     "priority": "agv_28",
+     "pair": [
+      "agv_16",
+      "agv_28"
+     ]
+    }
+   ],
+   [
+    1312.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": null
+    }
+   ],
+   [
+    1312.4,
+    "lcr_event",
+    "resolved",
+    {
+     "robot": "agv_10",
+     "peer": "agv_21"
+    }
+   ],
+   [
+    1312.8,
+    "lcr_event",
+    "resumed",
+    {
+     "robot": "agv_10"
+    }
+   ],
+   [
+    1313.0,
+    "lcr_event",
+    "yield",
+    {
+     "yielder": "agv_10",
+     "priority": "agv_29",
+     "pair": [
+      "agv_10",
+      "agv_29"
+     ]
+    }
+   ],
+   [
+    1313.8,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_16",
+     "peer": "agv_28"
+    }
+   ],
+   [
+    1314.0,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "maneuver_agv_28"
+    }
+   ],
+   [
+    1314.6,
+    "lcr_event",
+    "paused",
+    {
+     "robot": "agv_10",
+     "peer": "agv_29"
+    }
+   ],
+   [
+    1314.8,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_29"
+    }
+   ],
+   [
+    1318.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_28"
+    }
+   ],
+   [
+    1318.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": "conflict_with_agv_28"
+    }
+   ],
+   [
+    1325.2,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_10",
+     "why": "conflict_with_agv_05"
+    }
+   ],
+   [
+    1328.4,
+    "lcr_event",
+    "hold_reason",
+    {
+     "robot": "agv_16",
+     "why": null
+    }
+   ]
+  ],
+  "class": "F_far_wait_no_close_lock",
+  "mode": "SAT",
+  "agvs": 30,
+  "seed": 4,
+  "config": "rh_dca",
+  "blocker": "agv_29",
+  "blocker_moved240": 33.0,
+  "blocker_state": "DELIVERY/ROUTE/FREE/cm0",
+  "x_became_unresolved": false,
+  "x_yields": 1,
+  "x_futile_yields": 0,
+  "sub": "F1_stream"
+ },
+ {
+  "run": "SAT_n30_s5_rh_dca",
+  "outcome": "deadlock",
+  "class": "Z_no_unresolved_robot",
+  "mode": "SAT",
+  "agvs": 30,
+  "seed": 5,
+  "config": "rh_dca",
+  "sub": null
+ }
+]

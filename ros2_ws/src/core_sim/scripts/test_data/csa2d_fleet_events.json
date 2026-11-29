@@ -1,0 +1,6 @@
+[
+  {"at": 0, "kind": "station_unavailable", "station": "Assembly_09"},
+  {"at": 25, "kind": "station_restored", "station": "Assembly_09"},
+  {"at": 40, "kind": "priority", "product": "P004", "priority": 2},
+  {"at": 140.25, "kind": "order", "variant": "A", "quality": "OK"}
+]

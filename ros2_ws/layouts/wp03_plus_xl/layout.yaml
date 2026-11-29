@@ -1,0 +1,1019 @@
+layout: wp03_plus_xl
+base_layout: wp03_plus
+generator: src/core_sim/scripts/generate_wp03_plus_xl.py
+base_sources_md5:
+  docks.yaml: 25ef62400fa1d66e63c1ed8e30f5964d
+  map.yaml: 482c6e0b7303902d4e13ec1b6b93b76f
+  map.pgm: d141bff68b4131e24e5827d9d6b232da
+  world.sdf: 2f1b0e77c11993f7c0d01ec5bdbffe0d
+  aco_navigation_graph.geojson: 5268caf4febf23f720a50c5683f382c0
+  spawns.yaml: a68bb82661d2ad7c97f27ad66a479b27
+unchanged_from_wp03_plus: 42 physical bays, Home_01..16 poses, map (walls included), all WP03+ graph nodes; lane
+  segments crossing a new Home row are split collinearly (same total length), world models
+added:
+  homes:
+    Home_17:
+    - -10.0
+    - -3.78
+    Home_18:
+    - 10.0
+    - -3.78
+    Home_19:
+    - -10.0
+    - -4.62
+    Home_20:
+    - 10.0
+    - -4.62
+    Home_21:
+    - 10.0
+    - 5.6
+    Home_22:
+    - 10.0
+    - -6.74
+    Home_23:
+    - 10.0
+    - 6.44
+    Home_24:
+    - 10.0
+    - -7.58
+    Home_25:
+    - 10.0
+    - 7.28
+    Home_26:
+    - 10.0
+    - -8.42
+    Home_27:
+    - 10.0
+    - 8.12
+    Home_28:
+    - 10.0
+    - -9.26
+    Home_29:
+    - 10.0
+    - 8.96
+    Home_30:
+    - 10.0
+    - -10.1
+  home_staging_nodes:
+  - EIN_H18
+  - EIN_H20
+  - EIN_H21
+  - EIN_H22
+  - EIN_H23
+  - EIN_H24
+  - EIN_H25
+  - EIN_H26
+  - EIN_H27
+  - EIN_H28
+  - EIN_H29
+  - EIN_H30
+  - EOUT_H18
+  - EOUT_H20
+  - EOUT_H21
+  - EOUT_H22
+  - EOUT_H23
+  - EOUT_H24
+  - EOUT_H25
+  - EOUT_H26
+  - EOUT_H27
+  - EOUT_H28
+  - EOUT_H29
+  - EOUT_H30
+  - WIN_H17
+  - WIN_H19
+  - WOUT_H17
+  - WOUT_H19
+fleet_mapping: agv_NN starts at and returns to Home_NN (spawns.yaml order Home_01..Home_30)
+station_counts:
+  Warehouse: 8
+  Assembly: 9
+  Quality: 9
+  Rework: 5
+  Rejected: 5
+  Dispatch: 6
+  Home: 30
+min_home_lane_distance_rule_m: 0.9
+final_parking_arrival_check: pose
+detour_check: segments
+home_lane_distances_ok: true
+home_access_all_enter_exit_both_sides: true
+home_access:
+  Home_01:
+    station: Home_01
+    xy:
+    - -10.0
+    - -1.26
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H01
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H01
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_02:
+    station: Home_02
+    xy:
+    - -10.0
+    - -0.42
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H02
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H02
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_03:
+    station: Home_03
+    xy:
+    - -10.0
+    - 0.42
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H03
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H03
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_04:
+    station: Home_04
+    xy:
+    - -10.0
+    - 1.26
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H04
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H04
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_05:
+    station: Home_05
+    xy:
+    - 10.0
+    - -1.26
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H05
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H05
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_06:
+    station: Home_06
+    xy:
+    - 10.0
+    - -0.42
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H06
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H06
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_07:
+    station: Home_07
+    xy:
+    - 10.0
+    - 0.42
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H07
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H07
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_08:
+    station: Home_08
+    xy:
+    - 10.0
+    - 1.26
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H08
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H08
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_09:
+    station: Home_09
+    xy:
+    - -10.0
+    - -2.94
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H09
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H09
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_10:
+    station: Home_10
+    xy:
+    - -10.0
+    - -2.1
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H10
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H10
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_11:
+    station: Home_11
+    xy:
+    - -10.0
+    - 2.1
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H11
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H11
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_12:
+    station: Home_12
+    xy:
+    - -10.0
+    - 2.94
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H12
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H12
+        length_m: 1.5
+        min_map_clearance_m: 1.75
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_13:
+    station: Home_13
+    xy:
+    - 10.0
+    - -2.94
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H13
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H13
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_14:
+    station: Home_14
+    xy:
+    - 10.0
+    - -2.1
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H14
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H14
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_15:
+    station: Home_15
+    xy:
+    - 10.0
+    - 2.1
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H15
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H15
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_16:
+    station: Home_16
+    xy:
+    - 10.0
+    - 2.94
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H16
+        length_m: 1.5
+        min_map_clearance_m: 1.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H16
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_17:
+    station: Home_17
+    xy:
+    - -10.0
+    - -3.78
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H17
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H17
+        length_m: 1.5
+        min_map_clearance_m: 1.834
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_18:
+    station: Home_18
+    xy:
+    - 10.0
+    - -3.78
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H18
+        length_m: 1.5
+        min_map_clearance_m: 1.882
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H18
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_19:
+    station: Home_19
+    xy:
+    - -10.0
+    - -4.62
+    corridor_both_sides: true
+    sides:
+      outer:
+        staging: WOUT_H19
+        length_m: 1.2
+        min_map_clearance_m: 1.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      inner:
+        staging: WIN_H19
+        length_m: 1.5
+        min_map_clearance_m: 1.965
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 0.92
+  Home_20:
+    station: Home_20
+    xy:
+    - 10.0
+    - -4.62
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H20
+        length_m: 1.5
+        min_map_clearance_m: 2.013
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H20
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 0.92
+  Home_21:
+    station: Home_21
+    xy:
+    - 10.0
+    - 5.6
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H21
+        length_m: 1.5
+        min_map_clearance_m: 2.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H21
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_22:
+    station: Home_22
+    xy:
+    - 10.0
+    - -6.74
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H22
+        length_m: 1.5
+        min_map_clearance_m: 1.456
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H22
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_23:
+    station: Home_23
+    xy:
+    - 10.0
+    - 6.44
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H23
+        length_m: 1.5
+        min_map_clearance_m: 2.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H23
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_24:
+    station: Home_24
+    xy:
+    - 10.0
+    - -7.58
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H24
+        length_m: 1.5
+        min_map_clearance_m: 1.329
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H24
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_25:
+    station: Home_25
+    xy:
+    - 10.0
+    - 7.28
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H25
+        length_m: 1.5
+        min_map_clearance_m: 2.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H25
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_26:
+    station: Home_26
+    xy:
+    - 10.0
+    - -8.42
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H26
+        length_m: 1.5
+        min_map_clearance_m: 1.25
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H26
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_27:
+    station: Home_27
+    xy:
+    - 10.0
+    - 8.12
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H27
+        length_m: 1.5
+        min_map_clearance_m: 2.8
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H27
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_28:
+    station: Home_28
+    xy:
+    - 10.0
+    - -9.26
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H28
+        length_m: 1.5
+        min_map_clearance_m: 1.25
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H28
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.2
+  Home_29:
+    station: Home_29
+    xy:
+    - 10.0
+    - 8.96
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H29
+        length_m: 1.5
+        min_map_clearance_m: 2.65
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H29
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 1.04
+  Home_30:
+    station: Home_30
+    xy:
+    - 10.0
+    - -10.1
+    corridor_both_sides: true
+    sides:
+      inner:
+        staging: EIN_H30
+        length_m: 1.5
+        min_map_clearance_m: 1.254
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+      outer:
+        staging: EOUT_H30
+        length_m: 1.2
+        min_map_clearance_m: 1.6
+        cm_stop_static_hits: 0
+        min_parked_home_distance_m: 0.84
+        ok: true
+    rotate_in_place:
+      nearest_parked_home_m: 0.84
+      cm_stop_box_clear: true
+      hull_clear: true
+    enter_exit_both_sides: true
+    verification: offline_2d_geometry (not Nav2/DWB/Gazebo)
+    min_distance_to_other_lanes_m: 0.9
+graph:
+  nodes: 204
+  directed_edges: 512
+  validation: PASS
+  checks:
+  - id: V10
+    status: PASS
+    title: Duplicate ids/names, uint16 range, parallel edges, self-loops
+    details: []
+  - id: V11
+    status: PASS
+    title: Nav2 Route Server GeoJSON format (Point nodes, MultiLineString directed edges, scalar metadata)
+    details: []
+  - id: V13
+    status: PASS
+    title: Graph header matches the current map, docks.yaml and merged Nav2 geometry
+    details: []
+  - id: V01
+    status: PASS
+    title: Every edge references valid nodes and its geometry matches them
+    details: []
+  - id: V02
+    status: PASS
+    title: Node coordinates finite, inside the map, in free cells, room to rotate (map frame)
+    details: []
+  - id: V03
+    status: PASS
+    title: No edge crosses occupied or unknown (off-floor) cells
+    details: []
+  - id: V04
+    status: PASS
+    title: Clearance vs costmap inscribed radius, hull, Collision Monitor stop box
+    details: []
+  - id: V05
+    status: PASS
+    title: Every station/home has exactly one access node at its authoritative pose, connected, with an arrival
+      edge aligned with the dock axis
+    details: []
+  - id: V12
+    status: PASS
+    title: No graph edge enters a docking bay (bays are reached only by the docking maneuver)
+    details: []
+  - id: V08
+    status: PASS
+    title: Edge costs nonnegative, equal to geometric length; nominal time = length / v_nominal
+    details: []
+  - id: V07
+    status: PASS
+    title: 'Directed connectivity: every edge has its mirrored reverse, graph strongly connected'
+    details: []
+  - id: V06
+    status: PASS
+    title: Required factory movements have feasible routes (all station pairs per flow)
+    details: []
+  - id: V09
+    status: PASS
+    title: Meaningful route alternatives (corridor-disjoint, apart from the mandatory access edges)
+    details: []
+  - id: R01
+    status: PASS
+    title: 'Chokepoints: non-trivial bridges / cut vertices; corridor usage over all flow pairs'
+    details: []
+  - id: R02
+    status: WARN
+    title: 'Artificial detours: graph distance vs free-space geodesic (production flow pairs)'
+    details:
+    - 'ACC_Quality_05->ACC_Rejected_01: 1.73x (+3.2 m)'
+    - 'ACC_Quality_02->ACC_Dispatch_04: 1.68x (+4.1 m)'
+    - 'ACC_Warehouse_06->ACC_Assembly_02: 1.67x (+4.1 m)'
+    - 'ACC_Quality_05->ACC_Rework_05: 1.67x (+3.8 m)'
+    - 'ACC_Rework_05->ACC_Quality_05: 1.67x (+3.8 m)'
+    - 'ACC_Warehouse_07->ACC_Assembly_02: 1.65x (+4.4 m)'
+  - id: V14
+    status: PASS
+    title: Spawn poses and navigation test goals attach to the graph by a straight free link
+    details: []
+gazebo_validated: false
+notes: world.sdf is generated (WP03+ world + XL Home floor plates) and has NOT been loaded in Gazebo. Home poses
+  keep yaw 0 like WP03.

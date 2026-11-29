@@ -1,0 +1,117 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="csa_factory">
+    <!-- Luz e chão -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- Warehouse (Blue) -->
+    <model name="warehouse_zone">
+      <pose>3 -7 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>8 2 1</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>8 2 1</size></box></geometry>
+          <material><ambient>0.2 0.5 0.8 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Assembly (Orange) -->
+    <model name="assembly_zone">
+      <pose>5 0 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>3 4 1</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>4 5 1</size></box></geometry>
+          <material><ambient>0.8 0.4 0.1 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Quality (Green) -->
+    <model name="quality_zone">
+      <pose>-5 0 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>3 4 1</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>4 5 1</size></box></geometry>
+          <material><ambient>0.2 0.8 0.2 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Dispatch (Purple) -->
+    <model name="dispatch_zone">
+      <pose>-4 -7 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>4 2 1</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>4 2 1</size></box></geometry>
+          <material><ambient>0.6 0.2 0.8 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Rework (Red) -->
+    <model name="rework_zone">
+      <pose>-7 8 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>5 2 1</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>4 2 1</size></box></geometry>
+          <material><ambient>0.8 0.2 0.2 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Rejected (Gray) -->
+    <model name="rejected_zone">
+      <pose>-1 8 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>5 2 1</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>4 2 1</size></box></geometry>
+          <material><ambient>0.5 0.5 0.5 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Home 1 (Yellow) -->
+    <model name="home_zone_1">
+      <pose>-10 0 0.01 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>1 4 0.02</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>1 4 0.02</size></box></geometry>
+          <material><ambient>0.8 0.8 0.2 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Home 2 (Yellow) -->
+    <model name="home_zone_2">
+      <pose>10 0 0.01 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>1 4 0.02</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>1 4 0.02</size></box></geometry>
+          <material><ambient>0.8 0.8 0.2 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

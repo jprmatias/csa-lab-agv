@@ -1,0 +1,1356 @@
+{
+ "graph": "~/projects/csa_lab2/ros2_ws/layouts/wp03/aco_navigation_graph.geojson",
+ "nodes": 138,
+ "directed_edges": 336,
+ "corridors": 168,
+ "checks": [
+  {
+   "id": "V10",
+   "title": "Duplicate ids/names, uint16 range, parallel edges, self-loops",
+   "status": "PASS",
+   "details": [],
+   "nodes": 138,
+   "directed_edges": 336
+  },
+  {
+   "id": "V11",
+   "title": "Nav2 Route Server GeoJSON format (Point nodes, MultiLineString directed edges, scalar metadata)",
+   "status": "PASS",
+   "details": []
+  },
+  {
+   "id": "V13",
+   "title": "Graph header matches the current map, docks.yaml and merged Nav2 geometry",
+   "status": "PASS",
+   "details": []
+  },
+  {
+   "id": "V01",
+   "title": "Every edge references valid nodes and its geometry matches them",
+   "status": "PASS",
+   "details": []
+  },
+  {
+   "id": "V02",
+   "title": "Node coordinates finite, inside the map, in free cells, room to rotate (map frame)",
+   "status": "PASS",
+   "details": [],
+   "min_node_clearance_m": 0.65
+  },
+  {
+   "id": "V03",
+   "title": "No edge crosses occupied or unknown (off-floor) cells",
+   "status": "PASS",
+   "details": []
+  },
+  {
+   "id": "V04",
+   "title": "Clearance vs costmap inscribed radius, hull, Collision Monitor stop box",
+   "status": "PASS",
+   "details": [],
+   "clearance_classes": {
+    "open": 160,
+    "normal": 8
+   },
+   "min_corridor_clearance_m": 0.55,
+   "corridors_with_cm_slow_static": 0
+  },
+  {
+   "id": "V05",
+   "title": "Every station/home has exactly one access node at its authoritative pose, connected, with an arrival edge aligned with the dock axis",
+   "status": "PASS",
+   "details": [],
+   "stations": 50
+  },
+  {
+   "id": "V12",
+   "title": "No graph edge enters a docking bay (bays are reached only by the docking maneuver)",
+   "status": "PASS",
+   "details": []
+  },
+  {
+   "id": "V08",
+   "title": "Edge costs nonnegative, equal to geometric length; nominal time = length / v_nominal",
+   "status": "PASS",
+   "details": [],
+   "v_nominal_mps": 0.5,
+   "total_corridor_length_m": 272.56
+  },
+  {
+   "id": "V07",
+   "title": "Directed connectivity: every edge has its mirrored reverse, graph strongly connected",
+   "status": "PASS",
+   "details": [],
+   "strongly_connected_components": 1
+  },
+  {
+   "id": "V06",
+   "title": "Required factory movements have feasible routes (all station pairs per flow)",
+   "status": "PASS",
+   "details": [],
+   "flows": [
+    {
+     "flow": "Warehouse->Assembly",
+     "category": "production",
+     "pairs": 72,
+     "feasible": 72,
+     "min_m": 2.11,
+     "mean_m": 8.19,
+     "max_m": 16.27
+    },
+    {
+     "flow": "Assembly->Quality",
+     "category": "production",
+     "pairs": 81,
+     "feasible": 81,
+     "min_m": 3.46,
+     "mean_m": 9.46,
+     "max_m": 16.58
+    },
+    {
+     "flow": "Quality->Dispatch",
+     "category": "production",
+     "pairs": 54,
+     "feasible": 54,
+     "min_m": 2.05,
+     "mean_m": 8.96,
+     "max_m": 17.29
+    },
+    {
+     "flow": "Quality->Rework",
+     "category": "production",
+     "pairs": 45,
+     "feasible": 45,
+     "min_m": 5.85,
+     "mean_m": 14.11,
+     "max_m": 19.58
+    },
+    {
+     "flow": "Rework->Quality",
+     "category": "production",
+     "pairs": 45,
+     "feasible": 45,
+     "min_m": 5.85,
+     "mean_m": 14.11,
+     "max_m": 19.58
+    },
+    {
+     "flow": "Quality->Rejected",
+     "category": "production",
+     "pairs": 45,
+     "feasible": 45,
+     "min_m": 2.91,
+     "mean_m": 11.01,
+     "max_m": 19.66
+    },
+    {
+     "flow": "Dispatch->Warehouse",
+     "category": "empty_return",
+     "pairs": 48,
+     "feasible": 48,
+     "min_m": 3.78,
+     "mean_m": 9.9,
+     "max_m": 16.02
+    },
+    {
+     "flow": "Rejected->Warehouse",
+     "category": "empty_return",
+     "pairs": 40,
+     "feasible": 40,
+     "min_m": 12.37,
+     "mean_m": 16.19,
+     "max_m": 21.49
+    },
+    {
+     "flow": "Assembly->Warehouse",
+     "category": "empty_return",
+     "pairs": 72,
+     "feasible": 72,
+     "min_m": 2.11,
+     "mean_m": 8.19,
+     "max_m": 16.27
+    },
+    {
+     "flow": "Any station->Home",
+     "category": "park",
+     "pairs": 336,
+     "feasible": 336,
+     "min_m": 6.16,
+     "mean_m": 16.89,
+     "max_m": 25.74
+    },
+    {
+     "flow": "Home->Warehouse",
+     "category": "park",
+     "pairs": 64,
+     "feasible": 64,
+     "min_m": 8.61,
+     "mean_m": 16.44,
+     "max_m": 24.27
+    }
+   ]
+  },
+  {
+   "id": "V09",
+   "title": "Meaningful route alternatives (corridor-disjoint, apart from the mandatory access edges)",
+   "status": "PASS",
+   "details": [],
+   "production_pairs": {
+    "representative_alt_ratio_gt_1.6": 8,
+    "pairs": 342,
+    "with_alternative": 341,
+    "within_1.3x": 80,
+    "within_1.6x": 122
+   }
+  },
+  {
+   "id": "R01",
+   "title": "Chokepoints: non-trivial bridges / cut vertices; corridor usage over all flow pairs",
+   "status": "PASS",
+   "details": [],
+   "flow_pairs": 902,
+   "top_corridors": [
+    {
+     "corridor": "C073",
+     "from": "S_W04",
+     "to": "S_W05",
+     "kind": "aisle",
+     "share": 0.298,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Assembly_07"
+    },
+    {
+     "corridor": "C074",
+     "from": "S_W05",
+     "to": "S_A07",
+     "kind": "aisle",
+     "share": 0.279,
+     "free_width_m": 3.57,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Assembly_07"
+    },
+    {
+     "corridor": "C069",
+     "from": "S_D06",
+     "to": "S_W01",
+     "kind": "aisle",
+     "share": 0.269,
+     "free_width_m": 3.57,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": ""
+    },
+    {
+     "corridor": "C068",
+     "from": "S_D05",
+     "to": "S_D06",
+     "kind": "aisle",
+     "share": 0.268,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Quality_09"
+    },
+    {
+     "corridor": "C075",
+     "from": "S_A07",
+     "to": "S_W06",
+     "kind": "aisle",
+     "share": 0.265,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Assembly_07,Assembly_08"
+    },
+    {
+     "corridor": "C067",
+     "from": "S_Q09",
+     "to": "S_D05",
+     "kind": "aisle",
+     "share": 0.256,
+     "free_width_m": 4.0,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Quality_09"
+    },
+    {
+     "corridor": "C066",
+     "from": "S_D04",
+     "to": "S_Q09",
+     "kind": "aisle",
+     "share": 0.249,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Quality_09,Quality_08"
+    },
+    {
+     "corridor": "C076",
+     "from": "S_W06",
+     "to": "S_A08",
+     "kind": "aisle",
+     "share": 0.242,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Assembly_08"
+    },
+    {
+     "corridor": "C070",
+     "from": "S_W01",
+     "to": "S_W02",
+     "kind": "aisle",
+     "share": 0.236,
+     "free_width_m": 3.57,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": ""
+    },
+    {
+     "corridor": "C065",
+     "from": "S_Q08",
+     "to": "S_D04",
+     "kind": "aisle",
+     "share": 0.235,
+     "free_width_m": 4.0,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Quality_08"
+    },
+    {
+     "corridor": "C064",
+     "from": "S_D03",
+     "to": "S_Q08",
+     "kind": "aisle",
+     "share": 0.231,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Quality_08,Quality_07"
+    },
+    {
+     "corridor": "C077",
+     "from": "S_A08",
+     "to": "S_W07",
+     "kind": "aisle",
+     "share": 0.223,
+     "free_width_m": 3.4,
+     "two_way_passing": true,
+     "service_points_within_lcr_w": "Assembly_08,Assembly_09"
+    }
+   ],
+   "corridors_unused_by_shortest_paths": 40,
+   "single_lane_through_corridors": [],
+   "corridors_total": 168
+  },
+  {
+   "id": "R02",
+   "title": "Artificial detours: graph distance vs free-space geodesic (production flow pairs)",
+   "status": "WARN",
+   "details": [
+    "ACC_Quality_05->ACC_Rejected_01: 1.73x (+3.2 m)",
+    "ACC_Quality_02->ACC_Dispatch_04: 1.68x (+4.1 m)",
+    "ACC_Warehouse_06->ACC_Assembly_02: 1.67x (+4.1 m)",
+    "ACC_Quality_05->ACC_Rework_05: 1.67x (+3.8 m)",
+    "ACC_Rework_05->ACC_Quality_05: 1.67x (+3.8 m)",
+    "ACC_Warehouse_07->ACC_Assembly_02: 1.65x (+4.4 m)",
+    "ACC_Quality_05->ACC_Rejected_02: 1.65x (+2.6 m)",
+    "ACC_Quality_02->ACC_Dispatch_03: 1.63x (+4.3 m)",
+    "ACC_Quality_02->ACC_Dispatch_05: 1.62x (+3.5 m)",
+    "ACC_Warehouse_05->ACC_Assembly_02: 1.62x (+3.5 m)",
+    "ACC_Quality_04->ACC_Rejected_01: 1.60x (+3.2 m)",
+    "ACC_Quality_03->ACC_Dispatch_04: 1.58x (+4.1 m)",
+    "ACC_Warehouse_06->ACC_Assembly_03: 1.58x (+4.1 m)",
+    "ACC_Quality_04->ACC_Rework_05: 1.57x (+3.8 m)",
+    "ACC_Rework_04->ACC_Quality_05: 1.57x (+3.8 m)"
+   ],
+   "pairs": 342,
+   "clearance_threshold_m": 0.45,
+   "ratio_median": 1.353,
+   "ratio_p95": 1.569,
+   "ratio_max": 1.726,
+   "worst": [
+    {
+     "from": "ACC_Quality_05",
+     "to": "ACC_Rejected_01",
+     "graph_m": 7.66,
+     "geodesic_m": 4.44,
+     "ratio": 1.726,
+     "excess_m": 3.22
+    },
+    {
+     "from": "ACC_Quality_02",
+     "to": "ACC_Dispatch_04",
+     "graph_m": 10.15,
+     "geodesic_m": 6.06,
+     "ratio": 1.675,
+     "excess_m": 4.09
+    },
+    {
+     "from": "ACC_Warehouse_06",
+     "to": "ACC_Assembly_02",
+     "graph_m": 10.15,
+     "geodesic_m": 6.06,
+     "ratio": 1.675,
+     "excess_m": 4.09
+    },
+    {
+     "from": "ACC_Quality_05",
+     "to": "ACC_Rework_05",
+     "graph_m": 9.58,
+     "geodesic_m": 5.75,
+     "ratio": 1.665,
+     "excess_m": 3.83
+    },
+    {
+     "from": "ACC_Rework_05",
+     "to": "ACC_Quality_05",
+     "graph_m": 9.58,
+     "geodesic_m": 5.75,
+     "ratio": 1.665,
+     "excess_m": 3.83
+    },
+    {
+     "from": "ACC_Warehouse_07",
+     "to": "ACC_Assembly_02",
+     "graph_m": 11.17,
+     "geodesic_m": 6.77,
+     "ratio": 1.651,
+     "excess_m": 4.4
+    },
+    {
+     "from": "ACC_Quality_05",
+     "to": "ACC_Rejected_02",
+     "graph_m": 6.64,
+     "geodesic_m": 4.02,
+     "ratio": 1.65,
+     "excess_m": 2.62
+    },
+    {
+     "from": "ACC_Quality_02",
+     "to": "ACC_Dispatch_03",
+     "graph_m": 11.17,
+     "geodesic_m": 6.87,
+     "ratio": 1.627,
+     "excess_m": 4.3
+    },
+    {
+     "from": "ACC_Quality_02",
+     "to": "ACC_Dispatch_05",
+     "graph_m": 9.13,
+     "geodesic_m": 5.65,
+     "ratio": 1.617,
+     "excess_m": 3.49
+    },
+    {
+     "from": "ACC_Warehouse_05",
+     "to": "ACC_Assembly_02",
+     "graph_m": 9.13,
+     "geodesic_m": 5.65,
+     "ratio": 1.617,
+     "excess_m": 3.48
+    }
+   ],
+   "seconds": 0.9
+  },
+  {
+   "id": "V14",
+   "title": "Spawn poses and navigation test goals attach to the graph by a straight free link",
+   "status": "PASS",
+   "details": [],
+   "points": 60,
+   "max_link_m": 3.0,
+   "longest": [
+    "goal agv_06.a -> S_WIN 3.00 m",
+    "goal agv_09.a -> EIN_N 2.92 m",
+    "goal agv_04.b -> N_CON 2.77 m",
+    "goal agv_17.a -> EIN_S 2.55 m",
+    "goal agv_15.b -> S_EOUT 2.30 m"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "flow": "Warehouse->Assembly",
+   "category": "production",
+   "pairs": 72,
+   "feasible": 72,
+   "min_m": 2.11,
+   "mean_m": 8.19,
+   "max_m": 16.27
+  },
+  {
+   "flow": "Assembly->Quality",
+   "category": "production",
+   "pairs": 81,
+   "feasible": 81,
+   "min_m": 3.46,
+   "mean_m": 9.46,
+   "max_m": 16.58
+  },
+  {
+   "flow": "Quality->Dispatch",
+   "category": "production",
+   "pairs": 54,
+   "feasible": 54,
+   "min_m": 2.05,
+   "mean_m": 8.96,
+   "max_m": 17.29
+  },
+  {
+   "flow": "Quality->Rework",
+   "category": "production",
+   "pairs": 45,
+   "feasible": 45,
+   "min_m": 5.85,
+   "mean_m": 14.11,
+   "max_m": 19.58
+  },
+  {
+   "flow": "Rework->Quality",
+   "category": "production",
+   "pairs": 45,
+   "feasible": 45,
+   "min_m": 5.85,
+   "mean_m": 14.11,
+   "max_m": 19.58
+  },
+  {
+   "flow": "Quality->Rejected",
+   "category": "production",
+   "pairs": 45,
+   "feasible": 45,
+   "min_m": 2.91,
+   "mean_m": 11.01,
+   "max_m": 19.66
+  },
+  {
+   "flow": "Dispatch->Warehouse",
+   "category": "empty_return",
+   "pairs": 48,
+   "feasible": 48,
+   "min_m": 3.78,
+   "mean_m": 9.9,
+   "max_m": 16.02
+  },
+  {
+   "flow": "Rejected->Warehouse",
+   "category": "empty_return",
+   "pairs": 40,
+   "feasible": 40,
+   "min_m": 12.37,
+   "mean_m": 16.19,
+   "max_m": 21.49
+  },
+  {
+   "flow": "Assembly->Warehouse",
+   "category": "empty_return",
+   "pairs": 72,
+   "feasible": 72,
+   "min_m": 2.11,
+   "mean_m": 8.19,
+   "max_m": 16.27
+  },
+  {
+   "flow": "Any station->Home",
+   "category": "park",
+   "pairs": 336,
+   "feasible": 336,
+   "min_m": 6.16,
+   "mean_m": 16.89,
+   "max_m": 25.74
+  },
+  {
+   "flow": "Home->Warehouse",
+   "category": "park",
+   "pairs": 64,
+   "feasible": 64,
+   "min_m": 8.61,
+   "mean_m": 16.44,
+   "max_m": 24.27
+  }
+ ],
+ "routes": [
+  {
+   "from": "ACC_Warehouse_04",
+   "to": "ACC_Assembly_03",
+   "feasible": true,
+   "cost_m": 9.13,
+   "nodes": [
+    "ACC_Warehouse_04",
+    "S_W04",
+    "XS_E",
+    "XS_FE",
+    "SPE_X",
+    "SPE_L1",
+    "SPE_L2",
+    "SPE_L3",
+    "ACC_Assembly_03"
+   ],
+   "length_m": 9.13,
+   "turn_total_rad": 4.712,
+   "turns_over_30deg": 3,
+   "nominal_time_s": 18.26,
+   "min_free_width_m": 2.65,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 11.231,
+     "ratio": 1.23,
+     "nodes": [
+      "ACC_Warehouse_04",
+      "S_W04",
+      "S_W03",
+      "S_W02",
+      "S_W01",
+      "SPW_X",
+      "SPW_L1",
+      "SPW_L2",
+      "SPW_L3",
+      "SPE_L3",
+      "ACC_Assembly_03"
+     ]
+    },
+    {
+     "cost_m": 30.97,
+     "ratio": 3.392,
+     "nodes": [
+      "ACC_Warehouse_04",
+      "S_W04",
+      "S_W05",
+      "S_A07",
+      "S_W06",
+      "S_A08",
+      "S_W07",
+      "S_A09",
+      "S_W08",
+      "S_EIN",
+      "EIN_H05",
+      "EIN_H06",
+      "EIN_H07",
+      "EIN_H08",
+      "N_EIN",
+      "N_CON",
+      "N_FE",
+      "N_RJ05",
+      "N_SPE",
+      "SPE_L6",
+      "SPE_L5",
+      "SPE_L4",
+      "SPE_L3",
+      "ACC_Assembly_03"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Warehouse_02",
+   "to": "ACC_Assembly_08",
+   "feasible": true,
+   "cost_m": 6.19,
+   "nodes": [
+    "ACC_Warehouse_02",
+    "S_W02",
+    "S_W03",
+    "S_W04",
+    "S_W05",
+    "S_A07",
+    "S_W06",
+    "S_A08",
+    "ACC_Assembly_08"
+   ],
+   "length_m": 6.19,
+   "turn_total_rad": 3.142,
+   "turns_over_30deg": 2,
+   "nominal_time_s": 12.38,
+   "min_free_width_m": 3.4,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 33.011,
+     "ratio": 5.333,
+     "nodes": [
+      "ACC_Warehouse_02",
+      "S_W02",
+      "SPE_X",
+      "SPE_L1",
+      "SPE_L2",
+      "SPE_L3",
+      "SPE_L4",
+      "SPE_L5",
+      "SPE_L6",
+      "N_SPE",
+      "N_RJ05",
+      "N_FE",
+      "N_CON",
+      "N_EIN",
+      "EIN_H08",
+      "EIN_H07",
+      "EIN_H06",
+      "EIN_H05",
+      "S_EIN",
+      "S_W08",
+      "S_A09",
+      "S_W07",
+      "S_A08",
+      "ACC_Assembly_08"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Assembly_03",
+   "to": "ACC_Quality_04",
+   "feasible": true,
+   "cost_m": 4.48,
+   "nodes": [
+    "ACC_Assembly_03",
+    "SPE_L3",
+    "SPW_L3",
+    "SPW_L4",
+    "ACC_Quality_04"
+   ],
+   "length_m": 4.48,
+   "turn_total_rad": 3.142,
+   "turns_over_30deg": 2,
+   "nominal_time_s": 8.96,
+   "min_free_width_m": 3.85,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 4.48,
+     "ratio": 1.0,
+     "nodes": [
+      "ACC_Assembly_03",
+      "SPE_L3",
+      "SPE_L4",
+      "SPW_L4",
+      "ACC_Quality_04"
+     ]
+    },
+    {
+     "cost_m": 38.241,
+     "ratio": 8.536,
+     "nodes": [
+      "ACC_Assembly_03",
+      "SPE_L3",
+      "SPE_L2",
+      "SPE_L1",
+      "SPE_X",
+      "S_W02",
+      "S_W01",
+      "S_D06",
+      "S_D05",
+      "S_Q09",
+      "S_D04",
+      "S_Q08",
+      "S_D03",
+      "S_Q07",
+      "S_D02",
+      "S_D01",
+      "S_WIN",
+      "WIN_H01",
+      "WIN_H02",
+      "WIN_H03",
+      "WIN_H04",
+      "N_WIN",
+      "N_RW02",
+      "N_RW03",
+      "N_RW04",
+      "N_RW05",
+      "N_RJ01",
+      "N_RJ02",
+      "N_RJ03",
+      "N_SPW",
+      "SPW_L6",
+      "SPW_L5",
+      "SPW_L4",
+      "ACC_Quality_04"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Assembly_08",
+   "to": "ACC_Quality_08",
+   "feasible": true,
+   "cost_m": 11.48,
+   "nodes": [
+    "ACC_Assembly_08",
+    "S_A08",
+    "S_W06",
+    "S_A07",
+    "S_W05",
+    "S_W04",
+    "S_W03",
+    "S_W02",
+    "S_W01",
+    "S_D06",
+    "S_D05",
+    "S_Q09",
+    "S_D04",
+    "S_Q08",
+    "ACC_Quality_08"
+   ],
+   "length_m": 11.48,
+   "turn_total_rad": 3.142,
+   "turns_over_30deg": 2,
+   "nominal_time_s": 22.96,
+   "min_free_width_m": 3.4,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 41.8,
+     "ratio": 3.641,
+     "nodes": [
+      "ACC_Assembly_08",
+      "S_A08",
+      "S_W07",
+      "S_A09",
+      "S_W08",
+      "S_EIN",
+      "EIN_S",
+      "OS_3",
+      "OS_2",
+      "OS_1",
+      "WOUT_S",
+      "S_WOUT",
+      "S_WIN",
+      "S_D01",
+      "S_D02",
+      "S_Q07",
+      "S_D03",
+      "S_Q08",
+      "ACC_Quality_08"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Quality_03",
+   "to": "ACC_Dispatch_03",
+   "feasible": true,
+   "cost_m": 12.191,
+   "nodes": [
+    "ACC_Quality_03",
+    "SPW_L3",
+    "SPW_L2",
+    "SPW_L1",
+    "SPW_X",
+    "S_W01",
+    "S_D06",
+    "S_D05",
+    "S_Q09",
+    "S_D04",
+    "S_Q08",
+    "S_D03",
+    "ACC_Dispatch_03"
+   ],
+   "length_m": 12.191,
+   "turn_total_rad": 4.712,
+   "turns_over_30deg": 3,
+   "nominal_time_s": 24.38,
+   "min_free_width_m": 3.4,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 27.85,
+     "ratio": 2.284,
+     "nodes": [
+      "ACC_Quality_03",
+      "SPW_L3",
+      "SPW_L4",
+      "SPW_L5",
+      "SPW_L6",
+      "N_SPW",
+      "N_RJ03",
+      "N_RJ02",
+      "N_RJ01",
+      "N_RW05",
+      "N_RW04",
+      "N_RW03",
+      "N_RW02",
+      "N_WIN",
+      "WIN_H04",
+      "WIN_H03",
+      "WIN_H02",
+      "WIN_H01",
+      "S_WIN",
+      "S_D01",
+      "S_D02",
+      "S_Q07",
+      "S_D03",
+      "ACC_Dispatch_03"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Quality_05",
+   "to": "ACC_Rework_03",
+   "feasible": true,
+   "cost_m": 11.62,
+   "nodes": [
+    "ACC_Quality_05",
+    "SPW_L5",
+    "SPW_L6",
+    "N_SPW",
+    "N_RJ03",
+    "N_RJ02",
+    "N_RJ01",
+    "N_RW05",
+    "N_RW04",
+    "N_RW03",
+    "ACC_Rework_03"
+   ],
+   "length_m": 11.62,
+   "turn_total_rad": 4.712,
+   "turns_over_30deg": 3,
+   "nominal_time_s": 23.24,
+   "min_free_width_m": 2.85,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 28.701,
+     "ratio": 2.47,
+     "nodes": [
+      "ACC_Quality_05",
+      "SPW_L5",
+      "SPW_L4",
+      "SPW_L3",
+      "SPW_L2",
+      "SPW_L1",
+      "SPW_X",
+      "S_W01",
+      "S_D06",
+      "S_D05",
+      "S_Q09",
+      "S_D04",
+      "S_Q08",
+      "S_D03",
+      "S_Q07",
+      "S_D02",
+      "S_D01",
+      "S_WIN",
+      "WIN_H01",
+      "WIN_H02",
+      "WIN_H03",
+      "WIN_H04",
+      "N_WIN",
+      "N_RW02",
+      "N_RW03",
+      "ACC_Rework_03"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Rework_03",
+   "to": "ACC_Quality_02",
+   "feasible": true,
+   "cost_m": 14.68,
+   "nodes": [
+    "ACC_Rework_03",
+    "N_RW03",
+    "N_RW04",
+    "N_RW05",
+    "N_RJ01",
+    "N_RJ02",
+    "N_RJ03",
+    "N_SPW",
+    "SPW_L6",
+    "SPW_L5",
+    "SPW_L4",
+    "SPW_L3",
+    "SPW_L2",
+    "ACC_Quality_02"
+   ],
+   "length_m": 14.68,
+   "turn_total_rad": 4.712,
+   "turns_over_30deg": 3,
+   "nominal_time_s": 29.36,
+   "min_free_width_m": 2.85,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 25.641,
+     "ratio": 1.747,
+     "nodes": [
+      "ACC_Rework_03",
+      "N_RW03",
+      "N_RW02",
+      "N_WIN",
+      "WIN_H04",
+      "WIN_H03",
+      "WIN_H02",
+      "WIN_H01",
+      "S_WIN",
+      "S_D01",
+      "S_D02",
+      "S_Q07",
+      "S_D03",
+      "S_Q08",
+      "S_D04",
+      "S_Q09",
+      "S_D05",
+      "S_D06",
+      "S_W01",
+      "SPW_X",
+      "SPW_L1",
+      "SPW_L2",
+      "ACC_Quality_02"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Quality_06",
+   "to": "ACC_Rejected_03",
+   "feasible": true,
+   "cost_m": 3.933,
+   "nodes": [
+    "ACC_Quality_06",
+    "N_RJ02",
+    "N_RJ03",
+    "ACC_Rejected_03"
+   ],
+   "length_m": 3.933,
+   "turn_total_rad": 3.297,
+   "turns_over_30deg": 2,
+   "nominal_time_s": 7.87,
+   "min_free_width_m": 2.55,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 4.6,
+     "ratio": 1.17,
+     "nodes": [
+      "ACC_Quality_06",
+      "SPW_L6",
+      "N_SPW",
+      "N_RJ03",
+      "ACC_Rejected_03"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Dispatch_03",
+   "to": "ACC_Warehouse_04",
+   "feasible": true,
+   "cost_m": 9.9,
+   "nodes": [
+    "ACC_Dispatch_03",
+    "S_D03",
+    "S_Q08",
+    "S_D04",
+    "S_Q09",
+    "S_D05",
+    "S_D06",
+    "S_W01",
+    "S_W02",
+    "S_W03",
+    "S_W04",
+    "ACC_Warehouse_04"
+   ],
+   "length_m": 9.9,
+   "turn_total_rad": 3.142,
+   "turns_over_30deg": 2,
+   "nominal_time_s": 19.8,
+   "min_free_width_m": 3.4,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 35.56,
+     "ratio": 3.592,
+     "nodes": [
+      "ACC_Dispatch_03",
+      "S_D03",
+      "S_Q07",
+      "S_D02",
+      "S_D01",
+      "S_WIN",
+      "WIN_H01",
+      "WIN_H02",
+      "WIN_H03",
+      "WIN_H04",
+      "N_WIN",
+      "N_RW02",
+      "N_RW03",
+      "N_RW04",
+      "N_RW05",
+      "N_RJ01",
+      "N_RJ02",
+      "N_RJ03",
+      "N_SPW",
+      "N_RJ04",
+      "N_SPE",
+      "SPE_L6",
+      "SPE_L5",
+      "SPE_L4",
+      "SPE_L3",
+      "SPE_L2",
+      "SPE_L1",
+      "SPE_X",
+      "XS_FE",
+      "XS_E",
+      "S_W04",
+      "ACC_Warehouse_04"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Rejected_03",
+   "to": "ACC_Warehouse_06",
+   "feasible": true,
+   "cost_m": 17.41,
+   "nodes": [
+    "ACC_Rejected_03",
+    "N_RJ03",
+    "N_SPW",
+    "N_RJ04",
+    "N_SPE",
+    "SPE_L6",
+    "SPE_L5",
+    "SPE_L4",
+    "SPE_L3",
+    "SPE_L2",
+    "SPE_L1",
+    "SPE_X",
+    "XS_FE",
+    "XS_E",
+    "S_W04",
+    "S_W05",
+    "S_A07",
+    "S_W06",
+    "ACC_Warehouse_06"
+   ],
+   "length_m": 17.41,
+   "turn_total_rad": 9.425,
+   "turns_over_30deg": 6,
+   "nominal_time_s": 34.82,
+   "min_free_width_m": 2.65,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 56.67,
+     "ratio": 3.255,
+     "nodes": [
+      "ACC_Rejected_03",
+      "N_RJ03",
+      "N_RJ02",
+      "N_RJ01",
+      "N_RW05",
+      "N_RW04",
+      "N_RW03",
+      "N_RW02",
+      "N_WIN",
+      "WIN_H04",
+      "WIN_H03",
+      "WIN_H02",
+      "WIN_H01",
+      "S_WIN",
+      "S_WOUT",
+      "WOUT_S",
+      "OS_1",
+      "OS_2",
+      "OS_3",
+      "EIN_S",
+      "S_EIN",
+      "S_W08",
+      "S_A09",
+      "S_W07",
+      "S_A08",
+      "S_W06",
+      "ACC_Warehouse_06"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "ACC_Assembly_05",
+   "to": "HOME_06",
+   "feasible": true,
+   "cost_m": 18.4,
+   "nodes": [
+    "ACC_Assembly_05",
+    "SPE_L5",
+    "SPE_L6",
+    "N_SPE",
+    "N_RJ05",
+    "N_FE",
+    "N_CON",
+    "N_EIN",
+    "EIN_H08",
+    "EIN_H07",
+    "EIN_H06",
+    "HOME_06"
+   ],
+   "length_m": 18.4,
+   "turn_total_rad": 6.283,
+   "turns_over_30deg": 4,
+   "nominal_time_s": 36.8,
+   "min_free_width_m": 3.17,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 22.9,
+     "ratio": 1.245,
+     "nodes": [
+      "ACC_Assembly_05",
+      "SPE_L5",
+      "SPE_L4",
+      "SPE_L3",
+      "SPE_L2",
+      "SPE_L1",
+      "SPE_X",
+      "XS_FE",
+      "XS_E",
+      "S_W04",
+      "S_W05",
+      "S_A07",
+      "S_W06",
+      "S_A08",
+      "S_W07",
+      "S_A09",
+      "S_W08",
+      "S_EIN",
+      "EIN_H05",
+      "EIN_H06",
+      "HOME_06"
+     ]
+    },
+    {
+     "cost_m": 55.42,
+     "ratio": 3.012,
+     "nodes": [
+      "ACC_Assembly_05",
+      "SPE_L5",
+      "SPW_L5",
+      "SPW_L6",
+      "N_SPW",
+      "N_RJ03",
+      "N_RJ02",
+      "N_RJ01",
+      "N_RW05",
+      "N_RW04",
+      "N_RW03",
+      "N_RW02",
+      "N_WIN",
+      "N_RW01",
+      "N_WOUT",
+      "WOUT_N",
+      "ON_1",
+      "ON_2",
+      "ON_CON",
+      "EIN_N",
+      "N_EIN",
+      "N_EOUT",
+      "EOUT_H08",
+      "EOUT_H07",
+      "EOUT_H06",
+      "HOME_06"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "HOME_02",
+   "to": "ACC_Warehouse_01",
+   "feasible": true,
+   "cost_m": 15.45,
+   "nodes": [
+    "HOME_02",
+    "WIN_H02",
+    "WIN_H01",
+    "S_WIN",
+    "S_D01",
+    "S_D02",
+    "S_Q07",
+    "S_D03",
+    "S_Q08",
+    "S_D04",
+    "S_Q09",
+    "S_D05",
+    "S_D06",
+    "S_W01",
+    "ACC_Warehouse_01"
+   ],
+   "length_m": 15.45,
+   "turn_total_rad": 4.712,
+   "turns_over_30deg": 3,
+   "nominal_time_s": 30.9,
+   "min_free_width_m": 3.4,
+   "single_lane_corridors": [],
+   "alternatives": [
+    {
+     "cost_m": 25.151,
+     "ratio": 1.628,
+     "nodes": [
+      "HOME_02",
+      "WIN_H02",
+      "WIN_H03",
+      "WIN_H04",
+      "N_WIN",
+      "N_RW02",
+      "N_RW03",
+      "N_RW04",
+      "N_RW05",
+      "N_RJ01",
+      "N_RJ02",
+      "N_RJ03",
+      "N_SPW",
+      "SPW_L6",
+      "SPW_L5",
+      "SPW_L4",
+      "SPW_L3",
+      "SPW_L2",
+      "SPW_L1",
+      "SPW_X",
+      "S_W01",
+      "ACC_Warehouse_01"
+     ]
+    },
+    {
+     "cost_m": 46.171,
+     "ratio": 2.988,
+     "nodes": [
+      "HOME_02",
+      "WOUT_H02",
+      "WOUT_H03",
+      "WOUT_H04",
+      "N_WOUT",
+      "WOUT_N",
+      "ON_1",
+      "ON_2",
+      "ON_CON",
+      "N_CON",
+      "N_FE",
+      "N_RJ05",
+      "N_SPE",
+      "SPE_L6",
+      "SPE_L5",
+      "SPE_L4",
+      "SPE_L3",
+      "SPE_L2",
+      "SPE_L1",
+      "SPE_X",
+      "S_W02",
+      "S_W01",
+      "ACC_Warehouse_01"
+     ]
+    }
+   ]
+  }
+ ],
+ "dijkstra_mean_ms": 0.104,
+ "robot_model": {
+  "costmap_robot_radius_m": 0.26,
+  "global_inflation_radius_m": 0.75,
+  "global_cost_scaling_factor": 3.0,
+  "local_inflation_radius_m": 0.55,
+  "cm_stop_half_x_m": 0.35,
+  "cm_stop_half_y_m": 0.25,
+  "cm_slow_half_x_m": 0.65,
+  "cm_slow_half_y_m": 0.3,
+  "hull_circumradius_m": 0.2775,
+  "dwb_max_vel_x_mps": 0.6,
+  "dwb_max_vel_theta_rps": 1.2,
+  "smoother_max_vel_x_mps": 0.7,
+  "planner_plugin": "nav2_navfn_planner::NavfnPlanner"
+ },
+ "validation_seconds": 2.2
+}

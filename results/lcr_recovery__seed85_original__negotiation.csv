@@ -1,0 +1,916 @@
+t,step,trigger,reasons,participants,tasks,anticipated,rounds,conflicts,messages,awards,compute_ms,traffic_queries,plans
+0.25,1,task_available,order_received;task_available,30,8,0,7,14,870,8,207.942,30,agv_10:T004>~P004 agv_13:T007>~P007 agv_14:T008>~P008 agv_17:T006>~P006 agv_19:T003>~P003 agv_20:T001>~P001 agv_22:T005>~P005 agv_26:T002>~P002
+1.0,2,planning_tick,availability_shift,30,0,0,1,0,0,0,2.533,0,
+6.0,3,planning_tick,periodic,30,0,0,1,0,0,0,0.846,0,
+11.0,4,planning_tick,retry,30,0,0,1,0,0,0,1.148,0,
+16.0,5,planning_tick,periodic,30,0,0,1,0,0,0,2.022,0,
+21.0,6,planning_tick,periodic,30,0,0,1,0,0,0,0.858,0,
+26.0,7,planning_tick,periodic,30,0,0,1,0,0,0,0.913,0,
+31.0,8,planning_tick,periodic,30,0,0,1,0,0,0,2.533,0,
+34.25,9,task_available,order_received;task_available,30,1,0,2,1,62,0,95.725,23,agv_18:T009>~P009
+37.0,10,tick,retry,30,1,0,2,1,60,0,2.482,0,agv_16:T009>~P009
+42.0,11,tick,periodic,30,1,0,2,1,62,0,82.123,23,agv_18:T009>~P009
+47.0,12,tick,periodic,30,1,0,2,1,62,0,86.125,23,agv_18:T009>~P009
+47.5,13,tick,retry,30,1,0,2,1,60,0,3.428,0,agv_15:T009>~P009
+51.75,14,tick,order_received,30,1,0,2,1,62,0,77.621,22,agv_18:T009>~P009
+56.75,15,tick,periodic,30,1,0,2,1,62,0,79.241,22,agv_24:T009>~P009
+60.25,16,tick,order_received,30,1,0,2,1,62,0,22.882,7,agv_18:T009>~P009
+65.25,17,tick,periodic,30,1,0,2,1,62,0,68.872,22,agv_18:T009>~P009
+70.25,18,tick,periodic,30,1,0,2,1,62,0,62.738,22,agv_18:T009>~P009
+74.25,19,tick,order_received,30,1,0,2,1,62,0,10.014,2,agv_18:T009>~P009
+79.25,20,tick,periodic,30,1,0,2,1,62,0,62.877,24,agv_28:T009>~P009
+81.25,21,tick,order_received,30,1,0,2,1,60,1,54.199,16,agv_18:T009>~P009
+82.0,22,planning_tick,availability_shift,30,0,0,1,0,0,0,1.213,0,
+87.0,23,planning_tick,robot_available;task_completed,30,1,1,2,1,62,1,83.025,25,agv_22:~P005
+92.0,24,planning_tick,periodic,30,1,1,2,1,61,1,84.901,24,agv_22:~P005
+94.0,25,planning_tick,robot_available;task_completed,30,2,2,2,2,125,2,80.799,26,agv_20:~P001 agv_22:~P005
+96.0,26,planning_tick,order_received,30,2,2,2,2,124,2,5.331,0,agv_20:~P001 agv_22:~P005
+96.5,27,tick,processing_finished;task_available,30,2,1,2,2,124,2,97.171,24,agv_20:~P001 agv_22:T010
+97.0,28,tick,task_available,30,2,1,3,3,129,1,69.328,23,agv_18:~P001 agv_20:T011>~P010
+101.0,29,robot_available,robot_available;task_completed,30,3,2,3,5,222,3,134.565,48,agv_17:~P006 agv_18:T011>~P010 agv_20:~P001
+103.5,30,task_available,processing_finished;task_available,30,3,1,3,5,222,3,85.822,28,agv_13:T011>~P010 agv_17:~P006 agv_20:T012
+104.0,31,tick,task_available,30,3,1,3,3,246,2,14.38,0,agv_09:T011>~P010 agv_13:T013>~P011 agv_17:~P006
+107.8,32,robot_available,robot_available;task_completed,30,4,2,4,6,362,3,136.051,48,agv_13:T013>~P011 agv_14:T011>~P010 agv_17:~P006 agv_26:~P008
+110.75,33,task_available,processing_finished;task_available,30,4,1,4,6,376,2,31.377,1,agv_14:T013>~P011 agv_17:T013>~P011 agv_18:~P008 agv_26:T014
+114.6,34,robot_available,robot_available;task_completed,30,5,2,5,10,479,2,141.233,48,agv_14:T013>~P011 agv_17:T013>~P011 agv_24:T011>~P010 agv_26:~P003 agv_28:~P008
+119.75,35,tick,periodic,30,5,2,5,10,479,2,129.155,48,agv_14:T013>~P011 agv_19:T013>~P011 agv_24:T011>~P010 agv_26:~P003 agv_28:~P008
+123.5,36,tick,order_received,30,5,2,5,10,484,2,73.855,13,agv_14:T014 agv_19:T014 agv_24:T014 agv_26:~P003 agv_28:~P008
+124.0,37,tick,processing_finished;task_available,30,5,1,4,7,380,2,133.792,48,agv_14:T011>~P010 agv_17:T014 agv_19:T013>~P011 agv_24:T015>~P003
+124.5,38,tick,availability_shift;task_available,30,5,1,5,8,424,2,33.361,1,agv_01:T011>~P010 agv_14:T013>~P011 agv_19:~P003 agv_24:T016>~P012 agv_28:T011>~P010>T016
+129.5,39,tick,periodic,30,5,1,5,7,501,2,125.807,33,agv_14:T016>~P012 agv_19:T016>~P012 agv_24:T016>~P012 agv_26:T013>~P003
+130.5,40,task_available,processing_finished;task_available,30,5,0,5,8,325,2,21.973,1,agv_09:T016>~P012 agv_14:T011>~P010 agv_19:T017 agv_24:T013>~P011 agv_28:T016>~P012
+131.0,41,tick,task_available,30,4,0,5,8,295,1,19.495,0,agv_01:T016>~P012 agv_09:T013>~P011 agv_19:T015 agv_24:T018>~P013
+136.0,42,tick,order_received,30,4,0,5,8,386,1,112.944,26,agv_09:T016>~P012 agv_13:T015 agv_24:T016>~P012 agv_28:T016>~P012
+136.65,43,robot_available,robot_available;task_completed,30,4,0,3,5,305,0,26.557,3,agv_09:T013>~P011 agv_22:T013>~P011 agv_24:T018>~P013 agv_28:T015
+141.75,44,tick,periodic,30,4,0,5,8,382,1,113.396,28,agv_07:T018>~P013 agv_14:T015 agv_22:T018>~P013 agv_24:T018>~P013
+142.5,45,task_available,processing_finished;task_available,30,5,0,4,7,369,2,32.956,7,agv_09:T016>~P012 agv_20:T015 agv_22:T013>~P011 agv_24:T019 agv_30:T016>~P012>T019
+147.5,46,tick,periodic,30,5,0,4,7,496,3,140.537,37,agv_05:T013>~P011 agv_09:T016>~P012 agv_21:T016>~P012 agv_22:T019>T016>~P012 agv_30:T018>~P013
+148.0,47,planning_tick,availability_shift,30,3,0,3,4,183,0,160.272,42,agv_16:T015 agv_24:T015 agv_30:T016>~P012
+151.15,48,robot_available,robot_available;task_completed,30,3,0,3,3,251,1,23.894,2,agv_09:T018>~P013 agv_16:T015 agv_20:T018>~P013
+152.0,49,planning_tick,availability_shift,30,2,0,2,2,120,0,32.377,11,agv_09:T016>~P012 agv_24:T016>~P012
+157.0,50,task_available,order_received;processing_finished;task_available,30,3,0,3,3,248,1,160.941,48,agv_09:T018>~P013 agv_20:T020 agv_24:T018>~P013
+157.5,51,tick,availability_shift,30,2,0,3,3,121,1,19.47,3,agv_01:T018>~P013 agv_09:T016>~P012
+158.0,52,planning_tick,availability_shift,30,1,0,2,1,58,0,10.376,2,agv_28:T016>~P012
+163.0,53,tick,periodic,30,1,0,2,1,62,0,83.228,24,agv_09:T016>~P012
+163.75,54,robot_available,robot_available;task_completed,30,1,0,2,1,60,0,9.987,2,agv_19:T016>~P012
+168.75,55,tick,periodic,30,1,0,2,1,62,0,81.06,25,agv_19:T016>~P012
+173.5,56,task_available,processing_finished;task_available,30,2,0,2,2,126,2,147.21,48,agv_19:T021 agv_24:T016>~P012
+174.0,57,planning_tick,availability_shift,30,0,0,1,0,0,0,2.545,0,
+177.0,58,planning_tick,robot_available;task_completed,30,0,0,1,0,0,0,2.586,0,
+178.0,59,planning_tick,robot_available;task_completed,30,0,0,1,0,0,0,1.711,0,
+181.0,60,planning_tick,robot_available;task_completed,30,1,1,2,1,62,1,110.058,24,agv_18:~P009
+182.0,61,task_available,processing_finished;task_available,30,2,1,2,2,125,2,95.749,26,agv_17:T022 agv_18:~P009
+183.0,62,planning_tick,availability_shift,30,1,1,2,1,61,1,10.847,2,agv_18:~P009
+188.0,63,planning_tick,periodic,30,1,1,2,1,61,1,107.974,25,agv_18:~P009
+192.0,64,task_available,processing_finished;task_available,30,1,0,2,1,61,1,5.864,1,agv_18:T023
+192.5,65,tick,availability_shift;task_available,30,1,0,2,1,62,0,81.531,24,agv_30:T024>~P014
+195.85,66,robot_available,robot_available;task_completed,30,2,1,3,3,130,1,92.573,23,agv_01:~P004 agv_10:T024>~P014
+199.75,67,tick,order_received,30,2,1,3,3,129,1,82.141,25,agv_01:~P004 agv_28:T024>~P014
+204.75,68,tick,periodic,30,2,1,3,3,130,1,167.607,48,agv_10:~P004 agv_28:T024>~P014
+207.75,69,task_available,processing_finished;task_available,30,2,0,3,3,131,1,11.769,1,agv_10:T025 agv_28:T024>~P014
+208.25,70,tick,availability_shift;robot_available;task_available;task_completed,30,3,1,4,7,227,2,86.463,22,agv_21:~P002 agv_22:T024>~P014 agv_28:T026>~P015
+213.25,71,tick,periodic,30,3,1,4,7,235,2,167.288,44,agv_15:~P002 agv_19:T026>~P015 agv_23:T024>~P014
+215.75,72,task_available,processing_finished;task_available,30,3,0,3,5,241,1,15.621,3,agv_23:T026>~P015 agv_26:T027 agv_28:T026>~P015
+216.25,73,tick,availability_shift;task_available,30,3,0,4,6,201,0,10.634,0,agv_23:T024>~P014 agv_28:T028>~P016 agv_30:T028>~P016
+221.25,74,tick,periodic,30,3,0,4,6,304,1,74.67,18,agv_06:T024>~P014 agv_22:T026>~P015 agv_28:T024>~P014
+221.75,75,tick,robot_available;task_completed,30,3,0,4,5,256,1,27.131,5,agv_06:T028>~P016 agv_22:T026>~P015 agv_30:T028>~P016
+224.05,76,robot_available,robot_available;task_completed,30,4,1,4,10,344,1,57.699,13,agv_07:~P010 agv_08:T028>~P016 agv_14:T028>~P016 agv_28:T026>~P015
+228.0,77,tick,order_received,30,4,1,4,9,384,2,99.944,23,agv_01:T028>~P016 agv_09:T024>~P014 agv_14:~P010 agv_28:T024>~P014
+233.0,78,tick,periodic,30,4,1,4,9,382,2,132.47,35,agv_01:T028>~P016 agv_14:~P010 agv_28:T026>~P015 agv_29:T026>~P015
+234.0,79,task_available,processing_finished;task_available,30,4,0,4,8,298,1,23.706,1,agv_14:T024>~P014 agv_28:T024>~P014 agv_29:T028>~P016 agv_30:T028>~P016>T029
+239.0,80,tick,periodic,30,4,0,4,9,384,2,135.113,36,agv_01:T028>~P016 agv_09:T024>~P014 agv_14:T029 agv_30:T024>~P014
+239.5,81,tick,availability_shift;task_available,30,4,0,5,6,422,2,30.626,1,agv_23:T030>~P017 agv_24:T024>~P014 agv_28:T026>~P015 agv_30:T030>~P017
+240.0,82,planning_tick,availability_shift,30,3,0,4,4,251,0,11.712,0,agv_06:T028>~P016 agv_07:T028>~P016 agv_23:T028>~P016
+245.0,83,tick,periodic,30,3,0,4,4,304,0,96.206,24,agv_07:T024>~P014 agv_08:T024>~P014 agv_09:T024>~P014
+246.0,84,robot_available,robot_available;task_completed,30,3,0,3,4,289,0,23.837,3,agv_10:T030>~P017 agv_15:T030>~P017 agv_23:T030>~P017
+251.0,85,tick,periodic,30,3,0,3,3,306,1,95.062,26,agv_07:T024>~P014 agv_10:T024>~P014 agv_30:T028>~P016
+251.5,86,tick,availability_shift,30,2,0,3,3,121,0,14.792,1,agv_06:T024>~P014 agv_07:T030>~P017
+252.0,87,tick,processing_finished;task_available,30,3,0,3,6,232,3,83.63,27,agv_04:T024>~P014 agv_10:T031 agv_24:T030>~P017
+252.5,88,tick,availability_shift,30,1,0,2,1,58,0,42.866,11,agv_06:T030>~P017
+253.25,89,robot_available,robot_available;task_completed,30,1,0,2,1,56,0,10.018,1,agv_08:T030>~P017
+253.75,90,tick,task_available,30,2,0,3,3,162,0,7.907,0,agv_06:T032>~P018 agv_15:T032>~P018
+257.0,91,task_available,processing_finished;task_available,30,3,0,4,5,256,1,171.264,46,agv_06:T032>~P018 agv_14:T033>~P002 agv_15:T032>~P018
+258.65,92,robot_available,robot_available;task_completed,30,3,0,3,5,242,2,22.783,3,agv_13:T032>~P018 agv_18:T033>~P002 agv_26:T033>~P002
+259.25,93,tick,availability_shift,30,2,0,2,2,116,1,7.199,0,agv_06:T030>~P017 agv_26:T032>~P018
+261.45,94,robot_available,robot_available;task_completed,30,2,0,3,3,174,0,79.796,21,agv_06:T032>~P018 agv_18:T032>~P018
+262.0,95,tick,order_received,30,2,0,3,3,172,1,42.163,11,agv_04:T032>~P018 agv_20:T030>~P017
+264.5,96,task_available,processing_finished;task_available,30,3,0,3,6,247,1,87.396,25,agv_20:T032>~P018 agv_21:T032>~P018 agv_28:T030>~P017
+267.0,97,planning_tick,availability_shift,30,3,0,3,6,190,1,84.246,24,agv_05:T032>~P018 agv_21:T030>~P017 agv_25:T030>~P017
+272.0,98,tick,periodic,30,3,0,3,6,253,2,168.185,48,agv_05:T032>~P018 agv_21:T034 agv_28:T030>~P017
+277.0,99,tick,periodic,30,3,0,3,6,253,2,185.441,48,agv_05:T032>~P018 agv_21:T034 agv_28:T030>~P017
+277.5,100,tick,robot_available;task_completed,30,3,0,3,5,251,1,31.411,6,agv_14:T032>~P018 agv_21:T030>~P017 agv_25:T032>~P018
+278.0,101,planning_tick,availability_shift,30,2,0,2,2,117,0,13.342,2,agv_06:T032>~P018 agv_14:T034
+282.0,102,robot_available,robot_available,30,2,0,2,2,124,2,169.097,48,agv_18:T034>T032>~P018
+282.5,103,tick,availability_shift,30,1,0,2,1,62,1,12.871,3,agv_13:T032>~P018
+283.0,104,task_available,processing_finished;task_available,30,2,0,2,2,125,2,107.384,26,agv_13:T032>~P018 agv_14:T035
+283.5,105,tick,availability_shift,30,1,0,2,1,61,1,2.825,0,agv_13:T032>~P018
+288.5,106,tick,periodic,30,1,0,2,1,62,0,90.75,24,agv_06:T032>~P018
+293.5,107,tick,periodic,30,1,0,2,1,62,1,93.568,25,agv_13:T032>~P018
+298.25,108,tick,robot_available;task_completed,30,2,1,3,3,127,2,134.6,34,agv_06:~P007 agv_13:T032>~P018
+303.25,109,tick,periodic,30,2,1,3,3,128,1,142.26,36,agv_06:T032>~P018 agv_07:~P007
+306.0,110,task_available,processing_finished;task_available,30,2,0,3,3,126,1,21.099,3,agv_06:T036 agv_13:T036
+306.5,111,tick,availability_shift;task_available,30,2,0,3,3,159,1,6.288,0,agv_06:T032>~P018 agv_13:T037>~P019
+310.1,112,robot_available,robot_available;task_completed,30,3,1,3,4,236,2,131.484,40,agv_04:T032>~P018 agv_06:T037>~P019 agv_26:~P002
+313.75,113,tick,order_received,30,3,1,3,4,238,2,13.894,0,agv_04:T032>~P018 agv_06:T037>~P019 agv_26:~P002
+314.75,114,tick,order_received,30,3,1,3,4,196,1,141.413,40,agv_06:T032>~P018 agv_07:T032>~P018 agv_26:~P002
+316.0,115,task_available,processing_finished;task_available,30,3,0,3,4,239,1,19.143,1,agv_08:T037>~P019 agv_11:T037>~P019 agv_30:T032>~P018
+316.5,116,tick,robot_available;task_completed,30,3,0,3,4,179,0,18.128,2,agv_03:T038 agv_11:T032>~P018 agv_15:T038
+318.25,117,tick,order_received,30,3,0,3,4,188,1,9.684,0,agv_06:T037>~P019 agv_08:T032>~P018 agv_26:T038
+319.0,118,planning_tick,availability_shift,30,2,0,2,2,114,0,64.982,18,agv_06:T032>~P018 agv_08:T037>~P019
+320.6,119,robot_available,robot_available;task_completed,30,2,0,2,2,155,0,14.466,3,agv_07:T032>~P018 agv_15:T032>~P018
+325.75,120,tick,periodic,30,2,0,2,2,163,0,76.346,21,agv_06:T032>~P018 agv_07:T032>~P018
+329.5,121,tick,retry,30,2,0,2,2,165,0,11.555,2,agv_06:T032>~P018 agv_07:T032>~P018
+334.5,122,tick,periodic,30,2,0,2,2,165,0,83.056,22,agv_06:T032>~P018 agv_07:T032>~P018
+338.0,123,tick,retry,30,2,0,2,2,166,1,11.619,1,agv_06:T032>~P018 agv_07:T037>~P019
+338.5,124,tick,availability_shift,30,1,0,2,1,60,1,33.287,7,agv_22:T037>~P019
+341.55,125,robot_available,robot_available;task_completed,30,1,0,2,1,62,0,32.991,12,agv_16:T037>~P019
+346.75,126,tick,periodic,30,1,0,2,1,62,0,72.921,20,agv_16:T037>~P019
+351.5,127,task_available,processing_finished;task_available,30,2,0,3,3,137,1,163.671,46,agv_03:T039 agv_04:T037>~P019
+352.5,128,tick,retry,30,2,0,3,3,127,0,7.958,0,agv_03:T037>~P019 agv_29:T037>~P019
+355.3,129,robot_available,robot_available;task_completed,30,3,1,3,6,227,1,88.124,22,agv_01:T039 agv_11:T039 agv_29:~P013
+357.0,130,robot_available,robot_available;task_completed,30,4,2,4,8,322,3,171.249,48,agv_05:T037>~P019 agv_11:~P013>~P011 agv_16:T039
+357.5,131,tick,availability_shift,30,3,2,3,5,217,2,41.569,8,agv_05:~P011 agv_07:T037>~P019 agv_23:~P013
+362.5,132,tick,periodic,30,3,2,3,5,248,3,184.145,48,agv_07:~P011 agv_19:~P013 agv_30:T037>~P019
+365.0,133,robot_available,robot_available,30,3,2,3,5,236,2,69.812,12,agv_01:~P013 agv_08:T037>~P019 agv_15:~P011
+366.1,134,robot_available,robot_available;task_completed,30,3,2,3,5,204,2,19.619,3,agv_01:~P013 agv_05:~P011 agv_07:T037>~P019
+366.75,135,task_available,processing_finished;task_available,30,3,1,3,5,216,1,201.925,46,agv_05:T037>~P019 agv_07:T040 agv_23:~P013
+371.25,136,task_available,processing_finished;task_available,30,3,0,3,5,212,1,196.636,48,agv_24:T037>~P019 agv_25:T040 agv_27:T040
+373.75,137,tick,order_received,30,3,0,3,5,192,2,93.045,20,agv_01:T041 agv_05:T040 agv_27:T037>~P019
+374.25,138,tick,availability_shift;task_available,30,3,0,4,4,277,0,12.657,0,agv_07:T042>~P020 agv_19:T042>~P020 agv_29:T043>~P021
+379.25,139,tick,periodic,30,3,0,5,8,275,0,86.844,17,agv_02:T037>~P019 agv_07:T037>~P019 agv_19:T037>~P019
+380.45,140,robot_available,robot_available;task_completed,30,3,0,4,5,269,1,23.317,4,agv_14:T037>~P019 agv_15:T042>~P020 agv_26:T042>~P020
+384.25,141,task_available,processing_finished;task_available,30,4,0,4,8,384,3,111.682,24,agv_05:T043>~P021 agv_19:T044 agv_25:T044 agv_26:T044>T042>~P020
+384.75,142,robot_available,robot_available,30,3,0,5,5,273,1,23.111,4,agv_07:T042>~P020 agv_16:T037>~P019 agv_17:T042>~P020
+389.75,143,tick,periodic,30,3,0,4,4,304,0,84.23,20,agv_07:T042>~P020 agv_19:T042>~P020 agv_27:T043>~P021
+392.9,144,robot_available,robot_available,30,3,0,4,4,306,0,20.241,1,agv_07:T042>~P020 agv_22:T042>~P020 agv_27:T043>~P021
+397.75,145,tick,order_received,30,3,0,4,4,306,1,76.976,21,agv_15:T042>~P020 agv_20:T037>~P019 agv_22:T042>~P020
+402.75,146,tick,periodic,30,3,0,4,4,304,2,86.859,22,agv_07:T042>~P020 agv_20:T037>~P019 agv_22:T043>~P021
+403.25,147,tick,availability_shift,30,2,0,3,3,127,1,12.441,1,agv_07:T037>~P019 agv_20:T042>~P020
+404.95,148,robot_available,robot_available;task_completed,30,2,0,2,2,123,0,25.291,6,agv_01:T042>~P020 agv_08:T042>~P020
+406.65,149,robot_available,robot_available;task_completed,30,3,1,3,5,192,1,106.45,23,agv_06:~P016 agv_07:T042>~P020 agv_30:T042>~P020
+411.5,150,tick,retry,30,3,1,3,5,222,1,166.486,46,agv_01:T037>~P019 agv_07:T037>~P019 agv_23:~P016
+414.75,151,task_available,processing_finished;task_available,30,4,1,4,7,371,3,72.062,18,agv_07:T045 agv_20:T042>~P020 agv_23:~P016 agv_30:T037>~P019
+415.25,152,tick,availability_shift,30,3,1,3,3,194,1,60.706,10,agv_01:~P016 agv_07:T042>~P020 agv_19:T042>~P020
+416.5,153,task_available,processing_finished;task_available,30,3,0,3,3,232,2,161.107,45,agv_01:T045 agv_19:T046 agv_20:T042>~P020
+417.0,154,planning_tick,availability_shift,30,2,0,2,2,118,1,15.803,2,agv_07:T046 agv_20:T042>~P020
+418.8,155,robot_available,robot_available;task_completed,30,2,0,2,2,121,0,18.471,4,agv_13:T046 agv_19:T042>~P020
+422.75,156,task_available,processing_finished;task_available,30,3,0,3,3,249,2,168.842,48,agv_06:T042>~P020 agv_12:T047>~P007 agv_13:T047>~P007
+423.25,157,tick,availability_shift,30,2,0,2,2,124,2,57.904,14,agv_20:T042>~P020 agv_21:T046
+428.25,158,tick,periodic,30,2,0,2,2,124,2,173.35,48,agv_20:T042>~P020 agv_21:T046
+430.9,159,robot_available,robot_available;task_completed,30,2,0,3,3,130,1,19.112,3,agv_18:T042>~P020 agv_22:T046
+436.0,160,tick,periodic,30,2,0,3,3,130,2,179.078,45,agv_20:T042>~P020 agv_24:T046
+439.5,161,tick,retry,30,2,0,3,3,128,2,10.068,0,agv_20:T042>~P020 agv_24:T046
+440.0,162,tick,order_received,30,2,0,3,3,129,2,9.634,0,agv_16:T046 agv_20:T042>~P020
+440.5,163,tick,robot_available;task_completed,30,2,0,3,3,129,2,166.169,47,agv_01:T046 agv_20:T042>~P020
+441.0,164,robot_available,robot_available;task_completed,30,3,1,3,3,240,3,114.869,25,agv_01:T046 agv_04:~P018 agv_06:T042>~P020
+441.5,165,tick,availability_shift,30,2,1,2,2,126,1,4.232,0,agv_16:T046 agv_20:~P018
+444.2,166,robot_available,robot_available;task_completed,30,2,1,2,2,123,1,20.353,4,agv_05:T046 agv_16:~P018
+446.0,167,planning_tick,availability_shift,30,2,1,2,2,123,2,196.323,43,agv_05:~P018 agv_22:T046
+450.0,168,task_available,processing_finished;task_available,30,3,1,3,5,225,3,104.465,29,agv_16:T048 agv_22:T046 agv_23:~P018
+450.5,169,tick,robot_available;task_completed,30,3,1,3,5,213,2,211.001,47,agv_16:T048 agv_23:~P018 agv_26:T046
+455.5,170,tick,periodic,30,3,1,3,5,209,2,187.344,48,agv_22:T046 agv_25:T048 agv_27:~P018
+456.75,171,task_available,processing_finished;task_available,30,3,0,3,4,192,2,121.77,28,agv_06:T048 agv_21:T049 agv_25:T046
+459.1,172,robot_available,robot_available,30,3,0,3,5,240,0,20.149,3,agv_02:T049 agv_20:T049 agv_29:T046
+464.25,173,tick,periodic,30,3,0,3,4,202,3,193.588,48,agv_06:T048 agv_18:T049 agv_22:T046
+466.4,174,robot_available,robot_available;task_completed,30,4,1,4,8,351,3,155.944,38,agv_01:T048 agv_15:T049 agv_23:T046 agv_26:~P012
+467.0,175,planning_tick,availability_shift,30,3,1,3,4,220,1,64.383,11,agv_11:T048 agv_23:~P012 agv_24:T048
+467.75,176,tick,order_received,30,3,1,3,4,191,1,5.498,0,agv_03:T048 agv_11:T046 agv_24:~P012
+472.75,177,tick,periodic,30,3,1,3,4,219,1,162.638,48,agv_01:~P012 agv_03:T048 agv_24:T048
+474.25,178,task_available,processing_finished;task_available,30,3,0,3,4,186,2,69.426,19,agv_03:T046 agv_05:T048 agv_24:T050
+474.75,179,tick,task_available,30,2,0,3,3,149,0,75.103,19,agv_03:T051>~P022 agv_07:T051>~P022
+475.65,180,robot_available,robot_available,30,2,0,3,3,160,1,20.783,2,agv_09:T046 agv_24:T051>~P022
+480.75,181,tick,periodic,30,2,0,3,3,166,0,166.569,39,agv_08:T046 agv_20:T046
+485.0,182,tick,retry,30,2,0,3,3,174,0,167.65,39,agv_02:T046 agv_20:T046
+490.0,183,tick,periodic,30,2,0,3,3,178,0,172.29,39,agv_10:T046 agv_20:T046
+493.8,184,robot_available,robot_available,30,2,0,3,3,163,1,16.371,2,agv_04:T046 agv_20:T051>~P022
+499.0,185,tick,periodic,30,2,0,3,3,172,0,167.391,41,agv_08:T046 agv_20:T046
+504.0,186,tick,periodic,30,2,0,3,3,169,0,168.019,41,agv_12:T046 agv_20:T046
+505.95,187,robot_available,robot_available;task_completed,30,3,1,3,5,244,1,94.609,26,agv_10:~P007 agv_14:T051>~P022 agv_23:T051>~P022
+511.0,188,tick,periodic,30,3,1,3,5,239,1,175.94,48,agv_13:~P007 agv_20:T051>~P022 agv_23:T051>~P022
+511.75,189,task_available,processing_finished;task_available,30,3,0,3,5,194,0,80.671,17,agv_10:T052 agv_19:T052 agv_20:T052
+512.8,190,robot_available,robot_available;task_completed,30,4,1,4,9,270,1,94.187,22,agv_16:T052 agv_17:T052 agv_19:T046 agv_20:~P021
+518.0,191,tick,periodic,30,4,1,4,9,331,3,180.38,48,agv_01:T052 agv_10:T051>~P022 agv_22:~P021 agv_28:T046
+522.75,192,task_available,processing_finished;task_available,30,4,0,4,9,329,3,181.36,48,agv_01:T052 agv_09:T051>~P022 agv_22:T053 agv_28:T046
+523.25,193,tick,availability_shift;task_available,30,4,0,4,7,307,1,78.234,15,agv_09:T052 agv_10:T051>~P022 agv_20:T052 agv_23:T052
+524.0,194,planning_tick,availability_shift,30,3,0,3,4,178,1,69.981,16,agv_13:T052 agv_14:T054>~P023 agv_20:T046
+525.0,195,planning_tick,availability_shift,30,2,0,2,2,116,0,6.327,0,agv_14:T046 agv_19:T046
+526.75,196,tick,retry,30,2,0,2,2,126,0,6.596,0,agv_20:T054>~P023 agv_23:T054>~P023
+530.35,197,robot_available,robot_available;task_completed,30,2,0,2,2,131,0,158.171,39,agv_24:T054>~P023 agv_25:T054>~P023
+534.25,198,task_available,processing_finished;task_available,30,3,0,3,3,298,2,88.815,20,agv_20:T054>~P023 agv_24:T055>~P012 agv_28:T046
+535.0,199,planning_tick,availability_shift,30,2,0,2,2,123,0,146.419,37,agv_14:T054>~P023 agv_20:T046
+540.0,200,tick,periodic,30,2,0,2,2,135,0,160.869,41,agv_20:T054>~P023 agv_25:T054>~P023
+544.25,201,tick,retry,30,2,0,2,2,137,0,155.99,43,agv_20:T054>~P023 agv_25:T054>~P023
+548.8,202,robot_available,robot_available,30,2,0,2,2,135,0,166.969,45,agv_20:T054>~P023 agv_29:T054>~P023
+553.25,203,tick,retry,30,2,0,2,2,133,0,157.7,43,agv_20:T054>~P023 agv_25:T054>~P023
+556.0,204,tick,retry,30,2,0,2,2,120,0,14.013,2,agv_20:T046 agv_26:T046
+557.5,205,tick,order_received,30,2,0,2,2,128,0,172.082,47,agv_20:T054>~P023 agv_27:T054>~P023
+561.3,206,robot_available,robot_available;task_completed,30,2,0,2,2,130,0,19.36,4,agv_05:T046
+566.5,207,task_available,task_available,30,3,0,3,4,274,2,171.181,48,agv_10:T046 agv_19:T056>~P024 agv_20:T054>~P023
+567.0,208,planning_tick,availability_shift,30,2,0,2,2,124,0,53.208,12,agv_19:T046 agv_26:T046
+571.25,209,robot_available,robot_available;task_completed,30,2,0,2,2,126,1,152.635,47,agv_26:T056>~P024 agv_28:T046
+575.95,210,robot_available,robot_available;task_completed,30,2,0,2,2,133,0,181.068,47,agv_22:T046 agv_26:T046
+577.0,211,task_available,processing_finished;task_available,30,3,0,3,5,244,0,120.757,25,agv_01:T046 agv_12:T046 agv_14:T057
+579.5,212,tick,order_received,30,3,0,3,5,236,2,12.644,0,agv_12:T056>~P024 agv_16:T056>~P024 agv_22:T057>T056>~P024
+580.0,213,tick,robot_available;task_completed,30,2,0,2,2,117,1,173.705,45,agv_16:T046 agv_22:T056>~P024
+581.5,214,tick,retry,30,2,0,2,2,115,1,13.952,2,agv_12:T046 agv_22:T056>~P024
+583.5,215,task_available,processing_finished;task_available,30,3,0,3,4,235,2,110.771,24,agv_06:T046 agv_12:T056>~P024 agv_13:T058
+584.0,216,planning_tick,availability_shift,30,2,0,2,2,122,1,13.567,2,agv_21:T046 agv_26:T056>~P024
+589.0,217,tick,periodic,30,2,0,2,2,125,1,194.512,45,agv_14:T056>~P024 agv_21:T046
+589.85,218,robot_available,robot_available;task_completed,30,3,1,2,3,185,2,98.487,24,agv_14:~P020>T046 agv_26:T056>~P024
+590.5,219,tick,retry,30,3,1,2,3,184,1,10.14,0,agv_07:T056>~P024 agv_14:~P020 agv_26:T046
+593.5,220,tick,order_received,30,3,1,2,3,245,2,169.956,41,agv_06:~P020 agv_24:T046 agv_26:T056>~P024
+598.5,221,tick,periodic,30,3,1,2,3,243,2,174.681,48,agv_06:~P020 agv_14:T056>~P024 agv_24:T046
+599.75,222,task_available,processing_finished;task_available,30,3,0,2,3,187,1,95.588,23,agv_06:T059 agv_14:T046 agv_26:T046
+600.25,223,tick,availability_shift;task_available,30,3,0,2,3,234,1,17.475,2,agv_06:T046 agv_07:T056>~P024 agv_26:T060>~P025
+605.25,224,tick,periodic,30,3,0,2,3,245,1,182.703,48,agv_06:T046 agv_26:T060>~P025
+609.85,225,robot_available,robot_available;task_completed,30,3,0,2,3,250,1,172.805,48,agv_14:T060>~P025 agv_26:T060>~P025 agv_28:T046
+615.0,226,tick,periodic,30,3,0,2,3,249,1,168.639,48,agv_14:T056>~P024 agv_26:T056>~P024 agv_28:T046
+618.8,227,robot_available,robot_available;task_completed,30,4,1,3,8,351,2,76.029,15,agv_19:T056>~P024 agv_25:~P017 agv_26:T056>~P024 agv_30:T046
+624.0,228,tick,periodic,30,4,1,3,8,343,2,185.049,44,agv_15:T046 agv_19:T056>~P024 agv_25:~P017 agv_26:T056>~P024
+626.1,229,robot_available,robot_available;task_completed,30,4,1,3,7,299,2,47.64,9,agv_14:T060>~P025 agv_19:T046 agv_21:T046 agv_25:~P017
+626.75,230,task_available,processing_finished;task_available,30,3,0,3,5,183,2,112.057,24,agv_14:T056>~P024 agv_21:T061 agv_26:T046
+627.25,231,tick,availability_shift;task_available,30,3,0,3,6,215,1,12.713,0,agv_16:T046 agv_21:T062>~P026 agv_26:T056>~P024
+630.75,232,robot_available,robot_available;task_completed,30,4,1,4,9,383,2,149.651,44,agv_02:T062>~P026 agv_10:~P012 agv_16:T062>~P026 agv_18:T056>~P024
+631.25,233,tick,robot_available;task_completed,30,4,1,4,9,337,2,76.509,12,agv_02:~P012 agv_03:T062>~P026 agv_04:T046 agv_16:T056>~P024
+632.1,234,robot_available,robot_available,30,4,1,4,9,362,2,35.414,4,agv_03:T056>~P024 agv_04:T046 agv_11:T056>~P024 agv_16:~P012
+632.75,235,tick,robot_available,30,4,1,4,9,323,1,26.809,2,agv_02:T056>~P024 agv_11:T046 agv_16:~P012 agv_24:T056>~P024
+633.8,236,robot_available,robot_available;task_completed,30,5,2,5,15,441,2,77.669,14,agv_02:T062>~P026 agv_03:T046 agv_04:T046 agv_19:~P014 agv_24:~P012
+636.5,237,task_available,processing_finished;task_available,30,5,1,4,14,461,2,116.219,34,agv_02:T056>~P024 agv_03:~P014 agv_06:T056>~P024 agv_09:T056>~P024 agv_16:T046>T062
+637.0,238,tick,processing_finished;task_available,30,6,1,5,20,572,3,50.203,6,agv_06:T046 agv_18:T046 agv_19:T046 agv_23:T046>T064 agv_24:T063 agv_26:~P014
+637.5,239,tick,availability_shift,30,5,1,5,15,390,2,42.977,7,agv_04:T046 agv_06:T064 agv_18:~P014 agv_19:T062>~P026 agv_26:T046
+638.0,240,planning_tick,availability_shift,30,4,1,5,12,316,2,94.549,22,agv_02:T046 agv_04:T056>~P024 agv_18:~P014 agv_22:T062>~P026
+643.0,241,tick,periodic,30,4,1,4,8,392,1,168.785,43,agv_04:T056>~P024 agv_11:T056>~P024 agv_18:~P014 agv_19:T056>~P024
+645.75,242,task_available,processing_finished;task_available,30,4,0,4,11,316,0,20.005,1,agv_04:T062>~P026 agv_11:T046 agv_18:T046 agv_19:T065
+648.5,243,tick,retry,30,4,0,5,13,390,1,173.033,43,agv_04:T056>~P024 agv_18:T065 agv_19:T056>~P024 agv_26:T065>T046
+653.5,244,tick,periodic,30,4,0,5,13,408,2,183.161,44,agv_04:T065 agv_09:T056>~P024 agv_19:T056>~P024 agv_26:T062>~P026
+654.0,245,tick,task_available,30,3,0,3,5,247,0,70.069,11,agv_03:T046 agv_07:T046 agv_19:T066>~P027
+657.95,246,robot_available,robot_available;task_completed,30,3,0,4,6,242,1,125.169,30,agv_11:T046 agv_15:T066>~P027 agv_21:T046
+661.75,247,task_available,processing_finished;task_available,30,4,0,4,7,389,3,97.912,17,agv_05:T056>~P024 agv_14:T046 agv_19:T066>~P027 agv_21:T067>~P017
+662.25,248,tick,availability_shift,30,3,0,4,6,226,1,142.528,35,agv_11:T046 agv_19:T046 agv_20:T066>~P027
+666.5,249,tick,retry,30,3,0,4,6,244,1,169.249,39,agv_12:T046 agv_19:T046 agv_20:T066>~P027
+668.5,250,tick,retry,30,3,0,3,5,230,0,9.634,0,agv_11:T046 agv_17:T046 agv_19:T066>~P027
+673.5,251,tick,periodic,30,3,0,3,5,251,1,190.767,39,agv_01:T056>~P024 agv_15:T066>~P027 agv_19:T056>~P024
+678.5,252,tick,periodic,30,3,0,3,5,259,1,198.078,45,agv_12:T056>~P024 agv_19:T056>~P024 agv_28:T066>~P027
+682.25,253,tick,retry,30,3,0,3,5,259,1,13.966,0,agv_12:T056>~P024 agv_19:T056>~P024 agv_24:T066>~P027
+686.05,254,robot_available,robot_available;task_completed,30,4,1,4,10,357,3,188.929,42,agv_01:T046 agv_15:T066>~P027 agv_19:~P023 agv_21:T056>~P024
+686.75,255,tick,robot_available;task_completed,30,4,1,3,8,338,3,35.999,8,agv_15:T066>~P027 agv_21:T056>~P024 agv_24:T046>~P023
+688.7,256,robot_available,robot_available;task_completed,30,4,1,3,7,333,2,33.85,5,agv_01:T056>~P024 agv_02:T056>~P024 agv_06:~P023 agv_15:T066>~P027
+690.25,257,task_available,processing_finished;task_available,30,5,1,4,9,445,2,214.785,48,agv_01:~P023 agv_06:T046 agv_19:T046 agv_20:T056>~P024 agv_26:T068
+693.2,258,robot_available,robot_available,30,5,1,4,10,426,2,55.793,10,agv_06:T056>~P024 agv_19:T066>~P027 agv_20:~P023>T068 agv_24:T066>~P027
+694.0,259,planning_tick,availability_shift,30,5,1,4,9,417,2,27.964,0,agv_09:T046 agv_19:T046 agv_20:T056>~P024 agv_24:T068>~P023
+695.0,260,planning_tick,availability_shift,30,4,1,3,7,319,2,189.636,42,agv_01:T046 agv_09:T056>~P024 agv_15:T066>~P027 agv_20:~P023
+698.25,261,tick,retry,30,4,1,3,7,356,2,34.453,6,agv_01:T046 agv_07:~P023 agv_15:T066>~P027 agv_19:T046
+702.0,262,task_available,processing_finished;task_available,30,4,0,4,9,362,2,210.58,43,agv_02:T069 agv_15:T066>~P027 agv_19:T069 agv_26:T056>~P024
+707.0,263,tick,periodic,30,4,0,3,8,361,2,213.168,48,agv_01:T046 agv_03:T046 agv_15:T066>~P027 agv_30:T056>~P024
+712.0,264,tick,periodic,30,4,0,4,9,366,2,188.745,48,agv_07:T069 agv_15:T066>~P027 agv_19:T069 agv_21:T056>~P024
+717.0,265,tick,periodic,30,4,0,3,7,361,2,188.484,48,agv_08:T069 agv_15:T066>~P027 agv_17:T069 agv_30:T056>~P024
+722.0,266,tick,periodic,30,4,0,3,7,360,2,190.292,48,agv_07:T069 agv_15:T066>~P027 agv_19:T069 agv_30:T056>~P024
+727.0,267,tick,periodic,30,4,0,4,9,361,2,173.992,48,agv_08:T069 agv_15:T066>~P027 agv_17:T069 agv_30:T056>~P024
+727.75,268,tick,retry,30,4,0,4,9,322,2,53.891,7,agv_08:T046 agv_15:T066>~P027 agv_17:T056>~P024 agv_27:T046
+728.25,269,tick,availability_shift,30,3,0,3,5,224,2,137.404,28,agv_08:T066>~P027 agv_14:T046 agv_20:T069
+728.75,270,tick,task_available,30,3,0,3,5,241,1,23.673,2,agv_08:T070>~P028 agv_18:T070>~P028 agv_20:T046
+729.8,271,robot_available,robot_available;task_completed,30,4,1,4,11,290,1,62.085,18,agv_08:~P022 agv_10:T066>~P027 agv_18:T046 agv_27:T066>~P027
+733.0,272,robot_available,robot_available;task_completed,30,4,1,4,11,385,1,112.997,28,agv_08:~P022 agv_16:T066>~P027 agv_18:T066>~P027 agv_23:T070>~P028
+736.5,273,tick,retry,30,4,1,4,11,411,2,61.374,16,agv_05:T066>~P027 agv_08:~P022 agv_18:T066>~P027 agv_20:T046
+737.75,274,task_available,processing_finished;task_available,30,4,0,5,12,324,1,105.275,27,agv_06:T070>~P028 agv_08:T071 agv_15:T071 agv_16:T071
+742.75,275,task_available,processing_finished;retry;task_available,30,5,0,5,16,490,2,148.43,46,agv_03:T071 agv_15:T071 agv_18:T071 agv_19:T072>T071 agv_20:T046
+745.75,276,robot_available,robot_available;task_completed,30,6,1,5,20,591,5,69.702,17,agv_07:T071 agv_08:T071 agv_09:~P017 agv_11:T072 agv_15:T072>T071>T066 agv_28:T046
+746.25,277,tick,availability_shift,30,5,1,5,15,440,2,35.911,2,agv_05:T071 agv_08:T066>~P027 agv_12:T066>~P027 agv_15:T046 agv_19:~P017
+751.25,278,tick,periodic,30,5,1,5,15,460,2,158.12,48,agv_11:T070>~P028 agv_16:T070>~P028 agv_19:~P017 agv_23:T070>~P028 agv_28:T046
+751.75,279,tick,processing_finished;task_available,30,5,0,5,15,370,1,41.518,6,agv_08:T071 agv_11:T071 agv_16:T073 agv_18:T071>T073 agv_23:T046
+756.75,280,tick,periodic,30,5,0,5,14,448,2,173.19,48,agv_08:T071 agv_11:T071 agv_16:T073 agv_19:T070>~P028 agv_28:T046
+757.25,281,tick,availability_shift,30,4,0,4,9,269,0,122.903,27,agv_03:T073 agv_08:T073 agv_12:T066>~P027 agv_16:T046
+759.45,282,robot_available,robot_available;task_completed,30,4,0,4,7,251,1,19.152,3,agv_02:T073 agv_10:T071 agv_11:T066>~P027 agv_12:T046
+760.0,283,tick,task_available,30,4,0,4,6,306,1,38.758,6,agv_02:T074>~P029 agv_08:T074>~P029 agv_11:T046 agv_17:T066>~P027
+764.75,284,robot_available,robot_available;task_completed,30,4,0,5,10,371,3,181.823,48,agv_01:T066>~P027 agv_12:T074>~P029 agv_19:T046 agv_21:T073
+765.25,285,tick,availability_shift,30,2,0,3,3,130,0,57.788,14,agv_12:T046 agv_20:T046
+768.4,286,robot_available,robot_available;task_completed,30,2,0,3,3,136,1,13.058,2,agv_17:T046 agv_20:T074>~P029
+769.25,287,task_available,processing_finished;task_available,30,3,0,3,5,194,1,176.372,45,agv_04:T075 agv_18:T075 agv_20:T075
+770.0,288,planning_tick,availability_shift,30,2,0,3,3,127,0,61.366,13,agv_04:T074>~P029 agv_18:T046
+774.25,289,task_available,processing_finished;task_available,30,3,0,3,6,250,3,186.889,48,agv_04:T076 agv_14:T074>~P029 agv_21:T046
+775.0,290,planning_tick,availability_shift,30,2,0,3,3,140,1,46.702,8,agv_10:T046 agv_18:T074>~P029
+780.0,291,tick,periodic,30,2,0,3,3,141,0,190.626,39,agv_02:T046 agv_18:T046
+780.75,292,tick,order_received,30,2,0,3,3,125,1,27.937,6,agv_02:T074>~P029 agv_10:T046
+783.0,293,tick,retry,30,2,0,3,3,126,0,4.665,0,agv_02:T046 agv_18:T046
+788.0,294,tick,periodic,30,2,0,3,3,137,0,166.853,39,agv_18:T074>~P029 agv_25:T074>~P029
+789.5,295,tick,retry,30,2,0,3,3,129,0,12.654,2,agv_09:T074>~P029 agv_18:T046
+794.5,296,tick,periodic,30,2,0,3,3,136,1,160.391,39,agv_18:T074>~P029 agv_28:T046
+799.5,297,tick,periodic,30,2,0,3,3,135,1,180.346,41,agv_18:T074>~P029 agv_28:T046
+804.5,298,tick,periodic,30,2,0,3,3,140,1,195.304,43,agv_10:T046 agv_18:T074>~P029
+807.25,299,tick,retry,30,2,0,3,3,131,1,10.11,2,agv_09:T074>~P029 agv_18:T046
+808.0,300,planning_tick,availability_shift,30,1,0,2,1,60,1,2.359,0,agv_10:T046
+811.75,301,tick,robot_available;task_completed,30,1,0,2,1,61,1,93.873,21,agv_10:T046
+815.5,302,task_available,processing_finished;task_available,30,2,0,2,2,138,1,136.835,26,agv_10:T077>~P022 agv_23:T046
+816.0,303,planning_tick,availability_shift,30,1,0,2,1,60,0,94.918,19,agv_16:T046
+817.8,304,robot_available,robot_available,30,1,0,2,1,58,0,8.879,1,agv_11:T046
+818.9,305,task_available,unresolved,30,2,0,2,2,121,2,96.864,23,agv_10:T046 agv_16:T037>~P019
+819.5,306,tick,availability_shift,30,1,0,2,1,60,0,2.832,0,agv_02:T046
+821.8,307,robot_available,robot_available;task_completed,30,1,0,2,1,60,0,102.884,20,agv_20:T046
+824.4,308,robot_available,robot_available,30,1,0,2,1,60,0,28.524,3,agv_12:T046
+829.5,309,tick,periodic,30,1,0,2,1,62,1,113.147,21,agv_28:T046
+830.25,310,tick,retry,30,1,0,2,1,61,1,1.282,0,agv_28:T046
+833.75,311,tick,retry,30,1,0,2,1,61,1,96.819,20,agv_28:T046
+838.75,312,tick,order_received,30,1,0,2,1,62,1,99.689,21,agv_19:T046
+840.5,313,tick,retry,30,1,0,2,1,61,1,14.163,2,agv_19:T046
+845.5,314,tick,periodic,30,1,0,2,1,61,1,117.447,22,agv_19:T046
+846.05,315,robot_available,robot_available;task_completed,30,1,0,2,1,62,0,7.336,2,agv_04:T046
+851.25,316,tick,periodic,30,1,0,2,1,62,1,106.762,23,agv_19:T046
+853.75,317,tick,retry,30,1,0,2,1,61,1,1.336,0,agv_19:T046
+856.5,318,tick,retry,30,1,0,2,1,61,1,114.262,23,agv_19:T046
+857.0,319,tick,retry,30,1,0,2,1,61,1,4.558,1,agv_19:T046
+862.0,320,tick,periodic,30,1,0,2,1,61,1,148.857,24,agv_19:T046
+863.25,321,tick,order_received,30,1,0,2,1,61,1,9.389,1,agv_19:T046
+868.25,322,tick,periodic,30,1,0,2,1,61,1,132.22,26,agv_19:T046
+873.25,323,tick,periodic,30,1,0,2,1,61,1,112.813,26,agv_19:T046
+877.3,324,robot_available,robot_available;task_completed,30,1,0,2,1,61,1,117.336,25,agv_19:T046
+882.5,325,tick,periodic,30,1,0,2,1,61,1,113.214,24,agv_19:T046
+887.5,326,tick,periodic,30,1,0,2,1,61,1,105.36,24,agv_19:T046
+890.55,327,robot_available,robot_available,30,1,0,2,1,61,1,11.839,1,agv_19:T046
+891.25,328,tick,retry,30,1,0,2,1,61,1,9.053,1,agv_19:T046
+893.25,329,tick,retry,30,1,0,2,1,61,1,80.504,21,agv_19:T046
+895.5,330,tick,robot_available;task_completed,30,2,1,2,2,123,2,92.167,25,agv_19:~P028>T046
+896.0,331,tick,robot_available,30,2,1,2,2,122,2,13.796,2,agv_19:~P028>T046
+901.0,332,tick,periodic,30,2,1,2,2,122,2,178.485,47,agv_19:~P028>T046
+901.5,333,tick,robot_available,30,2,1,2,2,122,2,13.659,2,agv_19:~P028>T046
+906.5,334,tick,periodic,30,2,1,2,2,122,2,191.37,47,agv_19:~P028>T046
+908.25,335,tick,retry,30,2,1,2,2,122,2,2.879,0,agv_19:~P028>T046
+911.25,336,task_available,processing_finished;task_available,30,2,0,2,2,122,2,209.823,44,agv_19:T078>T046
+911.75,337,tick,task_available,30,2,0,2,2,125,1,66.162,22,agv_19:T046 agv_20:T079>~P030
+916.75,338,tick,periodic,30,2,0,2,2,125,1,172.003,48,agv_19:T046 agv_22:T079>~P030
+921.75,339,tick,periodic,30,2,0,2,2,127,1,164.084,48,agv_19:T046 agv_22:T079>~P030
+926.7,340,robot_available,retry;robot_available,30,2,0,2,2,124,1,150.369,45,agv_30:T046
+927.25,341,tick,availability_shift,30,1,0,2,1,60,0,4.486,0,agv_20:T079>~P030
+928.25,342,tick,order_received,30,1,0,2,1,58,0,6.122,1,agv_02:T079>~P030
+933.25,343,tick,periodic,30,1,0,2,1,62,0,74.522,23,agv_20:T079>~P030
+938.1,344,robot_available,robot_available;task_completed,30,1,0,2,1,62,1,70.677,22,agv_21:T079>~P030
+939.0,345,planning_tick,availability_shift,30,0,0,1,0,0,0,1.397,0,
+941.0,346,planning_tick,robot_available,30,0,0,1,0,0,0,2.026,0,
+942.0,347,task_available,processing_finished;task_available,30,1,0,2,1,62,0,101.138,24,agv_23:T080
+942.5,348,tick,robot_available;task_completed,30,1,0,2,1,60,0,8.2,2,agv_19:T080
+947.5,349,tick,periodic,30,1,0,2,1,62,0,105.168,26,agv_19:T080
+952.25,350,task_available,processing_finished;task_available,30,2,0,2,2,124,2,195.222,48,agv_19:T081>T080
+953.0,351,planning_tick,availability_shift,30,1,0,2,1,62,0,11.139,2,agv_12:T080
+958.0,352,tick,periodic,30,1,0,2,1,62,0,118.609,25,agv_12:T080
+958.5,353,tick,robot_available,30,1,0,2,1,60,0,7.364,1,agv_11:T080
+963.5,354,tick,periodic,30,1,0,2,1,62,0,104.837,25,agv_23:T080
+965.05,355,robot_available,robot_available;task_completed,30,2,1,2,2,122,2,81.539,23,agv_10:~P022>T080
+968.75,356,tick,retry,30,2,1,2,2,122,2,97.551,23,agv_10:~P022>T080
+970.75,357,tick,retry,30,2,1,2,2,122,2,84.191,23,agv_10:~P022>T080
+971.25,358,tick,processing_finished;task_available,30,2,0,2,2,122,2,9.64,1,agv_10:T082>T080
+972.0,359,planning_tick,availability_shift,30,1,0,2,1,62,0,1.473,0,agv_23:T080
+976.5,360,tick,retry,30,1,0,2,1,62,0,114.51,24,agv_12:T080
+980.0,361,tick,retry,30,1,0,2,1,62,0,6.667,1,agv_12:T080
+985.0,362,tick,periodic,30,1,0,2,1,62,0,104.706,25,agv_12:T080
+990.0,363,tick,periodic,30,1,0,2,1,62,0,124.228,25,agv_12:T080
+993.5,364,tick,retry,30,1,0,2,1,62,0,1.427,0,agv_12:T080
+998.5,365,tick,periodic,30,1,0,2,1,62,0,101.601,24,agv_12:T080
+999.75,366,tick,retry,30,1,0,2,1,60,1,2.679,0,agv_11:T080
+1001.0,367,planning_tick,availability_shift,30,0,0,1,0,0,0,2.475,0,
+1003.0,368,planning_tick,robot_available;task_completed,30,0,0,1,0,0,0,1.371,0,
+1006.0,369,planning_tick,order_received,30,0,0,1,0,0,0,0.259,0,
+1011.0,370,planning_tick,periodic,30,0,0,1,0,0,0,0.243,0,
+1016.0,371,planning_tick,periodic,30,0,0,1,0,0,0,0.257,0,
+1021.0,372,planning_tick,periodic,30,0,0,1,0,0,0,0.242,0,
+1024.0,373,planning_tick,unresolved,29,0,0,1,0,0,0,0.27,0,
+1029.0,374,planning_tick,periodic,29,0,0,1,0,0,0,1.852,0,
+1031.0,375,planning_tick,retry;robot_available;task_completed,29,0,0,1,0,0,0,0.247,0,
+1034.5,376,task_available,processing_finished;task_available,29,1,0,2,1,60,1,102.73,26,agv_10:T083
+1035.0,377,planning_tick,availability_shift,29,0,0,1,0,0,0,0.239,0,
+1040.0,378,planning_tick,periodic,29,0,0,1,0,0,0,0.255,0,
+1045.0,379,planning_tick,periodic,29,0,0,1,0,0,0,1.805,0,
+1049.0,380,planning_tick,retry,29,0,0,1,0,0,0,0.251,0,
+1051.0,381,planning_tick,retry,29,0,0,1,0,0,0,0.276,0,
+1056.0,382,planning_tick,periodic,29,0,0,1,0,0,0,0.252,0,
+1061.0,383,planning_tick,periodic,29,0,0,1,0,0,0,0.257,0,
+1066.0,384,planning_tick,periodic,29,0,0,1,0,0,0,0.27,0,
+1071.0,385,planning_tick,periodic,29,0,0,1,0,0,0,0.285,0,
+1074.0,386,planning_tick,robot_available,29,0,0,1,0,0,0,0.265,0,
+1079.0,387,planning_tick,periodic,29,0,0,1,0,0,0,0.258,0,
+1082.0,388,planning_tick,retry,29,0,0,1,0,0,0,0.255,0,
+1087.0,389,planning_tick,periodic,29,0,0,1,0,0,0,0.262,0,
+1092.0,390,planning_tick,periodic,29,0,0,1,0,0,0,0.258,0,
+1097.0,391,planning_tick,periodic,29,0,0,1,0,0,0,0.267,0,
+1102.0,392,planning_tick,periodic,29,0,0,1,0,0,0,0.29,0,
+1107.0,393,planning_tick,periodic,29,0,0,1,0,0,0,1.269,0,
+1112.0,394,planning_tick,retry;robot_available;task_completed,29,1,1,2,1,60,1,86.22,23,agv_21:~P030
+1117.0,395,planning_tick,periodic,29,1,1,2,1,59,1,89.342,24,agv_21:~P030
+1121.25,396,task_available,processing_finished;task_available,29,1,0,2,1,59,1,95.065,26,agv_21:T084
+1121.75,397,tick,task_available,29,1,0,2,1,60,0,75.219,25,agv_19:T085>~P031
+1126.75,398,tick,periodic,29,1,0,2,1,60,0,75.859,25,agv_19:T085>~P031
+1130.0,399,tick,order_received,29,1,0,2,1,60,0,4.655,0,agv_19:T085>~P031
+1134.3,400,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,71.734,25,agv_10:T085>~P031
+1135.85,401,robot_available,robot_available;task_completed,29,2,1,3,3,167,1,82.836,22,agv_01:~P027 agv_19:T085>~P031
+1141.0,402,tick,periodic,29,2,1,3,3,170,1,148.14,42,agv_01:~P027 agv_19:T085>~P031
+1141.75,403,tick,retry,29,2,1,3,3,167,1,7.545,0,agv_02:T085>~P031 agv_20:~P027
+1143.75,404,task_available,processing_finished;task_available,29,2,0,3,3,163,1,14.093,1,agv_01:T086 agv_03:T085>~P031
+1144.25,405,tick,availability_shift;robot_available;task_available;task_completed,29,2,0,3,4,161,0,10.392,1,agv_11:T085>~P031 agv_19:T085>~P031
+1149.25,406,tick,periodic,29,2,0,3,4,170,1,77.225,21,agv_13:T087>~P032 agv_20:T085>~P031
+1150.0,407,planning_tick,availability_shift,29,1,0,2,1,58,0,54.286,13,agv_22:T087>~P032
+1151.25,408,tick,order_received,29,1,0,2,1,56,0,55.717,13,agv_24:T087>~P032
+1152.45,409,robot_available,robot_available;task_completed,29,1,0,2,1,56,0,9.762,1,agv_21:T087>~P032
+1153.0,410,tick,robot_available;task_completed,29,2,1,3,3,119,1,101.852,23,agv_06:T087>~P032 agv_24:~P019
+1158.0,411,tick,periodic,29,2,1,3,3,123,1,147.922,44,agv_06:T087>~P032 agv_24:~P019
+1158.5,412,tick,processing_finished;task_available,29,3,1,4,7,238,1,101.25,24,agv_04:~P019 agv_05:T087>~P032 agv_23:T087>~P032
+1163.5,413,tick,periodic,29,3,1,4,7,241,1,175.238,48,agv_04:T088 agv_12:~P019 agv_13:T088
+1164.5,414,task_available,processing_finished;task_available,29,3,0,4,6,230,1,99.341,21,agv_04:T087>~P032 agv_12:T087>~P032 agv_21:T088
+1165.0,415,planning_tick,availability_shift,29,2,0,3,3,157,1,5.886,0,agv_16:T089 agv_24:T087>~P032
+1165.5,416,tick,task_available,29,2,0,3,3,157,0,6.873,0,agv_22:T087>~P032 agv_24:T090>~P033
+1170.5,417,tick,periodic,29,2,0,3,3,175,0,80.9,20,agv_05:T087>~P032 agv_22:T087>~P032
+1175.5,418,tick,periodic,29,2,0,3,3,175,0,75.171,20,agv_05:T087>~P032 agv_24:T087>~P032
+1176.5,419,tick,order_received,29,2,0,3,3,166,0,49.995,13,agv_05:T090>~P033 agv_22:T090>~P033
+1181.5,420,tick,periodic,29,2,0,3,3,177,0,84.659,20,agv_22:T090>~P033 agv_24:T090>~P033
+1182.15,421,robot_available,robot_available;task_completed,29,3,1,4,8,188,1,64.023,22,agv_09:T087>~P032 agv_18:T087>~P032 agv_23:~P029
+1182.75,422,tick,robot_available,29,3,1,4,8,181,2,16.313,2,agv_13:T090>~P033 agv_16:T087 agv_23:~P029
+1187.75,423,tick,periodic,29,3,1,4,8,247,1,133.157,42,agv_09:T087>~P032 agv_22:T087>~P032 agv_23:~P029
+1192.75,424,tick,periodic,29,3,1,4,8,249,1,134.048,42,agv_09:T087>~P032 agv_18:T087>~P032 agv_23:~P029
+1194.0,425,task_available,processing_finished;task_available,29,3,0,4,8,234,0,14.137,1,agv_07:T087>~P032 agv_22:T087>~P032 agv_23:T090>~P033
+1199.0,426,tick,periodic,29,3,0,4,8,244,0,129.148,43,agv_18:T087>~P032 agv_22:T087>~P032 agv_23:T090>~P033
+1203.45,427,robot_available,robot_available,29,3,0,4,8,246,0,131.427,43,agv_18:T090>~P033 agv_22:T090>~P033 agv_23:T090>~P033
+1208.5,428,tick,order_received,29,3,0,4,6,247,0,140.223,43,agv_09:T087>~P032 agv_18:T087>~P032 agv_23:T090>~P033
+1209.0,429,tick,robot_available;task_completed,29,3,0,4,6,215,1,20.409,2,agv_08:T090>~P033 agv_15:T090>~P033 agv_26:T087>~P032
+1211.85,430,robot_available,robot_available;task_completed,29,4,1,5,14,338,1,55.616,11,agv_09:T087>~P032 agv_12:T087>~P032 agv_14:~P025 agv_29:T090>~P033
+1217.0,431,tick,periodic,29,4,1,6,13,383,2,147.259,46,agv_09:T087>~P032 agv_14:~P025 agv_17:T090 agv_23:T087>~P032
+1221.75,432,task_available,processing_finished;task_available,29,4,0,5,15,398,1,155.501,47,agv_09:T087>~P032 agv_14:T087>~P032 agv_19:T087>~P032 agv_23:T090>T092
+1222.5,433,tick,retry,29,4,0,6,15,323,1,14.271,0,agv_01:T087 agv_09:T090>~P033 agv_19:T091 agv_23:T092
+1227.5,434,tick,periodic,29,4,0,5,15,398,1,172.111,47,agv_09:T087>~P032 agv_12:T087>~P032 agv_14:T092 agv_23:T090>~P033
+1228.0,435,tick,task_available,29,4,0,6,14,392,1,18.694,0,agv_09:T090>~P033 agv_14:T087 agv_15:T090>~P033 agv_23:T093>~P034
+1233.0,436,tick,periodic,29,4,0,6,14,429,2,122.547,30,agv_09:T087>~P032 agv_15:T087>~P032 agv_17:T090 agv_21:T093
+1238.0,437,tick,periodic,29,4,0,5,12,414,2,109.256,30,agv_08:T091 agv_09:T091 agv_17:T090 agv_22:T087>~P032
+1238.5,438,tick,availability_shift;task_available,29,4,0,6,11,405,2,21.394,0,agv_13:T093>~P034 agv_17:T090 agv_21:T087 agv_22:T094>~P035
+1243.5,439,tick,periodic,29,4,0,6,12,424,1,91.698,20,agv_05:T087>~P032 agv_17:T090 agv_22:T087>~P032 agv_25:T094
+1248.5,440,tick,periodic,29,4,0,6,11,414,2,93.615,20,agv_17:T090 agv_21:T087 agv_22:T094>~P035 agv_25:T094
+1253.5,441,tick,periodic,29,4,0,6,11,413,2,89.283,20,agv_17:T090 agv_21:T087 agv_22:T094>~P035 agv_25:T094
+1258.5,442,tick,periodic,29,4,0,6,11,420,3,92.801,20,agv_17:T090 agv_18:T093>~P034 agv_21:T087>~P032 agv_22:T094>~P035
+1259.0,443,planning_tick,availability_shift,29,3,0,4,5,249,1,57.101,12,agv_19:T094>~P035 agv_21:T087 agv_22:T090>~P033
+1259.75,444,tick,retry,29,3,0,4,5,207,0,10.049,0,agv_02:T094>~P035 agv_19:T090>~P033 agv_22:T087>~P032
+1264.75,445,tick,periodic,29,3,0,4,5,295,1,85.768,20,agv_15:T087>~P032 agv_21:T090>~P033 agv_22:T087>~P032
+1265.25,446,tick,robot_available;task_completed,29,3,0,4,5,230,0,14.768,1,agv_06:T087>~P032 agv_14:T087>~P032 agv_22:T090>~P033
+1270.25,447,tick,periodic,29,3,0,4,5,285,1,81.732,21,agv_14:T094>~P035 agv_17:T090>~P033 agv_22:T094>~P035
+1270.75,448,task_available,processing_finished;task_available,29,4,0,5,8,346,2,58.875,11,agv_12:T095 agv_14:T095 agv_20:T094 agv_22:T090>~P033
+1271.25,449,tick,availability_shift,29,3,0,4,5,226,1,12.518,0,agv_14:T090>~P033 agv_19:T094>~P035 agv_24:T094>~P035
+1276.25,450,tick,periodic,29,3,0,4,5,289,1,82.208,20,agv_17:T090>~P033 agv_19:T094>~P035 agv_22:T094>~P035
+1281.25,451,tick,periodic,29,3,0,4,5,289,2,88.496,20,agv_15:T087>~P032 agv_17:T090>~P033 agv_19:T094>~P035
+1282.0,452,planning_tick,availability_shift,29,2,0,3,3,168,0,27.089,6,agv_15:T090>~P033 agv_27:T090>~P033
+1285.45,453,robot_available,robot_available;task_completed,29,2,0,3,3,176,1,61.418,14,agv_18:T087 agv_22:T090>~P033
+1290.5,454,tick,periodic,29,2,0,3,3,175,1,75.906,20,agv_18:T087 agv_22:T090>~P033
+1291.25,455,task_available,processing_finished;task_available,29,3,0,4,5,182,1,110.193,22,agv_08:T090>~P033 agv_12:T090>~P033 agv_22:T087>~P032
+1291.75,456,tick,robot_available;task_completed,29,2,0,3,3,150,0,48.998,14,agv_01:T096 agv_24:T096
+1295.5,457,task_available,processing_finished;task_available,29,3,0,5,9,268,0,196.943,48,agv_01:T090>~P033 agv_03:T090>~P033 agv_12:T090>~P033
+1300.5,458,tick,periodic,29,3,0,5,9,294,1,176.932,48,agv_01:T090>~P033 agv_12:T090>~P033 agv_16:T097>~P027
+1305.5,459,tick,periodic,29,3,0,5,9,270,0,184.631,48,agv_01:T090>~P033 agv_11:T090>~P033 agv_12:T090>~P033
+1310.0,460,tick,order_received,29,3,0,5,9,272,0,176.161,48,agv_01:T090>~P033 agv_11:T090>~P033 agv_12:T090>~P033
+1315.0,461,tick,periodic,29,3,0,4,6,270,3,195.271,48,agv_01:T097>~P027 agv_09:T096 agv_22:T090>~P033
+1315.5,462,tick,availability_shift,29,1,0,2,1,60,0,25.208,5,agv_24:T090>~P033
+1320.15,463,robot_available,robot_available;task_completed,29,2,1,2,2,122,1,147.653,38,agv_20:T090>~P033 agv_24:~P031
+1325.25,464,tick,periodic,29,2,1,2,2,122,2,155.55,38,agv_20:~P031 agv_24:T090>~P033
+1326.0,465,planning_tick,availability_shift,29,1,1,2,1,59,1,2.433,0,agv_20:~P031
+1330.0,466,task_available,processing_finished;robot_available;task_available;task_completed,29,1,0,2,1,59,1,79.104,20,agv_20:T098
+1330.5,467,tick,availability_shift;task_available,29,1,0,2,1,60,0,64.277,18,agv_16:T099>~P036
+1334.0,468,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,6.38,1,agv_14:T099>~P036
+1335.75,469,task_available,processing_finished;task_available,29,2,0,3,3,149,0,159.727,39,agv_13:T099>~P036 agv_14:T100
+1339.0,470,planning_tick,availability_shift,29,2,0,3,3,148,1,16.248,2,agv_13:T099>~P036 agv_16:T100
+1340.0,471,planning_tick,availability_shift,29,1,0,2,1,58,0,63.605,17,agv_05:T099>~P036
+1345.0,472,tick,periodic,29,1,0,2,1,60,0,73.385,18,agv_13:T099>~P036
+1348.0,473,tick,order_received,29,1,0,2,1,60,0,3.555,0,agv_13:T099>~P036
+1350.1,474,robot_available,robot_available,29,1,0,2,1,58,0,65.11,18,agv_05:T099>~P036
+1355.25,475,tick,periodic,29,1,0,2,1,60,0,69.721,18,agv_13:T099>~P036
+1360.25,476,tick,periodic,29,1,0,2,1,60,0,70.134,18,agv_13:T099>~P036
+1361.75,477,robot_available,robot_available;task_completed,29,2,1,3,4,156,1,83.856,20,agv_15:~P026 agv_26:T099>~P036
+1364.65,478,robot_available,robot_available;task_completed,29,3,2,4,8,256,2,173.481,40,agv_10:T099>~P036 agv_21:~P024 agv_26:~P026
+1366.75,479,tick,order_received,29,3,2,4,8,259,2,104.146,26,agv_13:T099>~P036 agv_21:~P024 agv_26:~P026
+1370.55,480,robot_available,robot_available;task_completed,29,4,3,6,13,366,3,129.342,38,agv_02:T099>~P036 agv_03:~P024 agv_15:~P027 agv_20:~P026
+1371.5,481,task_available,processing_finished;task_available,29,4,2,5,13,354,3,121.323,26,agv_01:T099>~P036 agv_03:~P024 agv_15:~P027 agv_20:T101
+1376.5,482,task_available,processing_finished;task_available,29,4,0,5,11,373,2,159.297,48,agv_03:T102 agv_10:T099>~P036 agv_15:T102 agv_20:T101
+1377.0,483,tick,robot_available;task_completed,29,4,1,5,12,329,3,153.051,35,agv_03:T103 agv_15:~P032 agv_17:T102 agv_20:T101
+1377.5,484,tick,availability_shift;task_available,29,4,1,5,10,357,3,41.62,7,agv_02:T104>~P037 agv_03:~P032 agv_15:T104>~P037 agv_26:T101>T104
+1378.0,485,tick,retry;task_available,29,4,1,5,9,345,2,17.881,0,agv_12:T105>~P038 agv_15:~P032 agv_19:T104 agv_22:T105>~P038
+1378.95,486,robot_available,robot_available;task_completed,29,4,1,5,9,322,2,23.888,2,agv_01:T103 agv_11:T105>~P038 agv_15:~P032 agv_22:T104>~P037
+1379.5,487,tick,availability_shift,29,3,1,4,6,262,1,42.925,6,agv_12:T104>~P037 agv_20:T104>~P037 agv_22:~P032
+1380.4,488,robot_available,robot_available;task_completed,29,3,1,4,6,244,1,18.905,2,agv_09:T105>~P038 agv_11:T104>~P037 agv_22:~P032
+1384.5,489,task_available,processing_finished;task_available,29,3,0,4,5,287,1,156.808,41,agv_07:T106 agv_09:T106 agv_22:T106
+1385.0,490,tick,processing_finished;task_available,29,4,0,5,8,338,1,37.782,6,agv_05:T104>~P037 agv_09:T104>~P037 agv_13:T107 agv_22:T108>~P039
+1389.0,491,planning_tick,availability_shift,29,4,0,5,8,360,3,88.684,19,agv_05:T104>~P037 agv_11:T104>~P037 agv_13:T107 agv_20:T107>T104>T108
+1390.0,492,planning_tick,availability_shift,29,3,0,4,6,236,0,10.272,0,agv_06:T104>~P037 agv_11:T108>~P039 agv_13:T105>~P038
+1395.0,493,tick,periodic,29,3,0,4,6,268,1,78.256,18,agv_05:T105>~P038 agv_13:T105>~P038 agv_24:T108>~P039
+1400.0,494,tick,periodic,29,3,0,4,6,269,1,81.27,18,agv_05:T105>~P038 agv_13:T105>~P038 agv_24:T108>~P039
+1401.75,495,tick,retry,29,3,0,4,6,227,1,10.01,0,agv_05:T104>~P037 agv_13:T108>~P039 agv_14:T105>~P038
+1406.75,496,tick,periodic,29,3,0,4,6,271,1,78.862,18,agv_05:T105>~P038 agv_13:T105>~P038 agv_24:T108>~P039
+1411.75,497,tick,periodic,29,3,0,4,6,267,1,85.182,18,agv_05:T105>~P038 agv_13:T105>~P038 agv_24:T108>~P039
+1416.75,498,tick,periodic,29,3,0,4,6,260,1,80.321,18,agv_05:T104>~P037 agv_13:T104>~P037 agv_24:T108>~P039
+1421.55,499,robot_available,robot_available;task_completed,29,4,1,4,7,312,1,115.141,28,agv_05:T108>~P039 agv_12:~P035 agv_13:T108>~P039 agv_21:T105>~P038
+1423.7,500,robot_available,robot_available;task_completed,29,4,1,3,5,286,2,24.52,3,agv_01:T105>~P038 agv_13:T104>~P037 agv_21:~P035 agv_24:T108>~P039
+1426.8,501,robot_available,robot_available,29,4,1,4,6,361,3,113.359,28,agv_01:T105>~P038 agv_17:T108>~P039 agv_19:~P035 agv_24:T104>~P037
+1427.5,502,task_available,processing_finished;task_available,29,5,1,4,11,420,2,66.284,14,agv_01:T108>~P039 agv_03:T108>~P039 agv_12:T108>~P039 agv_19:~P035 agv_24:T104>~P037
+1428.7,503,robot_available,robot_available;task_completed,29,5,1,4,11,387,2,36.465,3,agv_01:~P035 agv_02:T109 agv_03:T105>~P038 agv_12:T104>~P037 agv_24:T108>~P039
+1429.25,504,tick,retry,29,5,1,4,11,376,3,27.384,0,agv_01:T109 agv_03:T104>~P037 agv_12:~P035 agv_19:T104>~P037 agv_24:T108>~P039
+1430.0,505,planning_tick,availability_shift,29,4,1,4,7,282,2,19.0,0,agv_04:T105>~P038 agv_12:~P035 agv_19:T108>~P039 agv_24:T104>~P037
+1431.5,506,task_available,processing_finished;task_available,29,4,0,4,8,295,2,104.654,30,agv_03:T108>~P039 agv_16:T108>~P039 agv_19:T110 agv_24:T104>~P037
+1432.0,507,tick,retry;task_available,29,4,0,4,7,312,1,20.717,0,agv_03:T105>~P038 agv_04:T108>~P039 agv_16:T104>~P037 agv_19:T111>~P040
+1434.0,508,planning_tick,availability_shift,29,4,0,4,7,346,3,23.343,0,agv_13:T105>~P038 agv_17:T111>~P040 agv_22:T108>~P039 agv_24:T104>~P037
+1439.0,509,tick,periodic,29,4,0,4,5,367,2,95.313,19,agv_09:T105>~P038 agv_14:T108>~P039 agv_25:T105>~P038 agv_26:T111>~P040
+1444.0,510,tick,periodic,29,4,0,4,5,368,2,94.191,20,agv_13:T105>~P038 agv_14:T108>~P039 agv_25:T105>~P038 agv_26:T111>~P040
+1448.75,511,tick,retry,29,4,0,4,5,353,2,93.587,20,agv_02:T111>~P040 agv_09:T111>~P040 agv_16:T108>T104>~P037
+1453.75,512,tick,periodic,29,4,0,4,5,341,1,103.565,21,agv_02:T111>~P040 agv_09:T111>~P040 agv_24:T104>~P037 agv_29:T111>~P040
+1454.6,513,robot_available,robot_available;task_completed,29,4,0,4,5,258,0,21.79,2,agv_02:T105>~P038 agv_09:T108>~P039 agv_20:T108>~P039 agv_29:T104>~P037
+1459.75,514,tick,periodic,29,4,0,4,5,352,3,104.508,23,agv_09:T105>~P038 agv_13:T111>~P040 agv_16:T108>T104>~P037
+1460.25,515,tick,availability_shift,29,3,0,3,3,233,1,12.992,0,agv_05:T105>~P038 agv_09:T104>~P037 agv_20:T108>~P039
+1464.75,516,robot_available,robot_available;task_completed,29,3,0,3,3,268,2,98.275,22,agv_10:T104>~P037 agv_19:T105>~P038 agv_20:T108>~P039
+1469.75,517,tick,periodic,29,3,0,3,3,267,3,93.711,22,agv_10:T104>~P037 agv_19:T105>~P038 agv_20:T108>~P039
+1470.25,518,tick,availability_shift,29,2,0,2,2,131,1,34.377,8,agv_05:T104>~P037 agv_20:T108>~P039
+1470.75,519,tick,processing_finished;task_available,29,3,0,3,4,243,0,109.973,23,agv_06:T108>~P039 agv_08:T108>~P039 agv_21:T108>~P039
+1474.7,520,robot_available,robot_available;task_completed,29,3,0,3,4,237,1,83.813,22,agv_21:T112 agv_26:T112 agv_30:T104>~P037
+1479.75,521,tick,periodic,29,3,0,3,4,241,1,179.431,44,agv_05:T108>~P039 agv_10:T104>~P037 agv_26:T108>~P039
+1480.5,522,task_available,processing_finished;task_available,29,4,0,4,7,274,1,55.648,11,agv_06:T108>~P039 agv_12:T108>~P039 agv_13:T113 agv_26:T104>~P037
+1485.5,523,tick,periodic,29,4,0,4,7,340,2,200.927,48,agv_06:T108>~P039 agv_12:T108>~P039 agv_13:T104>~P037 agv_26:T113
+1486.0,524,planning_tick,availability_shift,29,3,0,3,4,182,0,66.206,11,agv_07:T108>~P039 agv_12:T104>~P037 agv_21:T108>~P039
+1488.25,525,tick,retry,29,3,0,3,4,173,1,14.1,2,agv_06:T104>~P037 agv_08:T108>~P039 agv_11:T104>~P037
+1489.0,526,planning_tick,availability_shift,29,2,0,2,2,115,0,4.878,0,agv_05:T104>~P037 agv_06:T112
+1493.9,527,robot_available,robot_available;task_completed,29,2,0,2,2,123,0,199.198,42,agv_05:T104>~P037 agv_11:T104>~P037
+1494.5,528,tick,order_received,29,2,0,2,2,116,0,4.656,0,agv_05:T112 agv_06:T112
+1497.75,529,task_available,processing_finished;task_available,29,3,0,3,6,255,0,112.955,21,agv_09:T104>~P037 agv_12:T104>~P037 agv_21:T114>~P032
+1502.75,530,tick,retry,29,3,0,3,6,255,0,228.072,48,agv_09:T104>~P037 agv_11:T104>~P037 agv_21:T114>~P032
+1507.75,531,tick,periodic,29,3,0,3,6,255,0,239.687,48,agv_04:T114>~P032 agv_09:T114>~P032 agv_15:T114>~P032
+1512.75,532,tick,periodic,29,3,0,3,6,248,2,228.993,48,agv_09:T104>~P037 agv_18:T112 agv_22:T114>~P032
+1513.25,533,tick,availability_shift,29,2,0,2,2,119,0,61.055,10,agv_05:T104>~P037 agv_09:T112
+1518.25,534,tick,periodic,29,2,0,2,2,122,1,218.505,44,agv_07:T104>~P037 agv_22:T112
+1523.25,535,tick,periodic,29,2,0,2,2,121,2,206.09,42,agv_06:T104>~P037 agv_22:T112
+1524.0,536,planning_tick,availability_shift,29,1,0,2,1,60,1,2.677,0,agv_17:T112
+1527.0,537,tick,robot_available;task_completed,29,1,0,2,1,59,1,5.242,1,agv_17:T112
+1532.0,538,tick,periodic,29,1,0,2,1,60,0,127.844,21,agv_17:T112
+1532.75,539,task_available,processing_finished;task_available,29,2,0,2,2,119,1,108.353,21,agv_17:T115 agv_23:T112
+1533.25,540,tick,availability_shift,29,1,0,2,1,56,0,8.3,1,agv_21:T112
+1538.25,541,tick,periodic,29,1,0,2,1,60,1,115.425,21,agv_13:T112
+1543.25,542,tick,periodic,29,1,0,2,1,59,1,124.683,21,agv_13:T112
+1548.25,543,tick,periodic,29,1,0,2,1,59,1,138.525,22,agv_13:T112
+1552.3,544,task_available,retry;unresolved,29,2,0,2,2,121,2,235.952,45,agv_13:T112 agv_14:T046
+1557.5,545,tick,periodic,29,2,0,2,2,120,2,226.52,45,agv_13:T112 agv_14:T046
+1559.25,546,tick,order_received,29,2,0,2,2,120,2,12.804,2,agv_13:T112 agv_14:T046
+1560.6,547,robot_available,robot_available;task_completed,29,2,0,2,2,120,0,20.927,4,agv_01:T112
+1561.25,548,tick,retry,29,2,0,2,2,119,0,2.628,0,agv_05:T046 agv_12:T046
+1566.25,549,tick,periodic,29,2,0,2,2,120,2,246.889,47,agv_13:T046>T112
+1570.25,550,tick,retry,29,2,0,2,2,118,2,3.823,0,agv_13:T046>T112
+1573.5,551,tick,robot_available;task_completed,29,3,1,3,4,183,3,199.777,48,agv_06:T112 agv_13:~P040>T046
+1574.35,552,robot_available,robot_available,29,3,1,2,3,178,3,153.23,27,agv_13:~P040>T046>T112
+1576.9,553,robot_available,robot_available;task_completed,29,4,2,3,6,306,3,46.525,11,agv_06:T046 agv_12:~P032 agv_13:~P040 agv_22:T112
+1582.0,554,tick,periodic,29,4,2,3,6,306,3,199.882,48,agv_06:T046 agv_12:T112 agv_13:~P040 agv_22:~P032
+1582.75,555,task_available,processing_finished;task_available,29,4,1,3,6,251,2,128.593,28,agv_11:T112 agv_12:T046 agv_13:~P040 agv_22:T116
+1583.25,556,task_available,availability_shift;processing_finished;task_available,29,3,0,2,3,178,2,50.401,10,agv_11:T046 agv_12:T117 agv_13:T117>T046
+1583.75,557,tick,task_available,29,3,0,3,3,171,1,109.387,25,agv_11:T118>~P041 agv_13:T046 agv_21:T118>~P041
+1588.75,558,tick,periodic,29,3,0,3,3,241,1,198.29,48,agv_05:T118>~P041 agv_10:T046 agv_12:T118>~P041
+1593.75,559,tick,periodic,29,3,0,3,3,240,1,203.304,48,agv_05:T118>~P041 agv_10:T046 agv_12:T118>~P041
+1598.75,560,tick,periodic,29,3,0,3,3,239,1,202.961,48,agv_05:T118>~P041 agv_10:T046 agv_12:T118>~P041
+1599.25,561,tick,retry,29,3,0,3,4,180,1,120.147,24,agv_08:T118>~P041 agv_11:T112 agv_12:T046
+1604.25,562,tick,periodic,29,3,0,3,3,241,1,193.957,48,agv_05:T118>~P041 agv_12:T118>~P041 agv_19:T046
+1609.25,563,tick,periodic,29,3,0,3,3,240,1,200.703,48,agv_05:T118>~P041 agv_12:T118>~P041 agv_19:T046
+1613.5,564,tick,retry,29,3,0,3,3,239,2,220.445,48,agv_05:T118>~P041 agv_13:T112 agv_19:T046
+1614.3,565,robot_available,robot_available;task_completed,29,3,0,3,6,190,2,113.37,24,agv_05:T046 agv_13:T112 agv_19:T118>~P041
+1619.5,566,tick,periodic,29,3,0,3,5,244,2,206.882,48,agv_05:T118>~P041 agv_10:T046 agv_13:T112
+1624.5,567,tick,periodic,29,3,0,3,4,242,3,194.098,48,agv_05:T118>~P041 agv_13:T112 agv_19:T046
+1625.0,568,planning_tick,availability_shift,29,2,0,2,2,121,2,76.582,14,agv_13:T112 agv_18:T046
+1626.5,569,tick,retry,29,2,0,2,2,121,2,22.121,3,agv_18:T046 agv_20:T112
+1627.0,570,tick,robot_available;task_completed,29,2,0,2,2,120,0,11.228,2,agv_13:T112
+1627.75,571,tick,order_received,29,2,0,2,2,116,2,7.727,2,agv_20:T046>T112
+1631.5,572,tick,retry,29,2,0,2,2,120,0,219.281,45,agv_13:T112
+1632.5,573,task_available,processing_finished;task_available,29,3,0,3,4,184,2,92.075,26,agv_12:T112 agv_13:T119 agv_18:T046
+1633.0,574,planning_tick,availability_shift,29,2,0,2,2,115,1,19.489,3,agv_12:T046 agv_22:T112
+1638.0,575,tick,periodic,29,2,0,2,2,121,2,208.427,48,agv_18:T046 agv_22:T112
+1640.25,576,tick,robot_available;task_completed,29,2,0,2,2,119,2,15.005,3,agv_22:T046>T112
+1644.0,577,task_available,processing_finished;task_available,29,3,0,2,3,184,1,210.702,48,agv_18:T046 agv_22:T112
+1649.0,578,tick,periodic,29,3,0,2,3,182,1,210.761,48,agv_18:T046 agv_22:T112
+1654.0,579,tick,periodic,29,3,0,2,3,180,0,200.308,48,agv_22:T046
+1659.0,580,tick,periodic,29,3,0,2,3,183,1,193.738,48,agv_18:T046 agv_22:T112
+1662.2,581,robot_available,robot_available;task_completed,29,4,1,3,5,304,3,215.911,43,agv_10:~P036>T112 agv_13:T046 agv_22:T120
+1664.5,582,tick,retry,29,4,1,3,5,249,2,137.727,32,agv_10:~P036>T112 agv_21:T120 agv_22:T046
+1669.5,583,tick,periodic,29,4,1,3,5,292,3,192.41,48,agv_10:~P036>T112 agv_20:T046 agv_22:T120
+1672.0,584,task_available,processing_finished;task_available,29,4,0,3,5,251,2,107.566,22,agv_10:T121>T112 agv_12:T120 agv_22:T046
+1672.5,585,tick,availability_shift;task_available,29,4,0,4,6,351,1,96.629,23,agv_09:T122>~P042 agv_12:T122>~P042 agv_22:T122>~P042 agv_24:T120
+1673.4,586,robot_available,robot_available;task_completed,29,4,0,4,8,294,0,25.288,3,agv_09:T046 agv_12:T112 agv_17:T112 agv_22:T120
+1674.95,587,robot_available,robot_available,29,4,0,4,7,317,2,136.149,28,agv_08:T122>~P042 agv_09:T112 agv_10:T046 agv_17:T120
+1675.5,588,tick,robot_available;task_completed,29,5,1,6,14,426,1,49.69,9,agv_01:T046 agv_12:T046 agv_17:~P034 agv_18:T120 agv_22:T112
+1680.5,589,tick,periodic,29,5,1,7,17,512,3,203.04,48,agv_07:T046 agv_13:T120 agv_19:T122 agv_22:T046 agv_26:~P034
+1685.5,590,tick,periodic,29,5,1,7,17,514,4,196.965,48,agv_01:T046 agv_19:T122 agv_22:T120>T112 agv_26:~P034
+1686.0,591,planning_tick,availability_shift,29,4,1,5,12,399,1,131.295,26,agv_07:T046 agv_09:~P034 agv_12:T046 agv_18:T112
+1686.75,592,task_available,processing_finished;task_available,29,4,0,6,13,348,2,16.686,1,agv_11:T112 agv_18:T123 agv_19:T122 agv_23:T112
+1687.25,593,tick,availability_shift;task_available,29,4,0,5,8,294,2,12.163,0,agv_04:T112 agv_10:T046 agv_12:T122>~P042 agv_18:T124>~P043
+1692.25,594,tick,periodic,29,4,0,6,11,425,3,183.165,42,agv_10:T046 agv_12:T112 agv_18:T124>~P043 agv_19:T122
+1693.5,595,tick,order_received,29,4,0,5,9,380,2,49.342,10,agv_10:T046 agv_11:T112 agv_12:T122>~P042 agv_18:T124>~P043
+1698.5,596,tick,periodic,29,4,0,5,10,418,3,178.17,43,agv_09:T122>~P042 agv_10:T046 agv_12:T112 agv_18:T124>~P043
+1699.0,597,planning_tick,availability_shift,29,3,0,4,7,247,1,90.278,19,agv_07:T124>~P043 agv_10:T046 agv_21:T124>~P043
+1703.25,598,tick,robot_available;task_completed,29,3,0,4,4,236,2,181.4,48,agv_10:T046 agv_12:T112 agv_17:T124>~P043
+1708.25,599,tick,periodic,29,3,0,4,4,239,1,173.906,48,agv_10:T046 agv_12:T046 agv_17:T124>~P043
+1709.0,600,task_available,processing_finished;task_available,29,4,0,5,8,341,1,120.958,27,agv_09:T046 agv_10:T112 agv_12:T125
+1710.35,601,robot_available,robot_available,29,4,0,5,9,304,2,26.325,3,agv_10:T124>~P043 agv_19:T046 agv_21:T124>~P043 agv_24:T112
+1713.85,602,robot_available,robot_available,29,4,0,7,11,373,4,169.339,48,agv_05:T124 agv_10:T125 agv_19:T046 agv_24:T112
+1714.5,603,tick,availability_shift,29,3,0,4,5,241,2,121.289,25,agv_09:T046 agv_12:T112 agv_14:T124>~P043
+1715.0,604,planning_tick,availability_shift,29,2,0,3,4,124,0,4.071,0,agv_14:T046 agv_17:T046
+1719.25,605,tick,retry,29,2,0,3,4,180,2,155.272,37,agv_09:T046 agv_20:T124>~P043
+1724.25,606,tick,periodic,29,2,0,3,4,178,2,150.055,37,agv_09:T046 agv_20:T124>~P043
+1729.0,607,tick,retry,29,2,0,3,4,176,2,137.483,37,agv_09:T046 agv_20:T124>~P043
+1731.7,608,robot_available,robot_available,29,1,0,2,1,60,0,1.229,0,agv_21:T046
+1736.75,609,tick,periodic,29,1,0,2,1,60,0,75.008,18,agv_17:T046
+1737.85,610,robot_available,robot_available;task_completed,29,1,0,2,1,58,0,4.864,1,agv_18:T046
+1742.1,611,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,70.552,20,agv_18:T046
+1743.75,612,task_available,processing_finished;task_available,29,2,0,2,2,119,1,81.558,21,agv_13:T046 agv_18:T126
+1744.25,613,tick,availability_shift,29,1,0,2,1,56,0,3.456,0,agv_17:T046
+1744.8,614,robot_available,robot_available;task_completed,29,1,0,2,1,54,0,8.981,2,agv_22:T046
+1746.15,615,robot_available,robot_available,29,1,0,2,1,54,0,69.828,19,agv_21:T046
+1748.25,616,tick,order_received,29,1,0,2,1,58,0,1.153,0,agv_22:T046
+1750.0,617,planning_tick,availability_shift,29,1,0,2,1,58,0,9.223,2,agv_17:T046
+1755.0,618,tick,periodic,29,1,0,2,1,60,0,92.717,22,agv_21:T046
+1757.0,619,tick,retry,29,1,0,2,1,58,0,1.25,0,agv_16:T046
+1762.0,620,tick,periodic,29,1,0,2,1,60,0,95.013,22,agv_21:T046
+1765.75,621,tick,order_received,29,1,0,2,1,60,0,2.83,0,agv_21:T046
+1766.55,622,robot_available,robot_available;task_completed,29,2,1,2,2,119,1,216.031,41,agv_19:T046 agv_21:~P038
+1771.75,623,tick,periodic,29,2,1,2,2,120,2,172.721,41,agv_19:~P038>T046
+1776.75,624,tick,periodic,29,2,1,2,2,118,2,166.966,41,agv_19:~P038>T046
+1779.75,625,tick,retry,29,2,1,2,2,118,2,2.905,0,agv_19:~P038>T046
+1782.5,626,task_available,processing_finished;task_available,29,2,0,3,3,120,2,156.23,40,agv_19:T127>T046
+1783.0,627,tick,task_available,29,2,0,3,4,176,1,69.636,18,agv_22:T046 agv_26:T128>~P044
+1786.0,628,tick,retry,29,2,0,3,4,176,1,6.039,0,agv_22:T046 agv_26:T128>~P044
+1791.0,629,tick,periodic,29,2,0,3,4,176,1,167.741,37,agv_22:T046 agv_26:T128>~P044
+1791.75,630,tick,retry,29,2,0,3,4,145,1,4.93,0,agv_14:T128>~P044 agv_22:T046
+1796.75,631,tick,periodic,29,2,0,3,4,177,0,171.544,37,agv_17:T046 agv_26:T046
+1801.75,632,tick,periodic,29,2,0,3,3,174,1,165.524,37,agv_01:T046 agv_26:T128>~P044
+1802.25,633,tick,availability_shift,29,1,0,2,1,58,0,2.079,0,agv_03:T046
+1803.0,634,tick,retry,29,1,0,2,1,56,0,2.966,0,agv_11:T046
+1806.15,635,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,83.3,19,agv_18:T046
+1807.85,636,robot_available,robot_available;task_completed,29,1,0,2,1,58,0,14.402,4,agv_19:T046
+1811.55,637,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,93.675,20,agv_19:T046
+1816.75,638,tick,periodic,29,1,0,2,1,60,0,92.876,23,agv_19:T046
+1817.75,639,task_available,processing_finished;task_available,29,2,0,2,2,119,1,105.486,24,agv_17:T046 agv_19:T129
+1818.25,640,tick,availability_shift,29,1,0,2,1,56,1,1.18,0,agv_09:T046
+1823.25,641,tick,periodic,29,1,0,2,1,59,1,107.501,23,agv_09:T046
+1828.25,642,tick,periodic,29,1,0,2,1,59,1,121.481,23,agv_09:T046
+1830.0,643,tick,retry,29,1,0,2,1,59,1,9.61,1,agv_09:T046
+1834.5,644,tick,retry,29,1,0,2,1,59,1,103.969,23,agv_09:T046
+1835.5,645,tick,robot_available;task_completed,29,2,1,2,2,119,2,115.699,23,agv_09:~P042>T046
+1840.3,646,robot_available,robot_available;task_completed,29,3,2,4,7,242,2,208.514,48,agv_09:T046 agv_14:~P039 agv_22:~P042
+1843.25,647,task_available,processing_finished;task_available,29,3,1,4,7,245,2,112.862,20,agv_03:T046 agv_09:T130 agv_14:~P039
+1844.0,648,planning_tick,availability_shift,29,2,1,3,3,127,1,3.927,0,agv_03:~P039 agv_21:T046
+1849.0,649,tick,periodic,29,2,1,3,3,128,2,184.99,43,agv_08:~P039>T046
+1852.25,650,task_available,processing_finished;task_available,29,2,0,3,3,128,2,8.538,1,agv_08:T131>T046
+1853.0,651,planning_tick,availability_shift,29,1,0,2,1,60,0,2.233,0,agv_21:T046
+1857.2,652,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,93.523,22,agv_19:T046
+1862.2,653,robot_available,robot_available,29,1,0,2,1,60,0,89.357,22,agv_19:T046
+1863.0,654,planning_tick,availability_shift,29,1,0,2,1,58,0,7.691,1,agv_21:T046
+1864.75,655,robot_available,robot_available,29,1,0,2,1,56,0,8.765,1,agv_16:T046
+1869.75,656,tick,periodic,29,1,0,2,1,60,0,97.101,22,agv_21:T046
+1874.75,657,tick,periodic,29,1,0,2,1,60,0,103.54,22,agv_21:T046
+1879.75,658,tick,periodic,29,1,0,2,1,60,0,101.161,22,agv_21:T046
+1880.85,659,robot_available,robot_available;task_completed,29,1,0,2,1,58,0,4.24,1,agv_09:T046
+1881.5,660,tick,retry,29,1,0,2,1,56,0,1.279,0,agv_16:T046
+1884.75,661,task_available,processing_finished;task_available,29,2,0,2,2,174,2,206.63,45,agv_09:T132>~P042 agv_24:T046
+1885.25,662,tick,availability_shift,29,1,0,2,1,60,0,1.192,0,agv_21:T046
+1890.25,663,tick,periodic,29,1,0,2,1,60,0,103.583,23,agv_21:T046
+1895.25,664,tick,periodic,29,1,0,2,1,60,0,109.274,23,agv_21:T046
+1900.25,665,tick,periodic,29,1,0,2,1,60,0,117.815,23,agv_21:T046
+1903.95,666,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,5.528,1,agv_12:T046
+1909.0,667,tick,periodic,29,1,0,2,1,60,0,129.186,23,agv_01:T046
+1914.0,668,tick,periodic,29,1,0,2,1,60,0,128.03,23,agv_04:T046
+1918.05,669,robot_available,robot_available,29,1,0,2,1,60,0,120.136,23,agv_04:T046
+1919.5,670,tick,retry,29,1,0,2,1,58,0,8.414,1,agv_11:T046
+1922.25,671,tick,retry,29,1,0,2,1,58,0,97.448,22,agv_19:T046
+1927.25,672,tick,periodic,29,1,0,2,1,60,0,108.782,23,agv_19:T046
+1932.25,673,tick,periodic,29,1,0,2,1,60,0,108.266,24,agv_17:T046
+1937.25,674,tick,periodic,29,1,0,2,1,60,0,102.199,23,agv_21:T046
+1942.25,675,tick,periodic,29,1,0,2,1,60,0,96.238,23,agv_21:T046
+1942.75,676,tick,robot_available;task_completed,29,2,1,2,2,119,1,87.856,26,agv_09:T046 agv_21:~P042
+1947.75,677,tick,periodic,29,2,1,2,2,120,2,167.665,48,agv_09:~P042>T046
+1948.25,678,task_available,processing_finished;task_available,29,2,0,2,2,118,2,15.219,2,agv_09:T133>T046
+1949.0,679,planning_tick,availability_shift,29,1,0,2,1,60,0,1.224,0,agv_21:T046
+1953.0,680,robot_available,robot_available,29,1,0,2,1,60,1,87.602,24,agv_08:T046
+1954.2,681,robot_available,robot_available,29,1,0,2,1,59,1,6.917,1,agv_08:T046
+1959.25,682,tick,periodic,29,1,0,2,1,59,1,105.751,24,agv_08:T046
+1962.75,683,tick,robot_available;task_completed,29,1,0,2,1,59,1,5.664,2,agv_08:T046
+1967.75,684,tick,periodic,29,1,0,2,1,60,0,99.974,25,agv_08:T046
+1968.5,685,task_available,processing_finished;task_available,29,2,0,2,2,119,1,105.524,26,agv_08:T134 agv_22:T046
+1969.0,686,planning_tick,availability_shift,29,1,0,2,1,56,1,1.38,0,agv_20:T046
+1974.0,687,tick,periodic,29,1,0,2,1,59,1,86.941,24,agv_20:T046
+1976.5,688,tick,retry,29,1,0,2,1,59,1,1.28,0,agv_20:T046
+1981.5,689,tick,periodic,29,1,0,2,1,59,1,94.527,26,agv_20:T046
+1983.0,690,tick,retry,29,1,0,2,1,59,1,5.888,2,agv_20:T046
+1988.0,691,tick,periodic,29,1,0,2,1,59,1,93.204,27,agv_20:T046
+1989.25,692,tick,robot_available;task_completed,29,2,1,2,2,119,2,81.828,23,agv_20:T046>~P043
+1994.25,693,tick,periodic,29,2,1,2,2,119,1,166.378,47,agv_20:T046>~P043
+1999.25,694,tick,periodic,29,2,1,2,2,119,2,190.975,47,agv_20:~P043>T046
+2004.25,695,tick,periodic,29,2,1,2,2,118,2,183.147,47,agv_20:~P043>T046
+2005.0,696,task_available,processing_finished;task_available,29,2,0,2,2,118,2,11.265,1,agv_20:T135>T046
+2005.5,697,tick,availability_shift,29,1,0,2,1,60,0,6.754,0,agv_19:T046
+2006.0,698,tick,robot_available;task_completed,29,1,0,2,1,58,0,8.833,3,agv_09:T046
+2008.15,699,robot_available,robot_available;task_completed,29,2,1,2,2,117,1,72.47,25,agv_05:T046 agv_09:~P041
+2009.75,700,task_available,processing_finished;task_available,29,3,1,3,3,236,3,202.703,48,agv_05:~P041 agv_09:T136 agv_24:T046
+2010.25,701,tick,availability_shift,29,2,1,2,2,118,1,4.115,0,agv_05:~P041 agv_19:T046
+2014.5,702,robot_available,robot_available;task_completed,29,2,1,2,2,119,2,165.859,48,agv_05:~P041>T046
+2018.0,703,task_available,processing_finished;task_available,29,2,0,2,2,118,2,10.833,2,agv_05:T137>T046
+2018.5,704,tick,availability_shift,29,1,0,2,1,60,0,1.251,0,agv_08:T046
+2020.0,705,planning_tick,availability_shift,29,1,0,2,1,58,0,104.104,23,agv_19:T046
+2023.25,706,tick,retry,29,1,0,2,1,60,0,1.313,0,agv_19:T046
+2028.25,707,tick,periodic,29,1,0,2,1,60,0,104.08,23,agv_19:T046
+2033.1,708,task_available,unresolved,29,2,0,3,3,174,1,224.077,47,agv_19:T046 agv_22:T090>~P033
+2034.0,709,planning_tick,availability_shift,29,1,0,2,1,58,0,1.269,0,agv_17:T046
+2037.7,710,robot_available,robot_available,29,1,0,2,1,60,0,82.097,23,agv_18:T046
+2039.8,711,robot_available,robot_available;task_completed,29,2,1,3,4,127,1,102.429,24,agv_18:~P037 agv_21:T046
+2040.3,712,robot_available,robot_available;task_completed,29,2,1,3,4,121,1,12.561,2,agv_20:T046 agv_21:~P037
+2045.5,713,tick,periodic,29,2,1,3,4,126,1,184.279,48,agv_06:~P037 agv_18:T046
+2047.75,714,task_available,processing_finished;task_available,29,2,0,3,4,124,0,14.076,2,agv_18:T138 agv_20:T138
+2050.25,715,task_available,processing_finished;task_available,29,3,0,4,7,187,1,178.401,48,agv_10:T138 agv_18:T046 agv_20:T139
+2051.0,716,planning_tick,availability_shift,29,2,0,3,3,118,0,67.828,15,agv_10:T046 agv_18:T138
+2056.0,717,tick,periodic,29,2,0,3,3,124,1,197.795,48,agv_18:T046 agv_22:T138
+2058.25,718,robot_available,robot_available;task_completed,29,2,0,2,2,119,0,12.502,2,agv_05:T046 agv_18:T138
+2061.35,719,robot_available,robot_available;task_completed,29,2,0,2,2,123,0,186.599,48,agv_05:T138 agv_18:T138
+2064.0,720,task_available,processing_finished;task_available,29,3,0,3,5,182,0,137.025,34,agv_05:T046 agv_13:T046 agv_18:T140
+2069.0,721,tick,periodic,29,3,0,3,5,225,1,193.619,48,agv_18:T046 agv_21:T046 agv_22:T140
+2074.0,722,tick,periodic,29,3,0,3,5,213,1,189.713,48,agv_18:T046 agv_22:T140 agv_25:T046
+2078.0,723,tick,retry,29,3,0,3,5,219,0,150.409,31,agv_18:T046 agv_27:T046 agv_29:T140
+2080.0,724,tick,retry,29,3,0,3,5,186,0,171.181,48,agv_13:T046 agv_18:T140 agv_27:T138
+2085.0,725,tick,periodic,29,3,0,3,5,194,2,184.886,48,agv_09:T140 agv_18:T046 agv_20:T138
+2090.0,726,tick,periodic,29,3,0,3,5,194,2,185.487,48,agv_06:T138 agv_08:T140 agv_18:T046
+2090.5,727,tick,availability_shift,29,2,0,2,2,119,0,92.083,23,agv_05:T046 agv_18:T140
+2091.75,728,robot_available,robot_available;task_completed,29,2,0,2,2,115,1,16.409,4,agv_05:T140 agv_20:T046
+2092.25,729,tick,availability_shift,29,1,0,2,1,54,0,1.252,0,agv_12:T046
+2097.25,730,tick,periodic,29,1,0,2,1,60,0,97.026,26,agv_18:T046
+2102.25,731,tick,periodic,29,1,0,2,1,60,0,91.787,25,agv_18:T046
+2107.25,732,tick,periodic,29,1,0,2,1,60,0,96.881,25,agv_18:T046
+2108.55,733,robot_available,robot_available,29,1,0,2,1,58,0,6.598,1,agv_14:T046
+2113.75,734,tick,periodic,29,1,0,2,1,60,0,100.269,26,agv_18:T046
+2118.75,735,tick,periodic,29,1,0,2,1,60,0,118.229,27,agv_18:T046
+2123.75,736,tick,periodic,29,1,0,2,1,60,0,111.629,28,agv_18:T046
+2124.25,737,tick,retry,29,1,0,2,1,58,0,1.378,0,agv_12:T046
+2125.45,738,robot_available,robot_available,29,1,0,2,1,56,0,8.198,1,agv_11:T046
+2130.5,739,tick,periodic,29,1,0,2,1,60,0,97.753,28,agv_18:T046
+2135.5,740,tick,periodic,29,1,0,2,1,60,0,99.046,28,agv_18:T046
+2140.2,741,robot_available,robot_available;task_completed,29,1,0,2,1,60,0,97.354,28,agv_18:T046
+2145.25,742,tick,periodic,29,1,0,2,1,60,0,94.099,27,agv_18:T046
+2150.25,743,tick,periodic,29,1,0,2,1,60,0,93.608,27,agv_18:T046
+2154.5,744,tick,retry,29,1,0,2,1,60,0,96.573,27,agv_18:T046
+2159.5,745,tick,periodic,29,1,0,2,1,60,0,105.814,27,agv_18:T046
+2160.45,746,robot_available,robot_available,29,1,0,2,1,58,0,9.856,1,agv_21:T046
+2162.2,747,robot_available,robot_available,29,1,0,2,1,56,0,17.05,2,agv_16:T046
+2167.25,748,tick,periodic,29,1,0,2,1,60,0,96.473,28,agv_18:T046
+2172.25,749,tick,periodic,29,1,0,2,1,60,0,103.05,28,agv_18:T046
+2174.75,750,tick,retry,29,1,0,2,1,58,0,1.286,0,agv_21:T046
+2179.75,751,tick,periodic,29,1,0,2,1,60,0,91.1,27,agv_18:T046
+2184.75,752,tick,periodic,29,1,0,2,1,60,0,107.287,28,agv_18:T046
+2186.0,753,tick,retry,29,1,0,2,1,58,0,1.375,0,agv_21:T046
+2191.0,754,tick,periodic,29,1,0,2,1,60,0,106.263,28,agv_18:T046
+2196.0,755,tick,periodic,29,1,0,2,1,60,0,111.852,28,agv_18:T046
+2201.0,756,tick,periodic,29,1,0,2,1,60,0,112.187,28,agv_18:T046
+2206.0,757,tick,periodic,29,1,0,2,1,60,0,100.972,28,agv_18:T046
+2211.0,758,tick,periodic,29,1,0,2,1,60,0,94.23,28,agv_18:T046
+2216.0,759,tick,periodic,29,1,0,2,1,60,0,96.109,28,agv_18:T046
+2221.0,760,tick,periodic,29,1,0,2,1,60,0,97.151,28,agv_18:T046
+2226.0,761,tick,periodic,29,1,0,2,1,60,0,99.395,28,agv_18:T046
+2231.0,762,tick,periodic,29,1,0,2,1,60,0,100.712,29,agv_18:T046
+2232.5,763,tick,retry,29,1,0,2,1,58,0,4.48,1,agv_21:T046
+2234.9,764,robot_available,retry;robot_available,29,1,0,2,1,58,1,4.233,1,agv_30:T046
+2236.0,765,planning_tick,availability_shift,29,0,0,1,0,0,0,0.242,0,
+2241.0,766,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2246.0,767,planning_tick,retry,29,0,0,1,0,0,0,0.264,0,
+2251.0,768,planning_tick,periodic,29,0,0,1,0,0,0,1.301,0,
+2255.0,769,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,0.263,0,
+2258.75,770,task_available,processing_finished;task_available,29,1,0,2,1,60,1,105.798,27,agv_06:T141>~P037
+2260.0,771,planning_tick,availability_shift,29,0,0,1,0,0,0,0.252,0,
+2265.0,772,planning_tick,periodic,29,0,0,1,0,0,0,0.242,0,
+2270.0,773,planning_tick,periodic,29,0,0,1,0,0,0,0.257,0,
+2275.0,774,planning_tick,periodic,29,0,0,1,0,0,0,0.261,0,
+2280.0,775,planning_tick,periodic,29,0,0,1,0,0,0,0.252,0,
+2285.0,776,planning_tick,periodic,29,0,0,1,0,0,0,0.249,0,
+2288.0,777,planning_tick,retry,29,0,0,1,0,0,0,0.261,0,
+2293.0,778,planning_tick,periodic,29,0,0,1,0,0,0,0.264,0,
+2298.0,779,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2301.0,780,planning_tick,robot_available,29,0,0,1,0,0,0,0.247,0,
+2306.0,781,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2311.0,782,planning_tick,periodic,29,0,0,1,0,0,0,0.284,0,
+2316.0,783,planning_tick,periodic,29,0,0,1,0,0,0,1.882,0,
+2317.0,784,planning_tick,robot_available;task_completed,29,1,1,2,1,60,1,69.922,27,agv_06:~P037
+2318.0,785,planning_tick,retry,29,1,1,2,1,59,1,1.77,0,agv_06:~P037
+2322.25,786,task_available,processing_finished;task_available,29,1,0,2,1,59,1,68.795,27,agv_06:T142
+2323.0,787,planning_tick,availability_shift,29,0,0,1,0,0,0,1.4,0,
+2328.0,788,planning_tick,periodic,29,0,0,1,0,0,0,0.273,0,
+2333.0,789,planning_tick,periodic,29,0,0,1,0,0,0,0.284,0,
+2338.0,790,planning_tick,periodic,29,0,0,1,0,0,0,0.25,0,
+2343.0,791,planning_tick,periodic,29,0,0,1,0,0,0,0.342,0,
+2344.0,792,planning_tick,retry,29,0,0,1,0,0,0,0.271,0,
+2349.0,793,planning_tick,periodic,29,0,0,1,0,0,0,3.257,0,
+2350.0,794,planning_tick,robot_available;task_completed,29,1,1,2,1,60,1,79.47,26,agv_22:~P033
+2355.0,795,planning_tick,periodic,29,1,1,2,1,59,1,78.023,26,agv_22:~P033
+2360.0,796,planning_tick,periodic,29,1,1,2,1,59,1,77.81,26,agv_22:~P033
+2365.0,797,planning_tick,periodic,29,1,1,2,1,59,1,77.642,26,agv_22:~P033
+2365.75,798,task_available,processing_finished;task_available,29,1,0,2,1,59,1,5.041,1,agv_22:T143
+2367.0,799,planning_tick,availability_shift,29,0,0,1,0,0,0,0.247,0,
+2372.0,800,planning_tick,periodic,29,0,0,1,0,0,0,0.256,0,
+2377.0,801,planning_tick,periodic,29,0,0,1,0,0,0,2.552,0,
+2380.0,802,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,1.908,0,
+2381.0,803,planning_tick,robot_available;task_completed,29,1,1,2,1,60,1,90.548,27,agv_26:~P044
+2383.75,804,task_available,processing_finished;task_available,29,2,1,3,3,123,2,105.565,29,agv_06:T144 agv_26:~P044
+2385.0,805,planning_tick,availability_shift,29,1,1,2,1,59,1,1.561,0,agv_26:~P044
+2390.0,806,planning_tick,periodic,29,1,1,2,1,59,1,84.24,26,agv_26:~P044
+2392.75,807,task_available,processing_finished;task_available,29,1,0,2,1,59,1,4.038,1,agv_26:T145
+2394.0,808,planning_tick,availability_shift,29,0,0,1,0,0,0,0.312,0,
+2399.0,809,planning_tick,periodic,29,0,0,1,0,0,0,0.255,0,
+2404.0,810,planning_tick,periodic,29,0,0,1,0,0,0,0.26,0,
+2409.0,811,planning_tick,periodic,29,0,0,1,0,0,0,0.248,0,
+2414.0,812,planning_tick,periodic,29,0,0,1,0,0,0,0.252,0,
+2419.0,813,planning_tick,periodic,29,0,0,1,0,0,0,1.72,0,
+2421.0,814,planning_tick,retry,29,0,0,1,0,0,0,2.371,0,
+2424.0,815,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,1.793,0,
+2425.0,816,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,0.235,0,
+2429.75,817,task_available,processing_finished;task_available,29,1,0,2,1,60,1,105.139,29,agv_26:T146
+2431.0,818,planning_tick,availability_shift,29,0,0,1,0,0,0,0.258,0,
+2436.0,819,planning_tick,periodic,29,0,0,1,0,0,0,0.37,0,
+2441.0,820,planning_tick,periodic,29,0,0,1,0,0,0,0.252,0,
+2446.0,821,planning_tick,periodic,29,0,0,1,0,0,0,0.884,0,
+2451.0,822,planning_tick,periodic,29,0,0,1,0,0,0,0.262,0,
+2456.0,823,planning_tick,periodic,29,0,0,1,0,0,0,0.255,0,
+2461.0,824,planning_tick,periodic,29,0,0,1,0,0,0,0.351,0,
+2466.0,825,planning_tick,periodic,29,0,0,1,0,0,0,1.993,0,
+2467.0,826,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,0.28,0,
+2472.0,827,planning_tick,periodic,29,0,0,1,0,0,0,0.244,0,
+2476.25,828,task_available,processing_finished;task_available,29,1,0,2,1,60,1,94.266,29,agv_22:T147
+2477.0,829,planning_tick,availability_shift,29,0,0,1,0,0,0,0.238,0,
+2482.0,830,planning_tick,periodic,29,0,0,1,0,0,0,0.283,0,
+2487.0,831,planning_tick,periodic,29,0,0,1,0,0,0,1.295,0,
+2491.0,832,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,0.277,0,
+2496.0,833,planning_tick,periodic,29,0,0,1,0,0,0,0.281,0,
+2501.0,834,planning_tick,periodic,29,0,0,1,0,0,0,0.254,0,
+2506.0,835,planning_tick,retry,29,0,0,1,0,0,0,0.272,0,
+2511.0,836,planning_tick,periodic,29,0,0,1,0,0,0,0.259,0,
+2516.0,837,planning_tick,periodic,29,0,0,1,0,0,0,1.206,0,
+2520.0,838,planning_tick,robot_available;task_completed,29,0,0,1,0,0,0,0.285,0,
+2525.0,839,planning_tick,periodic,29,0,0,1,0,0,0,0.259,0,
+2530.0,840,planning_tick,periodic,29,0,0,1,0,0,0,0.26,0,
+2535.0,841,planning_tick,periodic,29,0,0,1,0,0,0,0.338,0,
+2540.0,842,planning_tick,periodic,29,0,0,1,0,0,0,0.434,0,
+2545.0,843,planning_tick,periodic,29,0,0,1,0,0,0,0.252,0,
+2550.0,844,planning_tick,periodic,29,0,0,1,0,0,0,0.297,0,
+2555.0,845,planning_tick,periodic,29,0,0,1,0,0,0,0.25,0,
+2560.0,846,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2565.0,847,planning_tick,periodic,29,0,0,1,0,0,0,0.261,0,
+2570.0,848,planning_tick,robot_available,29,0,0,1,0,0,0,0.249,0,
+2575.0,849,planning_tick,periodic,29,0,0,1,0,0,0,0.249,0,
+2580.0,850,planning_tick,periodic,29,0,0,1,0,0,0,0.266,0,
+2581.0,851,planning_tick,retry,29,0,0,1,0,0,0,0.34,0,
+2586.0,852,planning_tick,periodic,29,0,0,1,0,0,0,0.264,0,
+2591.0,853,planning_tick,periodic,29,0,0,1,0,0,0,0.278,0,
+2596.0,854,planning_tick,periodic,29,0,0,1,0,0,0,0.258,0,
+2601.0,855,planning_tick,periodic,29,0,0,1,0,0,0,0.371,0,
+2602.0,856,planning_tick,robot_available,29,0,0,1,0,0,0,0.232,0,
+2607.0,857,planning_tick,periodic,29,0,0,1,0,0,0,0.243,0,
+2612.0,858,planning_tick,periodic,29,0,0,1,0,0,0,0.253,0,
+2617.0,859,planning_tick,periodic,29,0,0,1,0,0,0,0.253,0,
+2622.0,860,planning_tick,periodic,29,0,0,1,0,0,0,0.254,0,
+2627.0,861,planning_tick,periodic,29,0,0,1,0,0,0,0.26,0,
+2632.0,862,planning_tick,periodic,29,0,0,1,0,0,0,0.244,0,
+2637.0,863,planning_tick,periodic,29,0,0,1,0,0,0,0.245,0,
+2642.0,864,planning_tick,periodic,29,0,0,1,0,0,0,0.409,0,
+2647.0,865,planning_tick,periodic,29,0,0,1,0,0,0,0.249,0,
+2652.0,866,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2655.0,867,planning_tick,robot_available,29,0,0,1,0,0,0,0.244,0,
+2660.0,868,planning_tick,periodic,29,0,0,1,0,0,0,0.234,0,
+2665.0,869,planning_tick,periodic,29,0,0,1,0,0,0,0.328,0,
+2670.0,870,planning_tick,periodic,29,0,0,1,0,0,0,0.229,0,
+2675.0,871,planning_tick,periodic,29,0,0,1,0,0,0,0.256,0,
+2680.0,872,planning_tick,periodic,29,0,0,1,0,0,0,0.254,0,
+2685.0,873,planning_tick,periodic,29,0,0,1,0,0,0,0.302,0,
+2690.0,874,planning_tick,periodic,29,0,0,1,0,0,0,0.238,0,
+2695.0,875,planning_tick,periodic,29,0,0,1,0,0,0,0.234,0,
+2700.0,876,planning_tick,periodic,29,0,0,1,0,0,0,0.232,0,
+2705.0,877,planning_tick,periodic,29,0,0,1,0,0,0,0.232,0,
+2710.0,878,planning_tick,periodic,29,0,0,1,0,0,0,0.262,0,
+2715.0,879,planning_tick,periodic,29,0,0,1,0,0,0,0.249,0,
+2720.0,880,planning_tick,periodic,29,0,0,1,0,0,0,0.232,0,
+2725.0,881,planning_tick,periodic,29,0,0,1,0,0,0,0.236,0,
+2730.0,882,planning_tick,periodic,29,0,0,1,0,0,0,0.25,0,
+2735.0,883,planning_tick,periodic,29,0,0,1,0,0,0,0.23,0,
+2740.0,884,planning_tick,periodic,29,0,0,1,0,0,0,0.238,0,
+2745.0,885,planning_tick,periodic,29,0,0,1,0,0,0,0.237,0,
+2750.0,886,planning_tick,periodic,29,0,0,1,0,0,0,0.23,0,
+2755.0,887,planning_tick,periodic,29,0,0,1,0,0,0,0.243,0,
+2760.0,888,planning_tick,periodic,29,0,0,1,0,0,0,0.236,0,
+2765.0,889,planning_tick,periodic,29,0,0,1,0,0,0,0.236,0,
+2770.0,890,planning_tick,periodic,29,0,0,1,0,0,0,0.289,0,
+2775.0,891,planning_tick,periodic,29,0,0,1,0,0,0,0.256,0,
+2780.0,892,planning_tick,periodic,29,0,0,1,0,0,0,0.237,0,
+2785.0,893,planning_tick,periodic,29,0,0,1,0,0,0,0.328,0,
+2790.0,894,planning_tick,periodic,29,0,0,1,0,0,0,0.238,0,
+2795.0,895,planning_tick,periodic,29,0,0,1,0,0,0,0.238,0,
+2800.0,896,planning_tick,periodic,29,0,0,1,0,0,0,0.237,0,
+2805.0,897,planning_tick,periodic,29,0,0,1,0,0,0,0.238,0,
+2810.0,898,planning_tick,periodic,29,0,0,1,0,0,0,0.266,0,
+2815.0,899,planning_tick,periodic,29,0,0,1,0,0,0,0.239,0,
+2820.0,900,planning_tick,periodic,29,0,0,1,0,0,0,0.244,0,
+2825.0,901,planning_tick,periodic,29,0,0,1,0,0,0,0.246,0,
+2830.0,902,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2835.0,903,planning_tick,periodic,29,0,0,1,0,0,0,0.234,0,
+2840.0,904,planning_tick,periodic,29,0,0,1,0,0,0,0.248,0,
+2845.0,905,planning_tick,periodic,29,0,0,1,0,0,0,0.24,0,
+2849.0,906,planning_tick,retry,29,0,0,1,0,0,0,0.23,0,
+2854.0,907,planning_tick,periodic,29,0,0,1,0,0,0,0.303,0,
+2859.0,908,planning_tick,periodic,29,0,0,1,0,0,0,0.249,0,
+2864.0,909,planning_tick,periodic,29,0,0,1,0,0,0,0.24,0,
+2869.0,910,planning_tick,periodic,29,0,0,1,0,0,0,0.24,0,
+2874.0,911,planning_tick,periodic,29,0,0,1,0,0,0,0.239,0,
+2879.0,912,planning_tick,periodic,29,0,0,1,0,0,0,0.264,0,
+2884.0,913,planning_tick,periodic,29,0,0,1,0,0,0,0.257,0,
+2889.0,914,planning_tick,periodic,29,0,0,1,0,0,0,0.251,0,
+2894.0,915,planning_tick,periodic,29,0,0,1,0,0,0,0.289,0,

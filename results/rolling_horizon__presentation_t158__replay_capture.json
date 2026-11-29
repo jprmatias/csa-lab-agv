@@ -1,0 +1,605 @@
+{
+  "source_run": "results/fleet_failure_stress_test/seed_1_2/aco_2b/rolling_horizon/1/normal",
+  "source_decision_line": 66,
+  "original_decision": {
+    "t": 1906.75,
+    "step": 703,
+    "task": "T158",
+    "winner": "agv_08",
+    "incumbent": "agv_09",
+    "bidders": {
+      "agv_09": {
+        "bid": -9623.9,
+        "J_with": -29002.4,
+        "J_without": -19390.9,
+        "switch": 0.0,
+        "score": -9611.5
+      },
+      "agv_08": {
+        "bid": -9623.6,
+        "J_with": -29191.1,
+        "J_without": -19567.5,
+        "switch": 8.0,
+        "score": -9615.6
+      }
+    },
+    "pruned": 0
+  },
+  "event_log_sha256": "29abe4d9bbcc46c0cda57db2220bd5ed7ab30581ab980a723a4d1d680eaadadc",
+  "verified_through_s": 2438.25,
+  "bidders": {
+    "agv_09": {
+      "stage": "DELIVERY",
+      "phase": "ROUTE",
+      "queue_before": [
+        "T158"
+      ],
+      "commitment": {
+        "agv_id": "agv_09",
+        "task_id": "T167",
+        "state": "IN_TRANSIT",
+        "pickup": "Rework_03",
+        "destination": "Quality_05"
+      },
+      "availability": {
+        "loc": "Quality_05",
+        "t": 1965.7961037688208,
+        "state": "busy",
+        "committed": "T167"
+      },
+      "bid": -9623.854254892572,
+      "with": {
+        "tasks": [
+          "T158",
+          "T159",
+          "T169"
+        ],
+        "J": -29002.379603688005,
+        "predicted_completions_s": [
+          2079.1852100000933,
+          2205.242692635103,
+          2433.442493676797
+        ],
+        "cost_components": {
+          "empty": 133.24599055296056,
+          "loaded": 107.08377674208961,
+          "wait": 0.0,
+          "overhead": 227.3166226129253,
+          "weighted": 997.6203963119933,
+          "value": -30000.0
+        },
+        "legs": [
+          {
+            "task": "T158",
+            "kind": "real",
+            "product": "P051",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_05",
+            "pickup": "Assembly_02",
+            "destination": "Quality_02",
+            "available_s": 1965.7961037688208,
+            "departure_s": 1965.7961037688208,
+            "empty_s": 24.5753686856186,
+            "pickup_arrival_s": 1990.3714724544393,
+            "loaded_s": 13.041530008012323,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2079.1852100000933
+          },
+          {
+            "task": "T159",
+            "kind": "real",
+            "product": "P054",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_02",
+            "pickup": "Warehouse_01",
+            "destination": "Assembly_08",
+            "available_s": 2079.1852100000933,
+            "departure_s": 2079.1852100000933,
+            "empty_s": 23.109138866798716,
+            "pickup_arrival_s": 2102.294348866892,
+            "loaded_s": 27.176136230569032,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2205.242692635103
+          },
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Assembly_08",
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 2205.242692635103,
+            "departure_s": 2205.242692635103,
+            "empty_s": 85.56148300054325,
+            "pickup_arrival_s": 2290.8041756356465,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2433.442493676797
+          }
+        ]
+      },
+      "rest_for_bid": {
+        "tasks": [
+          "T159",
+          "T169"
+        ],
+        "J": -19378.525348795432,
+        "predicted_completions_s": [
+          2103.3874250814365,
+          2331.58722612313
+        ],
+        "cost_components": {
+          "empty": 120.20446054494823,
+          "loaded": 94.04224673407728,
+          "wait": 0.0,
+          "overhead": 151.54441507528352,
+          "weighted": 621.4746512045667,
+          "value": -20000.0
+        },
+        "legs": [
+          {
+            "task": "T159",
+            "kind": "real",
+            "product": "P054",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_05",
+            "pickup": "Warehouse_01",
+            "destination": "Assembly_08",
+            "available_s": 1965.7961037688208,
+            "departure_s": 1965.7961037688208,
+            "empty_s": 34.64297754440499,
+            "pickup_arrival_s": 2000.4390813132259,
+            "loaded_s": 27.176136230569032,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2103.3874250814365
+          },
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Assembly_08",
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 2103.3874250814365,
+            "departure_s": 2103.3874250814365,
+            "empty_s": 85.56148300054325,
+            "pickup_arrival_s": 2188.94890808198,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2331.58722612313
+          }
+        ]
+      },
+      "best_replanned_without": {
+        "tasks": [
+          "T169",
+          "T159"
+        ],
+        "J": -19390.895956161414,
+        "predicted_completions_s": [
+          2148.3882420657314,
+          2274.2158017728543
+        ],
+        "cost_components": {
+          "empty": 62.83303619467209,
+          "loaded": 94.04224673407728,
+          "wait": 0.0,
+          "overhead": 151.54441507528352,
+          "weighted": 609.1040438385858,
+          "value": -20000.0
+        },
+        "legs": [
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_05",
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 1965.7961037688208,
+            "departure_s": 1965.7961037688208,
+            "empty_s": 39.95382025576029,
+            "pickup_arrival_s": 2005.749924024581,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2148.3882420657314
+          },
+          {
+            "task": "T159",
+            "kind": "real",
+            "product": "P054",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_08",
+            "pickup": "Warehouse_01",
+            "destination": "Assembly_08",
+            "available_s": 2148.3882420657314,
+            "departure_s": 2148.3882420657314,
+            "empty_s": 22.879215938911795,
+            "pickup_arrival_s": 2171.2674580046432,
+            "loaded_s": 27.176136230569032,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2274.2158017728543
+          }
+        ]
+      },
+      "scored_without": {
+        "tasks": [
+          "T169",
+          "T159"
+        ],
+        "J": -19390.895956161414,
+        "predicted_completions_s": [
+          2148.3882420657314,
+          2274.2158017728543
+        ],
+        "cost_components": {
+          "empty": 62.83303619467209,
+          "loaded": 94.04224673407728,
+          "wait": 0.0,
+          "overhead": 151.54441507528352,
+          "weighted": 609.1040438385858,
+          "value": -20000.0
+        },
+        "legs": [
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_05",
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 1965.7961037688208,
+            "departure_s": 1965.7961037688208,
+            "empty_s": 39.95382025576029,
+            "pickup_arrival_s": 2005.749924024581,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2148.3882420657314
+          },
+          {
+            "task": "T159",
+            "kind": "real",
+            "product": "P054",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_08",
+            "pickup": "Warehouse_01",
+            "destination": "Assembly_08",
+            "available_s": 2148.3882420657314,
+            "departure_s": 2148.3882420657314,
+            "empty_s": 22.879215938911795,
+            "pickup_arrival_s": 2171.2674580046432,
+            "loaded_s": 27.176136230569032,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2274.2158017728543
+          }
+        ]
+      },
+      "switch": 0.0,
+      "score": -9611.483647526591
+    },
+    "agv_08": {
+      "stage": "WAITING",
+      "phase": "NONE",
+      "queue_before": [],
+      "commitment": null,
+      "availability": {
+        "loc": null,
+        "t": 1906.75,
+        "state": "idle",
+        "committed": null
+      },
+      "bid": -9623.644320148112,
+      "with": {
+        "tasks": [
+          "T169",
+          "T158",
+          "T168"
+        ],
+        "J": -29191.127138238597,
+        "predicted_completions_s": [
+          2049.38831804115,
+          2181.2504122982227,
+          2298.484131422031
+        ],
+        "cost_components": {
+          "empty": 67.6237253970373,
+          "loaded": 96.79378341206834,
+          "wait": 0.0,
+          "overhead": 227.3166226129253,
+          "weighted": 808.8728617614038,
+          "value": -30000.0
+        },
+        "legs": [
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": null,
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 1906.75,
+            "departure_s": 1906.75,
+            "empty_s": 0.0,
+            "pickup_arrival_s": 1906.75,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2049.38831804115
+          },
+          {
+            "task": "T158",
+            "kind": "real",
+            "product": "P051",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_08",
+            "pickup": "Assembly_02",
+            "destination": "Quality_02",
+            "available_s": 2049.38831804115,
+            "departure_s": 2049.38831804115,
+            "empty_s": 43.04835671141871,
+            "pickup_arrival_s": 2092.4366747525687,
+            "loaded_s": 13.041530008012323,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2181.2504122982227
+          },
+          {
+            "task": "T168",
+            "kind": "real",
+            "product": "P041",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_02",
+            "pickup": "Assembly_05",
+            "destination": "Quality_06",
+            "available_s": 2181.2504122982227,
+            "departure_s": 2181.2504122982227,
+            "empty_s": 24.5753686856186,
+            "pickup_arrival_s": 2205.8257809838415,
+            "loaded_s": 16.88614290054775,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2298.484131422031
+          }
+        ]
+      },
+      "rest_for_bid": {
+        "tasks": [
+          "T169",
+          "T168"
+        ],
+        "J": -19567.482818090484,
+        "predicted_completions_s": [
+          2049.38831804115,
+          2196.6288638683645
+        ],
+        "cost_components": {
+          "empty": 54.58219538902498,
+          "loaded": 83.752253404056,
+          "wait": 0.0,
+          "overhead": 151.54441507528352,
+          "weighted": 432.5171819095144,
+          "value": -20000.0
+        },
+        "legs": [
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": null,
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 1906.75,
+            "departure_s": 1906.75,
+            "empty_s": 0.0,
+            "pickup_arrival_s": 1906.75,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2049.38831804115
+          },
+          {
+            "task": "T168",
+            "kind": "real",
+            "product": "P041",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_08",
+            "pickup": "Assembly_05",
+            "destination": "Quality_06",
+            "available_s": 2049.38831804115,
+            "departure_s": 2049.38831804115,
+            "empty_s": 54.58219538902498,
+            "pickup_arrival_s": 2103.970513430175,
+            "loaded_s": 16.88614290054775,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2196.6288638683645
+          }
+        ]
+      },
+      "best_replanned_without": {
+        "tasks": [
+          "T169",
+          "T168"
+        ],
+        "J": -19567.482818090484,
+        "predicted_completions_s": [
+          2049.38831804115,
+          2196.6288638683645
+        ],
+        "cost_components": {
+          "empty": 54.58219538902498,
+          "loaded": 83.752253404056,
+          "wait": 0.0,
+          "overhead": 151.54441507528352,
+          "weighted": 432.5171819095144,
+          "value": -20000.0
+        },
+        "legs": [
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": null,
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 1906.75,
+            "departure_s": 1906.75,
+            "empty_s": 0.0,
+            "pickup_arrival_s": 1906.75,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2049.38831804115
+          },
+          {
+            "task": "T168",
+            "kind": "real",
+            "product": "P041",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_08",
+            "pickup": "Assembly_05",
+            "destination": "Quality_06",
+            "available_s": 2049.38831804115,
+            "departure_s": 2049.38831804115,
+            "empty_s": 54.58219538902498,
+            "pickup_arrival_s": 2103.970513430175,
+            "loaded_s": 16.88614290054775,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2196.6288638683645
+          }
+        ]
+      },
+      "scored_without": {
+        "tasks": [
+          "T169",
+          "T168"
+        ],
+        "J": -19567.482818090484,
+        "predicted_completions_s": [
+          2049.38831804115,
+          2196.6288638683645
+        ],
+        "cost_components": {
+          "empty": 54.58219538902498,
+          "loaded": 83.752253404056,
+          "wait": 0.0,
+          "overhead": 151.54441507528352,
+          "weighted": 432.5171819095144,
+          "value": -20000.0
+        },
+        "legs": [
+          {
+            "task": "T169",
+            "kind": "real",
+            "product": "P052",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": null,
+            "pickup": "Rework_04",
+            "destination": "Quality_08",
+            "available_s": 1906.75,
+            "departure_s": 1906.75,
+            "empty_s": 0.0,
+            "pickup_arrival_s": 1906.75,
+            "loaded_s": 66.86611050350825,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2049.38831804115
+          },
+          {
+            "task": "T168",
+            "kind": "real",
+            "product": "P041",
+            "priority": 0,
+            "weight": 1.0,
+            "origin": "Quality_08",
+            "pickup": "Assembly_05",
+            "destination": "Quality_06",
+            "available_s": 2049.38831804115,
+            "departure_s": 2049.38831804115,
+            "empty_s": 54.58219538902498,
+            "pickup_arrival_s": 2103.970513430175,
+            "loaded_s": 16.88614290054775,
+            "wait_s": 0.0,
+            "overhead_s": 75.77220753764176,
+            "completion_s": 2196.6288638683645
+          }
+        ]
+      },
+      "switch": 8.0,
+      "score": -9615.644320148112
+    }
+  },
+  "task": {
+    "id": "T158",
+    "kind": "real",
+    "product": "P051",
+    "pickup_bays": [
+      "Assembly_02"
+    ],
+    "dest_bays": [
+      "Quality_02"
+    ],
+    "dest_area": "Quality",
+    "ready_t": 1906.75,
+    "priority": 0,
+    "created_t": 1767.0
+  },
+  "round": 2,
+  "service_value_s": 10000.0,
+  "priority_weight": 1.0,
+  "per_task_overhead_s": 75.77220753764176,
+  "replayed_decision": {
+    "winner": "agv_08",
+    "bidders": {
+      "agv_09": {
+        "bid": -9623.9,
+        "J_with": -29002.4,
+        "J_without": -19390.9,
+        "switch": 0.0,
+        "score": -9611.5
+      },
+      "agv_08": {
+        "bid": -9623.6,
+        "J_with": -29191.1,
+        "J_without": -19567.5,
+        "switch": 8.0,
+        "score": -9615.6
+      }
+    },
+    "pruned": 0
+  }
+}

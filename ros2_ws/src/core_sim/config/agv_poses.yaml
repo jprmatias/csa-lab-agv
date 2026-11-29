@@ -1,0 +1,24 @@
+# Temporary staging grid for factory_jetty.sdf (not the final Home docking slots).
+# All 20 poses are at least 1.4 m apart and clear of the modelled large stations.
+# For another layout, validate or replace these coordinates before spawning.
+robots:
+  - {x: -2.8, y: -3.5, z: 0.15, yaw: 0.0}  # agv_01
+  - {x: -1.4, y: -3.5, z: 0.15, yaw: 0.0}  # agv_02
+  - {x:  0.0, y: -3.5, z: 0.15, yaw: 0.0}  # agv_03
+  - {x:  1.4, y: -3.5, z: 0.15, yaw: 0.0}  # agv_04
+  - {x:  2.8, y: -3.5, z: 0.15, yaw: 0.0}  # agv_05
+  - {x: -2.8, y: -5.0, z: 0.15, yaw: 0.0}  # agv_06
+  - {x: -1.4, y: -5.0, z: 0.15, yaw: 0.0}  # agv_07
+  - {x:  0.0, y: -5.0, z: 0.15, yaw: 0.0}  # agv_08
+  - {x:  1.4, y: -5.0, z: 0.15, yaw: 0.0}  # agv_09
+  - {x:  2.8, y: -5.0, z: 0.15, yaw: 0.0}  # agv_10
+  - {x: -2.8, y: -2.0, z: 0.15, yaw: 0.0}  # agv_11
+  - {x: -1.4, y: -2.0, z: 0.15, yaw: 0.0}  # agv_12
+  - {x:  0.0, y: -2.0, z: 0.15, yaw: 0.0}  # agv_13
+  - {x:  1.4, y: -2.0, z: 0.15, yaw: 0.0}  # agv_14
+  - {x:  2.8, y: -2.0, z: 0.15, yaw: 0.0}  # agv_15
+  - {x: -2.8, y: -0.5, z: 0.15, yaw: 0.0}  # agv_16
+  - {x: -1.4, y: -0.5, z: 0.15, yaw: 0.0}  # agv_17
+  - {x:  0.0, y: -0.5, z: 0.15, yaw: 0.0}  # agv_18
+  - {x:  1.4, y: -0.5, z: 0.15, yaw: 0.0}  # agv_19
+  - {x:  2.8, y: -0.5, z: 0.15, yaw: 0.0}  # agv_20

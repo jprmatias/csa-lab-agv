@@ -1,0 +1,6 @@
+# CSA 2D simulator (tested with Python 3.14). ROS 2 is not needed for CSA 2D.
+numpy
+PyYAML
+matplotlib
+pytest
+pygame-ce==2.5.8

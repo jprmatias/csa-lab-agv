@@ -1,0 +1,7 @@
+# [xmin, ymin, xmax, ymax] in map metres. Exclusion applies to service legs.
+corridors:
+  # West service frontage where Quality_01–06 feed the Rejected/Rework routes.
+  quality_frontage: [-2.15, -3.05, -1.12, 3.10]
+  # East service frontage and south choke on the Warehouse–Assembly route.
+  assembly_frontage: [1.12, -4.85, 2.15, 3.10]
+  warehouse_mouth: [-0.10, -6.00, 1.12, -3.65]

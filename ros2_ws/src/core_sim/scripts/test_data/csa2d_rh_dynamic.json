@@ -1,0 +1,18 @@
+[
+  {"at": 30, "kind": "station_unavailable", "station": "Assembly_02"},
+  {"at": 45, "kind": "priority", "product": "P005", "priority": 2},
+  {"at": 90, "kind": "order", "variant": "A", "quality": "OK", "count": 3, "priority": 1},
+  {"at": 100, "kind": "station_unavailable", "station": "Quality_04"},
+  {"at": 120, "kind": "priority", "product": "P010", "priority": 1},
+  {"at": 150, "kind": "station_unavailable", "station": "Rework_02"},
+  {"at": 180, "kind": "station_restored", "station": "Assembly_02"},
+  {"at": 180, "kind": "priority", "product": "P016", "priority": 2},
+  {"at": 200, "kind": "order", "variant": "B", "quality": "REWORK", "count": 2, "priority": 0},
+  {"at": 200, "kind": "order", "variant": "C", "quality": "OK", "count": 2, "priority": 2},
+  {"at": 220, "kind": "station_unavailable", "station": "Assembly_07"},
+  {"at": 260, "kind": "station_restored", "station": "Quality_04"},
+  {"at": 300, "kind": "station_restored", "station": "Rework_02"},
+  {"at": 330, "kind": "order", "variant": "D", "quality": "OK", "count": 2, "priority": 1},
+  {"at": 330, "kind": "order", "variant": "A", "quality": "REJECTED", "count": 1, "priority": 0},
+  {"at": 380, "kind": "station_restored", "station": "Assembly_07"}
+]

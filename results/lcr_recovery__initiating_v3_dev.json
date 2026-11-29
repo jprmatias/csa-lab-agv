@@ -1,0 +1,380 @@
+{
+ "DYN_n10_s2_fifo_dca": {
+  "old_class": "F1_stream",
+  "mechanism": "rear_box_lock",
+  "first_state": "cm_rear",
+  "lock": null
+ },
+ "DYN_n10_s4_fifo_aco2b": {
+  "old_class": "F1_stream",
+  "mechanism": "rear_box_lock",
+  "first_state": "cm_rear",
+  "lock": null
+ },
+ "DYN_n10_s5_fifo_dca": {
+  "old_class": "F2_chain_stalled_blocker",
+  "mechanism": "rear_box_lock",
+  "first_state": "cm_rear",
+  "lock": null
+ },
+ "DYN_n15_s1_fifo_aco2b": {
+  "old_class": "A_free_into_held",
+  "mechanism": "rear_box_lock",
+  "first_state": "cm_rear",
+  "lock": null
+ },
+ "DYN_n15_s1_fifo_dca": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "nogoal",
+  "lock": {
+   "t": 580.2,
+   "G": "agv_12",
+   "D": "agv_07",
+   "why": "sigma_in_sweep",
+   "t_a": 2.39,
+   "t_b": 1.99
+  }
+ },
+ "DYN_n15_s2_fifo_aco2b": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "held",
+  "first_state": "held",
+  "lock": null
+ },
+ "DYN_n15_s3_rh_dca": {
+  "old_class": "F2_chain_stalled_blocker",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_rear",
+  "lock": {
+   "t": 1503.0,
+   "G": "agv_01",
+   "D": "agv_12",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "DYN_n15_s4_fifo_aco2b": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_rear",
+  "lock": {
+   "t": 764.6,
+   "G": "agv_01",
+   "D": "agv_09",
+   "why": "sigma_in_sweep",
+   "t_a": 1.52,
+   "t_b": 1.95
+  }
+ },
+ "DYN_n15_s5_fifo_dca": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "nogoal",
+  "lock": {
+   "t": 1025.6,
+   "G": "agv_01",
+   "D": "agv_10",
+   "why": "sigma_in_sweep",
+   "t_a": 2.05,
+   "t_b": 2.95
+  }
+ },
+ "DYN_n20_s2_fifo_dca": {
+  "old_class": "Z_no_unresolved_robot",
+  "mechanism": "bay_exit_lock",
+  "first_state": null,
+  "lock": {
+   "t": 1805.6,
+   "G": "agv_12",
+   "D": "agv_11",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "DYN_n20_s4_fifo_dca": {
+  "old_class": "F1_stream",
+  "mechanism": "held",
+  "first_state": "held",
+  "lock": null
+ },
+ "DYN_n25_s2_fifo_dca": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "held",
+  "lock": {
+   "t": 1722.6,
+   "G": "agv_08",
+   "D": "agv_02",
+   "why": "sigma_in_sweep",
+   "t_a": 1.67,
+   "t_b": 1.95
+  }
+ },
+ "DYN_n25_s4_rh_aco2b": {
+  "old_class": "A_free_into_held",
+  "mechanism": "bay_exit_lock",
+  "first_state": "held",
+  "lock": {
+   "t": 1629.0,
+   "G": "agv_19",
+   "D": "agv_06",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "DYN_n25_s5_fifo_aco2b": {
+  "old_class": "C_escape_into_lock",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 1262.2,
+   "G": "agv_11",
+   "D": "agv_04",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "DYN_n25_s5_rh_aco2b": {
+  "old_class": "F1_stream",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 504.4,
+   "G": "agv_13",
+   "D": "agv_05",
+   "why": "sigma_in_sweep",
+   "t_a": 1.3,
+   "t_b": 2.47
+  }
+ },
+ "DYN_n30_s3_fifo_dca": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "held",
+  "lock": {
+   "t": 720.6,
+   "G": "agv_09",
+   "D": "agv_07",
+   "why": "sigma_in_sweep",
+   "t_a": 2.39,
+   "t_b": 1.95
+  }
+ },
+ "SAT_n10_s3_rh_aco2b": {
+  "old_class": "F1_stream",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 1373.0,
+   "G": "agv_01",
+   "D": "agv_10",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "SAT_n15_s2_rh_dca": {
+  "old_class": "Z_no_unresolved_robot",
+  "mechanism": "bay_exit_lock",
+  "first_state": null,
+  "lock": {
+   "t": 1939.2,
+   "G": "agv_04",
+   "D": "agv_10",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "SAT_n15_s3_rh_aco2b": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "nogoal",
+  "lock": {
+   "t": 579.8,
+   "G": "agv_03",
+   "D": "agv_10",
+   "why": "sigma_in_sweep",
+   "t_a": 0.3,
+   "t_b": 1.96
+  }
+ },
+ "SAT_n15_s4_fifo_dca": {
+  "old_class": "A_free_into_held",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 1150.8,
+   "G": "agv_12",
+   "D": "agv_01",
+   "why": "sigma_in_sweep",
+   "t_a": 1.0,
+   "t_b": 1.47
+  }
+ },
+ "SAT_n15_s5_fifo_aco2b": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 406.8,
+   "G": "agv_02",
+   "D": "agv_13",
+   "why": "sigma_near_third",
+   "t_a": 3.67,
+   "t_b": 3.93
+  }
+ },
+ "SAT_n15_s5_rh_aco2b": {
+  "old_class": "F2_chain_stalled_blocker",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 490.8,
+   "G": "agv_01",
+   "D": "agv_08",
+   "why": "sigma_in_sweep",
+   "t_a": 1.09,
+   "t_b": 2.46
+  }
+ },
+ "SAT_n15_s5_rh_dca": {
+  "old_class": "A_free_into_held_goalless",
+  "mechanism": "held",
+  "first_state": "held",
+  "lock": null
+ },
+ "SAT_n20_s1_fifo_aco2b": {
+  "old_class": "Z_no_unresolved_robot",
+  "mechanism": "bay_exit_lock",
+  "first_state": null,
+  "lock": {
+   "t": 918.6,
+   "G": "agv_09",
+   "D": "agv_03",
+   "why": "sigma_near_third",
+   "t_a": 2.33,
+   "t_b": 2.43
+  }
+ },
+ "SAT_n20_s3_fifo_dca": {
+  "old_class": "F2_chain_stalled_blocker",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_rear",
+  "lock": {
+   "t": 1948.6,
+   "G": "agv_03",
+   "D": "agv_02",
+   "why": "sigma_in_sweep",
+   "t_a": 0.43,
+   "t_b": 2.92
+  }
+ },
+ "SAT_n20_s4_rh_dca": {
+  "old_class": "F1_stream",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_front",
+  "lock": {
+   "t": 145.8,
+   "G": "agv_17",
+   "D": "agv_18",
+   "why": "sigma_in_sweep",
+   "t_a": 1.74,
+   "t_b": 2.46
+  }
+ },
+ "SAT_n20_s5_rh_aco2b": {
+  "old_class": "B_docking_entry_exit",
+  "mechanism": "bay_exit_lock",
+  "first_state": "nogoal",
+  "lock": {
+   "t": 563.2,
+   "G": "agv_01",
+   "D": "agv_04",
+   "why": "sigma_in_sweep",
+   "t_a": 1.33,
+   "t_b": 1.49
+  }
+ },
+ "SAT_n25_s1_rh_aco2b": {
+  "old_class": "Z_no_unresolved_robot",
+  "mechanism": "bay_exit_lock",
+  "first_state": null,
+  "lock": {
+   "t": 1762.6,
+   "G": "agv_07",
+   "D": "agv_04",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "SAT_n25_s4_rh_dca": {
+  "old_class": "Z_no_unresolved_robot",
+  "mechanism": "no_freeze_robot",
+  "first_state": null,
+  "lock": null
+ },
+ "SAT_n25_s5_fifo_dca": {
+  "old_class": "A_free_into_held",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_rear",
+  "lock": {
+   "t": 1048.0,
+   "G": "agv_05",
+   "D": "agv_15",
+   "why": "sigma_in_sweep",
+   "t_a": 0.33,
+   "t_b": 1.98
+  }
+ },
+ "SAT_n30_s1_fifo_dca": {
+  "old_class": "F1_stream",
+  "mechanism": "held",
+  "first_state": "held",
+  "lock": null
+ },
+ "SAT_n30_s1_rh_aco2b": {
+  "old_class": "F2_chain_stalled_blocker",
+  "mechanism": "rear_box_lock",
+  "first_state": "cm_rear",
+  "lock": null
+ },
+ "SAT_n30_s3_fifo_aco2b": {
+  "old_class": "F1_stream",
+  "mechanism": "held",
+  "first_state": "held",
+  "lock": null
+ },
+ "SAT_n30_s4_rh_dca": {
+  "old_class": "F1_stream",
+  "mechanism": "bay_exit_lock",
+  "first_state": "cm_rear",
+  "lock": {
+   "t": 1364.2,
+   "G": "agv_10",
+   "D": "agv_11",
+   "why": "sigma_in_sweep",
+   "t_a": 0.0,
+   "t_b": 0.0
+  }
+ },
+ "SAT_n30_s5_rh_dca": {
+  "old_class": "Z_no_unresolved_robot",
+  "mechanism": "bay_exit_lock",
+  "first_state": null,
+  "lock": {
+   "t": 995.2,
+   "G": "agv_23",
+   "D": "agv_04",
+   "why": "sigma_in_sweep",
+   "t_a": 0.77,
+   "t_b": 0.5
+  }
+ }
+}

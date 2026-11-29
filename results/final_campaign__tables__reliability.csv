@@ -1,0 +1,19 @@
+kind,scope,planner,runs,success,pct,ci_lo,ci_hi,contacts,near_misses,clean_window,only_A_ok,only_B_ok,p
+success,5-30,dca,600,596,99.33,98.3,99.74,0,21,597,,,
+success,5-30,dcahm,600,587,97.83,96.33,98.73,0,18,594,,,
+success,5-30,aco2b,600,595,99.17,98.06,99.64,0,12,597,,,
+success,5-30,aco2c,600,592,98.67,97.39,99.32,0,13,594,,,
+mcnemar,5-30,aco2c vs aco2b,600,,,,,,,,5,8,0.5811
+mcnemar,5-30,aco2c vs dca,600,,,,,,,,4,8,0.3877
+mcnemar,5-30,aco2c vs dcahm,600,,,,,,,,12,7,0.3593
+mcnemar,5-30,dcahm vs dca,600,,,,,,,,4,13,0.049
+mcnemar,5-30,aco2b vs dca,600,,,,,,,,4,5,1.0
+success,35,dca,100,97,97.0,91.55,98.97,0,4,97,,,
+success,35,dcahm,20,20,100.0,83.89,100.0,0,2,20,,,
+success,35,aco2b,100,99,99.0,94.55,99.82,0,3,98,,,
+success,35,aco2c,100,98,98.0,93.0,99.45,0,5,98,,,
+mcnemar,35,aco2c vs aco2b,100,,,,,,,,1,2,1.0
+mcnemar,35,aco2c vs dca,100,,,,,,,,3,2,1.0
+mcnemar,35,aco2c vs dcahm,20,,,,,,,,0,0,1.0
+mcnemar,35,dcahm vs dca,20,,,,,,,,1,0,1.0
+mcnemar,35,aco2b vs dca,100,,,,,,,,3,1,0.625

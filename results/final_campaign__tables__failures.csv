@@ -1,0 +1,37 @@
+mode,n,seed,config,outcome,reason,contacts,near_misses,unresolved,products_done,parked,clean_window,thr,sim_s,reused,dir
+DYN,10,20,rh_aco2b,unrecoverable,unresolved_navigation: agv_10 T064: lcr_cancel_goal,0,0,1,False,0,False,50.0,3054.0,True,results/lcr_recovery/runs/v6d1/DYN/n10/seed_20/rh_aco2b
+DYN,20,4,fifo_aco2b,unrecoverable,unresolved_navigation: agv_14 T163: lcr_cancel_goal,0,0,1,False,0,True,68.0,2573.25,True,results/lcr_recovery/runs/v6d1/DYN/n20/seed_4/fifo_aco2b
+SAT,20,14,fifo_aco2b,unrecoverable,unresolved_navigation: agv_08 T054: lcr_cancel_goal,0,0,1,False,0,False,76.0,2384.75,True,results/lcr_recovery/runs/v6d1/SAT/n20/seed_14/fifo_aco2b
+DYN,25,20,fifo_aco2b,unrecoverable,unresolved_navigation: agv_12 T060: lcr_cancel_goal,0,0,1,False,0,False,68.0,2402.75,True,results/lcr_recovery/runs/v6d1/DYN/n25/seed_20/fifo_aco2b
+SAT,25,15,fifo_aco2b,unrecoverable,unresolved_navigation: agv_16 T192: lcr_cancel_goal,0,0,1,False,0,True,80.0,2582.25,True,results/lcr_recovery/runs/v6d1/SAT/n25/seed_15/fifo_aco2b
+DYN,35,22,fifo_aco2b,unrecoverable,unresolved_navigation: agv_10 T096: lcr_cancel_goal,0,0,1,False,0,False,66.0,2472.75,False,results/final_campaign/runs/v6d1/DYN/n35/seed_22/fifo_aco2b
+SAT,10,5,fifo_aco2c,unrecoverable,unresolved_navigation: agv_09 T018: lcr_cancel_goal; agv_10 T011: lcr_cancel_goal,0,0,2,False,0,False,50.0,2431.25,False,results/final_campaign/runs/v6d1/SAT/n10/seed_5/fifo_aco2c
+SAT,15,2,rh_aco2c,unrecoverable,unresolved_navigation: agv_05 T075: lcr_cancel_goal,0,0,1,False,0,False,70.0,2235.75,False,results/final_campaign/runs/v6d1/SAT/n15/seed_2/rh_aco2c
+DYN,20,2,fifo_aco2c,unrecoverable,unresolved_navigation: agv_07 T131: lcr_cancel_goal,0,0,1,False,0,True,76.0,2320.5,False,results/final_campaign/runs/v6d1/DYN/n20/seed_2/fifo_aco2c
+DYN,20,12,rh_aco2c,deadlock,gridlock: no AGV moved for 240 s with active tasks,0,1,1,False,0,False,66.0,2696.2,False,results/final_campaign/runs/v6d1/DYN/n20/seed_12/rh_aco2c
+SAT,20,4,rh_aco2c,unrecoverable,unresolved_navigation: agv_16 T135: lcr_cancel_goal,0,0,1,False,0,False,82.0,2427.0,True,results/lcr_recovery/runs/v6d1/SAT/n20/seed_4/rh_aco2c
+SAT,20,22,fifo_aco2c,deadlock,gridlock: no AGV moved for 240 s with active tasks,0,0,0,False,0,True,90.0,2606.35,False,results/final_campaign/runs/v6d1/SAT/n20/seed_22/fifo_aco2c
+DYN,25,1,fifo_aco2c,unrecoverable,unresolved_navigation: agv_08 T050: lcr_cancel_goal,0,0,1,False,0,False,66.0,2409.0,False,results/final_campaign/runs/v6d1/DYN/n25/seed_1/fifo_aco2c
+DYN,30,30,fifo_aco2c,unrecoverable,unresolved_navigation: agv_02 T089: lcr_cancel_goal,0,0,1,False,0,False,60.0,2927.75,False,results/final_campaign/runs/v6d1/DYN/n30/seed_30/fifo_aco2c
+DYN,35,15,fifo_aco2c,unrecoverable,unresolved_navigation: agv_04 T136: lcr_cancel_goal,0,0,1,False,0,True,74.0,2383.25,False,results/final_campaign/runs/v6d1/DYN/n35/seed_15/fifo_aco2c
+SAT,35,28,fifo_aco2c,unrecoverable,unresolved_navigation: agv_06 T092: lcr_cancel_goal,0,0,1,False,0,False,80.0,2505.5,False,results/final_campaign/runs/v6d1/SAT/n35/seed_28/fifo_aco2c
+SAT,20,11,rh_dca,resource_stall,"resource_stall: P046 Quality_08 -> Dispatch; occupied={'Home_10': 'agv_17', 'Home_07': 'agv_20', 'Home_03': 'agv_13', 'Home_18': 'agv_16', '",0,0,0,False,0,True,58.0,2865.25,True,results/lcr_recovery/runs/v6d1/SAT/n20/seed_11/rh_dca
+SAT,25,23,rh_dca,unrecoverable,unresolved_navigation: agv_12 T042: lcr_cancel_goal,0,0,1,False,0,False,72.0,2333.0,True,results/lcr_recovery/runs/v6d1/SAT/n25/seed_23/rh_dca
+DYN,30,23,fifo_dca,unrecoverable,unresolved_navigation: agv_13 T074: lcr_cancel_goal,0,0,1,False,0,False,62.0,2634.0,True,results/lcr_recovery/runs/v6d1/DYN/n30/seed_23/fifo_dca
+SAT,30,28,fifo_dca,unrecoverable,unresolved_navigation: agv_11 T090: lcr_cancel_goal; agv_15 T076: lcr_cancel_goal,0,0,2,False,0,False,74.0,2404.75,True,results/lcr_recovery/runs/v6d1/SAT/n30/seed_28/fifo_dca
+SAT,35,5,fifo_dca,unrecoverable,unresolved_navigation: agv_12 T039: lcr_cancel_goal,0,0,1,False,0,False,78.0,2433.25,False,results/final_campaign/runs/v6d1/SAT/n35/seed_5/fifo_dca
+SAT,35,14,fifo_dca,unrecoverable,unresolved_navigation: agv_08 T142: lcr_cancel_goal,0,0,1,False,0,True,86.0,2411.5,False,results/final_campaign/runs/v6d1/SAT/n35/seed_14/fifo_dca
+SAT,35,22,rh_dca,unrecoverable,unresolved_navigation: agv_05 T087: lcr_cancel_goal; agv_33 T083: lcr_cancel_goal,0,0,2,False,0,False,72.0,2562.0,False,results/final_campaign/runs/v6d1/SAT/n35/seed_22/rh_dca
+DYN,15,4,fifo_dcahm,unrecoverable,unresolved_navigation: agv_11 T159: lcr_cancel_goal,0,0,1,False,0,True,80.0,2327.75,False,results/final_campaign/runs/v6d1/DYN/n15/seed_4/fifo_dcahm
+SAT,15,14,rh_dcahm,unrecoverable,unresolved_navigation: agv_04 T180: lcr_cancel_goal,0,0,1,False,0,True,78.0,2618.25,False,results/final_campaign/runs/v6d1/SAT/n15/seed_14/rh_dcahm
+SAT,15,30,rh_dcahm,unrecoverable,unresolved_navigation: agv_07 T146: lcr_cancel_goal; agv_10 T154: lcr_cancel_goal,0,0,2,False,0,True,78.0,2452.25,False,results/final_campaign/runs/v6d1/SAT/n15/seed_30/rh_dcahm
+DYN,20,14,rh_dcahm,unrecoverable,unresolved_navigation: agv_02 T082: lcr_cancel_goal; agv_13 T124: lcr_cancel_goal,0,0,2,False,0,False,66.0,2577.5,False,results/final_campaign/runs/v6d1/DYN/n20/seed_14/rh_dcahm
+DYN,20,25,fifo_dcahm,unrecoverable,unresolved_navigation: agv_01 T140: lcr_cancel_goal,0,0,1,False,0,True,84.0,2251.5,False,results/final_campaign/runs/v6d1/DYN/n20/seed_25/fifo_dcahm
+SAT,20,4,rh_dcahm,unrecoverable,unresolved_navigation: agv_09 T191: lcr_cancel_goal; agv_15 T181: lcr_cancel_goal,0,0,2,False,0,True,84.0,2518.5,False,results/final_campaign/runs/v6d1/SAT/n20/seed_4/rh_dcahm
+SAT,20,17,rh_dcahm,unrecoverable,unresolved_navigation: agv_03 T212: lcr_cancel_goal; agv_14 T201: lcr_cancel_goal,0,0,2,False,0,True,92.0,2699.5,False,results/final_campaign/runs/v6d1/SAT/n20/seed_17/rh_dcahm
+SAT,20,22,rh_dcahm,unrecoverable,unresolved_navigation: agv_15 T077: lcr_cancel_goal,0,0,1,False,0,False,84.0,2339.5,False,results/final_campaign/runs/v6d1/SAT/n20/seed_22/rh_dcahm
+SAT,25,15,fifo_dcahm,unrecoverable,unresolved_navigation: agv_09 T093: lcr_cancel_goal; agv_17 T094: lcr_cancel_goal,0,0,2,False,0,False,78.0,2336.0,False,results/final_campaign/runs/v6d1/SAT/n25/seed_15/fifo_dcahm
+SAT,25,17,rh_dcahm,unrecoverable,unresolved_navigation: agv_12 T100: lcr_cancel_goal; agv_21 T201: goal_timeout,0,0,2,False,0,False,84.0,5177.25,False,results/final_campaign/runs/v6d1/SAT/n25/seed_17/rh_dcahm
+DYN,30,22,rh_dcahm,resource_stall,"resource_stall: P025 Quality_09 -> Dispatch; occupied={'Home_06': 'agv_05', 'Home_01': 'agv_11', 'Home_02': 'agv_13', 'Home_03': 'agv_24', '",0,0,0,False,0,False,68.0,2611.5,False,results/final_campaign/runs/v6d1/DYN/n30/seed_22/rh_dcahm
+SAT,30,15,fifo_dcahm,deadlock,gridlock: no AGV moved for 240 s with active tasks,0,0,0,False,0,True,90.0,2941.5,False,results/final_campaign/runs/v6d1/SAT/n30/seed_15/fifo_dcahm
+SAT,30,23,fifo_dcahm,deadlock,gridlock: no AGV moved for 240 s with active tasks,0,0,1,False,0,True,90.0,2841.4,False,results/final_campaign/runs/v6d1/SAT/n30/seed_23/fifo_dcahm

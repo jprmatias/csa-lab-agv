@@ -1,0 +1,13 @@
+
+# CSA Factory Core V2
+
+stations:
+  Assembly: 9
+  Quality: 9
+  Rework: 5
+
+products:
+  A: {assembly: 10, quality: 6, rework: 8}
+  B: {assembly: 8, quality: 4, rework: 6}
+  C: {assembly: 16, quality: 10, rework: 12}
+  D: {assembly: 12, quality: 6, rework: 8}

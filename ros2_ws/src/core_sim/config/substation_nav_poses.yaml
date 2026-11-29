@@ -1,0 +1,88 @@
+
+# CSA Factory — Navigation poses for 50 substations
+# Frame: map
+# Coordinates: metres
+# Yaw: radians
+#
+# Docking goals positioned approximately 0.60 m
+# away from each visual substation centre.
+#
+# Static map checked with a conservative 0.40 m
+# obstacle-clearance margin.
+#
+# Nav2 path planning still needs validation.
+
+stations:
+
+  # WAREHOUSE — 8
+  Warehouse_01: {x: 0.025, y: -5.235, yaw: -1.5708}
+  Warehouse_02: {x: 0.875, y: -5.235, yaw: -1.5708}
+  Warehouse_03: {x: 1.725, y: -5.235, yaw: -1.5708}
+  Warehouse_04: {x: 2.575, y: -5.235, yaw: -1.5708}
+  Warehouse_05: {x: 3.425, y: -5.235, yaw: -1.5708}
+  Warehouse_06: {x: 4.275, y: -5.235, yaw: -1.5708}
+  Warehouse_07: {x: 5.125, y: -5.235, yaw: -1.5708}
+  Warehouse_08: {x: 5.975, y: -5.235, yaw: -1.5708}
+
+  # ASSEMBLY — 9
+  # Six lateral bays
+  Assembly_01: {x: 2.235, y: -1.700, yaw: 0.0}
+  Assembly_02: {x: 2.235, y: -1.020, yaw: 0.0}
+  Assembly_03: {x: 2.235, y: -0.340, yaw: 0.0}
+  Assembly_04: {x: 2.235, y: 0.340, yaw: 0.0}
+  Assembly_05: {x: 2.235, y: 1.020, yaw: 0.0}
+  Assembly_06: {x: 2.235, y: 1.700, yaw: 0.0}
+
+  # Three frontal bays
+  Assembly_07: {x: 4.050, y: -3.265, yaw: 1.5708}
+  Assembly_08: {x: 5.000, y: -3.265, yaw: 1.5708}
+  Assembly_09: {x: 5.950, y: -3.265, yaw: 1.5708}
+
+  # QUALITY — 9
+  # Six lateral bays
+  Quality_01: {x: -2.235, y: -1.700, yaw: 3.1416}
+  Quality_02: {x: -2.235, y: -1.020, yaw: 3.1416}
+  Quality_03: {x: -2.235, y: -0.340, yaw: 3.1416}
+  Quality_04: {x: -2.235, y: 0.340, yaw: 3.1416}
+  Quality_05: {x: -2.235, y: 1.020, yaw: 3.1416}
+  Quality_06: {x: -2.235, y: 1.700, yaw: 3.1416}
+
+  # Three frontal bays
+  Quality_07: {x: -5.950, y: -3.265, yaw: 1.5708}
+  Quality_08: {x: -5.000, y: -3.265, yaw: 1.5708}
+  Quality_09: {x: -4.050, y: -3.265, yaw: 1.5708}
+
+  # REWORK — 5
+  Rework_01: {x: -8.500, y: 6.235, yaw: 1.5708}
+  Rework_02: {x: -7.750, y: 6.235, yaw: 1.5708}
+  Rework_03: {x: -7.000, y: 6.235, yaw: 1.5708}
+  Rework_04: {x: -6.250, y: 6.235, yaw: 1.5708}
+  Rework_05: {x: -5.500, y: 6.235, yaw: 1.5708}
+
+  # REJECTED — 5
+  Rejected_01: {x: -2.500, y: 6.235, yaw: 1.5708}
+  Rejected_02: {x: -1.750, y: 6.235, yaw: 1.5708}
+  Rejected_03: {x: -1.000, y: 6.235, yaw: 1.5708}
+  Rejected_04: {x: -0.250, y: 6.235, yaw: 1.5708}
+  Rejected_05: {x: 0.500, y: 6.235, yaw: 1.5708}
+
+  # DISPATCH — 6
+  Dispatch_01: {x: -5.375, y: -5.235, yaw: -1.5708}
+  Dispatch_02: {x: -4.825, y: -5.235, yaw: -1.5708}
+  Dispatch_03: {x: -4.275, y: -5.235, yaw: -1.5708}
+  Dispatch_04: {x: -3.725, y: -5.235, yaw: -1.5708}
+  Dispatch_05: {x: -3.175, y: -5.235, yaw: -1.5708}
+  Dispatch_06: {x: -2.625, y: -5.235, yaw: -1.5708}
+
+  # HOME / CHARGING — 8
+  # Left side
+  Home_01: {x: -10.000, y: -1.260, yaw: 0.0}
+  Home_02: {x: -10.000, y: -0.420, yaw: 0.0}
+  Home_03: {x: -10.000, y: 0.420, yaw: 0.0}
+  Home_04: {x: -10.000, y: 1.260, yaw: 0.0}
+
+  # Right side
+  Home_05: {x: 10.000, y: -1.260, yaw: 0.0}
+  Home_06: {x: 10.000, y: -0.420, yaw: 0.0}
+  Home_07: {x: 10.000, y: 0.420, yaw: 0.0}
+  Home_08: {x: 10.000, y: 1.260, yaw: 0.0}

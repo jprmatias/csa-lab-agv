@@ -1,0 +1,505 @@
+bay_size_m:
+  length: 0.45
+  depth: 0.3
+visual_only: true
+substations:
+  Warehouse_01:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 0.025
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_02:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 0.875
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_03:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 1.725
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_04:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 2.575
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_05:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 3.425
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_06:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 4.275
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_07:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 5.125
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Warehouse_08:
+    zone: Warehouse
+    model: warehouse_zone
+    wall: north
+    visual_center:
+      x: 5.975
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Assembly_01:
+    zone: Assembly
+    model: assembly_zone
+    wall: west
+    visual_center:
+      x: 2.835
+      y: -1.7
+      z: 0.018
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Assembly_02:
+    zone: Assembly
+    model: assembly_zone
+    wall: west
+    visual_center:
+      x: 2.835
+      y: -1.02
+      z: 0.018
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Assembly_03:
+    zone: Assembly
+    model: assembly_zone
+    wall: west
+    visual_center:
+      x: 2.835
+      y: -0.34
+      z: 0.018
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Assembly_04:
+    zone: Assembly
+    model: assembly_zone
+    wall: west
+    visual_center:
+      x: 2.835
+      y: 0.34
+      z: 0.018
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Assembly_05:
+    zone: Assembly
+    model: assembly_zone
+    wall: west
+    visual_center:
+      x: 2.835
+      y: 1.02
+      z: 0.018
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Assembly_06:
+    zone: Assembly
+    model: assembly_zone
+    wall: west
+    visual_center:
+      x: 2.835
+      y: 1.7
+      z: 0.018
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Quality_01:
+    zone: Quality
+    model: quality_zone
+    wall: east
+    visual_center:
+      x: -2.835
+      y: -1.7
+      z: 0.018
+    approach_heading: 3.1416
+    nav_goal_validated: false
+  Quality_02:
+    zone: Quality
+    model: quality_zone
+    wall: east
+    visual_center:
+      x: -2.835
+      y: -1.02
+      z: 0.018
+    approach_heading: 3.1416
+    nav_goal_validated: false
+  Quality_03:
+    zone: Quality
+    model: quality_zone
+    wall: east
+    visual_center:
+      x: -2.835
+      y: -0.34
+      z: 0.018
+    approach_heading: 3.1416
+    nav_goal_validated: false
+  Quality_04:
+    zone: Quality
+    model: quality_zone
+    wall: east
+    visual_center:
+      x: -2.835
+      y: 0.34
+      z: 0.018
+    approach_heading: 3.1416
+    nav_goal_validated: false
+  Quality_05:
+    zone: Quality
+    model: quality_zone
+    wall: east
+    visual_center:
+      x: -2.835
+      y: 1.02
+      z: 0.018
+    approach_heading: 3.1416
+    nav_goal_validated: false
+  Quality_06:
+    zone: Quality
+    model: quality_zone
+    wall: east
+    visual_center:
+      x: -2.835
+      y: 1.7
+      z: 0.018
+    approach_heading: 3.1416
+    nav_goal_validated: false
+  Rework_01:
+    zone: Rework
+    model: rework_zone
+    wall: south
+    visual_center:
+      x: -8.5
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rework_02:
+    zone: Rework
+    model: rework_zone
+    wall: south
+    visual_center:
+      x: -7.75
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rework_03:
+    zone: Rework
+    model: rework_zone
+    wall: south
+    visual_center:
+      x: -7.0
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rework_04:
+    zone: Rework
+    model: rework_zone
+    wall: south
+    visual_center:
+      x: -6.25
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rework_05:
+    zone: Rework
+    model: rework_zone
+    wall: south
+    visual_center:
+      x: -5.5
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rejected_01:
+    zone: Rejected
+    model: rejected_zone
+    wall: south
+    visual_center:
+      x: -2.5
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rejected_02:
+    zone: Rejected
+    model: rejected_zone
+    wall: south
+    visual_center:
+      x: -1.75
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rejected_03:
+    zone: Rejected
+    model: rejected_zone
+    wall: south
+    visual_center:
+      x: -1.0
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rejected_04:
+    zone: Rejected
+    model: rejected_zone
+    wall: south
+    visual_center:
+      x: -0.25
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Rejected_05:
+    zone: Rejected
+    model: rejected_zone
+    wall: south
+    visual_center:
+      x: 0.5
+      y: 6.835
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Dispatch_01:
+    zone: Dispatch
+    model: dispatch_zone
+    wall: north
+    visual_center:
+      x: -5.375
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Dispatch_02:
+    zone: Dispatch
+    model: dispatch_zone
+    wall: north
+    visual_center:
+      x: -4.825
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Dispatch_03:
+    zone: Dispatch
+    model: dispatch_zone
+    wall: north
+    visual_center:
+      x: -4.275
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Dispatch_04:
+    zone: Dispatch
+    model: dispatch_zone
+    wall: north
+    visual_center:
+      x: -3.725
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Dispatch_05:
+    zone: Dispatch
+    model: dispatch_zone
+    wall: north
+    visual_center:
+      x: -3.175
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Dispatch_06:
+    zone: Dispatch
+    model: dispatch_zone
+    wall: north
+    visual_center:
+      x: -2.625
+      y: -5.835
+      z: 0.018
+    approach_heading: -1.5708
+    nav_goal_validated: false
+  Home_01:
+    zone: Home
+    model: home_zone_1
+    wall: floor
+    visual_center:
+      x: -10.0
+      y: -1.26
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_02:
+    zone: Home
+    model: home_zone_1
+    wall: floor
+    visual_center:
+      x: -10.0
+      y: -0.42
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_03:
+    zone: Home
+    model: home_zone_1
+    wall: floor
+    visual_center:
+      x: -10.0
+      y: 0.42
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_04:
+    zone: Home
+    model: home_zone_1
+    wall: floor
+    visual_center:
+      x: -10.0
+      y: 1.26
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_05:
+    zone: Home
+    model: home_zone_2
+    wall: floor
+    visual_center:
+      x: 10.0
+      y: -1.26
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_06:
+    zone: Home
+    model: home_zone_2
+    wall: floor
+    visual_center:
+      x: 10.0
+      y: -0.42
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_07:
+    zone: Home
+    model: home_zone_2
+    wall: floor
+    visual_center:
+      x: 10.0
+      y: 0.42
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Home_08:
+    zone: Home
+    model: home_zone_2
+    wall: floor
+    visual_center:
+      x: 10.0
+      y: 1.26
+      z: 0.032
+    approach_heading: 0.0
+    nav_goal_validated: false
+  Quality_07:
+    zone: Quality
+    model: quality_zone
+    wall: south
+    visual_center:
+      x: -5.95
+      y: -2.665
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Quality_08:
+    zone: Quality
+    model: quality_zone
+    wall: south
+    visual_center:
+      x: -5.0
+      y: -2.665
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Quality_09:
+    zone: Quality
+    model: quality_zone
+    wall: south
+    visual_center:
+      x: -4.05
+      y: -2.665
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Assembly_07:
+    zone: Assembly
+    model: assembly_zone
+    wall: south
+    visual_center:
+      x: 4.05
+      y: -2.665
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Assembly_08:
+    zone: Assembly
+    model: assembly_zone
+    wall: south
+    visual_center:
+      x: 5.0
+      y: -2.665
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false
+  Assembly_09:
+    zone: Assembly
+    model: assembly_zone
+    wall: south
+    visual_center:
+      x: 5.95
+      y: -2.665
+      z: 0.018
+    approach_heading: 1.5708
+    nav_goal_validated: false

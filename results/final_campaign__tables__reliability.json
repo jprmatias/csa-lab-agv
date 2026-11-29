@@ -1,0 +1,196 @@
+[
+ {
+  "kind": "success",
+  "scope": "5-30",
+  "planner": "dca",
+  "runs": 600,
+  "success": 596,
+  "pct": 99.33,
+  "ci_lo": 98.3,
+  "ci_hi": 99.74,
+  "contacts": 0,
+  "near_misses": 21,
+  "clean_window": 597
+ },
+ {
+  "kind": "success",
+  "scope": "5-30",
+  "planner": "dcahm",
+  "runs": 600,
+  "success": 587,
+  "pct": 97.83,
+  "ci_lo": 96.33,
+  "ci_hi": 98.73,
+  "contacts": 0,
+  "near_misses": 18,
+  "clean_window": 594
+ },
+ {
+  "kind": "success",
+  "scope": "5-30",
+  "planner": "aco2b",
+  "runs": 600,
+  "success": 595,
+  "pct": 99.17,
+  "ci_lo": 98.06,
+  "ci_hi": 99.64,
+  "contacts": 0,
+  "near_misses": 12,
+  "clean_window": 597
+ },
+ {
+  "kind": "success",
+  "scope": "5-30",
+  "planner": "aco2c",
+  "runs": 600,
+  "success": 592,
+  "pct": 98.67,
+  "ci_lo": 97.39,
+  "ci_hi": 99.32,
+  "contacts": 0,
+  "near_misses": 13,
+  "clean_window": 594
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "5-30",
+  "planner": "aco2c vs aco2b",
+  "runs": 600,
+  "only_A_ok": 5,
+  "only_B_ok": 8,
+  "p": 0.5811
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "5-30",
+  "planner": "aco2c vs dca",
+  "runs": 600,
+  "only_A_ok": 4,
+  "only_B_ok": 8,
+  "p": 0.3877
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "5-30",
+  "planner": "aco2c vs dcahm",
+  "runs": 600,
+  "only_A_ok": 12,
+  "only_B_ok": 7,
+  "p": 0.3593
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "5-30",
+  "planner": "dcahm vs dca",
+  "runs": 600,
+  "only_A_ok": 4,
+  "only_B_ok": 13,
+  "p": 0.049
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "5-30",
+  "planner": "aco2b vs dca",
+  "runs": 600,
+  "only_A_ok": 4,
+  "only_B_ok": 5,
+  "p": 1.0
+ },
+ {
+  "kind": "success",
+  "scope": "35",
+  "planner": "dca",
+  "runs": 100,
+  "success": 97,
+  "pct": 97.0,
+  "ci_lo": 91.55,
+  "ci_hi": 98.97,
+  "contacts": 0,
+  "near_misses": 4,
+  "clean_window": 97
+ },
+ {
+  "kind": "success",
+  "scope": "35",
+  "planner": "dcahm",
+  "runs": 20,
+  "success": 20,
+  "pct": 100.0,
+  "ci_lo": 83.89,
+  "ci_hi": 100.0,
+  "contacts": 0,
+  "near_misses": 2,
+  "clean_window": 20
+ },
+ {
+  "kind": "success",
+  "scope": "35",
+  "planner": "aco2b",
+  "runs": 100,
+  "success": 99,
+  "pct": 99.0,
+  "ci_lo": 94.55,
+  "ci_hi": 99.82,
+  "contacts": 0,
+  "near_misses": 3,
+  "clean_window": 98
+ },
+ {
+  "kind": "success",
+  "scope": "35",
+  "planner": "aco2c",
+  "runs": 100,
+  "success": 98,
+  "pct": 98.0,
+  "ci_lo": 93.0,
+  "ci_hi": 99.45,
+  "contacts": 0,
+  "near_misses": 5,
+  "clean_window": 98
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "35",
+  "planner": "aco2c vs aco2b",
+  "runs": 100,
+  "only_A_ok": 1,
+  "only_B_ok": 2,
+  "p": 1.0
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "35",
+  "planner": "aco2c vs dca",
+  "runs": 100,
+  "only_A_ok": 3,
+  "only_B_ok": 2,
+  "p": 1.0
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "35",
+  "planner": "aco2c vs dcahm",
+  "runs": 20,
+  "only_A_ok": 0,
+  "only_B_ok": 0,
+  "p": 1.0
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "35",
+  "planner": "dcahm vs dca",
+  "runs": 20,
+  "only_A_ok": 1,
+  "only_B_ok": 0,
+  "p": 1.0
+ },
+ {
+  "kind": "mcnemar",
+  "scope": "35",
+  "planner": "aco2b vs dca",
+  "runs": 100,
+  "only_A_ok": 3,
+  "only_B_ok": 1,
+  "p": 0.625
+ }
+]

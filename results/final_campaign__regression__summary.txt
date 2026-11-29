@@ -1,0 +1,34 @@
+tests/test_aco_graph.py: 21 passed, 2 warnings in 6.23s
+tests/test_aco_phase2b.py: 18 passed, 2 warnings in 9.99s
+tests/test_aco_routing.py: 19 passed, 2 warnings in 1.35s
+tests/test_agv_lifecycle.py: 18 passed, 2 warnings in 1.70s
+tests/test_conflict_resolution.py: 43 passed, 2 warnings in 2.18s
+tests/test_continuous_production.py: 8 passed, 2 warnings, 2 subtests passed in 1.51s
+tests/test_core_v2.py: 2 warnings in 1.06s
+tests/test_csa2d_continuous.py: 43 passed, 2 warnings in 58.50s
+tests/test_csa2d_dynamic_demand.py: 20 passed, 2 warnings in 34.36s
+tests/test_csa2d_final_campaign.py: 7 passed, 2 warnings in 10.56s
+tests/test_csa2d_fleet_failure.py: 15 passed, 2 warnings in 27.10s
+tests/test_csa2d_fleet_scalability.py: 21 passed, 2 warnings in 79.90s (0:01:19)
+tests/test_csa2d_gui_final.py: 7 passed, 2 warnings in 31.85s
+tests/test_csa2d_gui_redesign.py: 20 passed, 2 warnings in 75.23s (0:01:15)
+tests/test_csa2d_hold_memory.py: 10 passed, 2 warnings in 9.73s
+tests/test_csa2d_integration.py: 22 passed, 2 warnings in 58.82s
+tests/test_csa2d_recovery.py: 5 passed, 2 warnings in 3.47s
+tests/test_docking_regions.py: 4 passed, 2 warnings, 50 subtests passed in 1.11s
+tests/test_factory_core.py: 2 warnings in 1.08s
+tests/test_factory_workflow.py: 2 passed, 2 warnings, 4 subtests passed in 1.07s
+tests/test_fleet_navigation_callbacks.py: 3 passed, 2 warnings in 1.05s
+tests/test_lcr_f3.py: 16 passed, 2 warnings in 1.39s
+tests/test_lcr_fixes.py: 44 passed, 2 warnings, 27 subtests passed in 13.53s
+tests/test_lcr_recovery.py: 20 passed, 2 warnings in 4.96s
+tests/test_lcr_reliability.py: 22 passed, 2 warnings in 11.57s
+tests/test_navigation_recovery.py: 24 passed, 2 warnings in 1.09s
+tests/test_physical_docking_pose.py: 11 passed, 2 warnings, 90 subtests passed in 1.17s
+tests/test_recovery_budget.py: 8 passed, 2 warnings in 1.06s
+tests/test_recovery_diagnostics.py: 4 passed, 2 warnings in 1.06s
+tests/test_rolling_horizon.py: 24 passed, 2 warnings in 62.11s (0:01:02)
+tests/test_simplified_docking.py: 5 passed, 2 warnings in 1.22s
+tests/test_simplified_workflow.py: 1 passed, 2 warnings in 1.10s
+tests/test_task_manager.py: 2 warnings in 1.05s
+tests/test_traffic_coordination.py: 14 passed, 2 warnings, 5 subtests passed in 1.53s

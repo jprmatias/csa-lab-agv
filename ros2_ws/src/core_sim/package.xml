@@ -3,7 +3,7 @@
 <package format="3">
   <name>core_sim</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Multi-AGV factory simulation, navigation and coordination system</description>
   <maintainer email="santo@todo.todo">santo</maintainer>
   <license>TODO: License declaration</license>
 
